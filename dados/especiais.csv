@@ -276,3 +276,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-02,17:00,,582,Missa em latim,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2028-01-03,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-03,19:30,,582,Missa pelas almas do purgatório,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
+2028-01-07,14:00,16:00,538,Confissões da 1ª sexta,Confissão,,,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2028-01-07,15:00,,538,Missa dos Enfermos,Missa,"nesse dia, a Missa das 15h é a dos Enfermos",Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2028-01-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul

@@ -286,7 +286,7 @@ footer b{color:var(--ink);font-weight:600}
   </nav>
  </div>
 </header>
-<div class="apoio"><div class="apoioin"><img src="/apoio/agenda-catolica.jpg" alt="" width="28" height="28"><span class="k">Apoio oficial</span><b>Agenda Católica</b><span class="fr">ajuda a manter os horários em dia</span><a href="https://www.instagram.com/agendacatolicabsb" target="_blank" rel="noopener" data-apoio="faixa">Conheça →</a></div></div>
+<div class="apoio"><div class="apoioin"><img src="/apoio/agenda-catolica.jpg" alt="" width="28" height="28"><span class="k">Apoio oficial</span><b>Agenda Católica BSB</b><span class="fr">ajuda a manter os horários em dia</span><a href="https://www.instagram.com/agendacatolicabsb" target="_blank" rel="noopener" data-apoio="faixa">Conheça →</a></div></div>
 
 <main class="wrap">
 <!-- AGORA -->
@@ -425,16 +425,16 @@ footer b{color:var(--ink);font-weight:600}
    <ol>
     <li><span><b>Arquidiocese de Brasília:</b> a base vem das páginas oficiais das paróquias.</span></li>
     <li><span><b>Paróquias e paroquianos:</b> quem conhece os horários da sua comunidade confirma ou corrige pelo <a href="/formulario/" data-form="quem-somos">formulário</a>.</span></li>
-    <li><span><b>Agenda Católica:</b> nossa apoiadora oficial ajuda a conferir e trazer horários novos.</span></li>
+    <li><span><b>Agenda Católica BSB:</b> nossa apoiadora oficial ajuda a conferir e trazer horários novos.</span></li>
     <li><span><b>Conferência:</b> tudo passa por uma revisão antes de ir ao ar, e o site se atualiza sozinho a cada hora.</span></li>
    </ol>
   </div>
   <div class="ac">
-   <img src="/apoio/agenda-catolica-g.jpg" alt="Logo da Agenda Católica" width="112" height="112">
+   <img src="/apoio/agenda-catolica-g.jpg" alt="Logo da Agenda Católica BSB" width="112" height="112">
    <div>
     <span class="k">APOIO OFICIAL</span>
-    <h2>Agenda Católica</h2>
-    <p>Tudo começou com uma entrevista na rádio Canção Nova, em que o projeto foi apresentado. Dali veio o contato com a Agenda Católica, iniciativa ligada à Canção Nova que acompanha a programação da Igreja em Brasília. Desde então, a equipe deles ajuda a manter os horários em dia, para que mais gente encontre onde rezar.</p>
+    <h2>Agenda Católica BSB</h2>
+    <p>Tudo começou com uma entrevista na rádio Canção Nova, em que o projeto foi apresentado. Dali veio o contato com a Agenda Católica BSB, iniciativa ligada à Canção Nova que acompanha a programação da Igreja em Brasília. Desde então, a equipe deles ajuda a manter os horários em dia, para que mais gente encontre onde rezar.</p>
     <a href="https://www.instagram.com/agendacatolicabsb" target="_blank" rel="noopener" data-apoio="quem-somos" style="font-weight:600;font-size:14px">Siga @agendacatolicabsb no Instagram →</a>
    </div>
   </div>
@@ -719,7 +719,7 @@ function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);document.querySelectorAll('
  try{history.replaceState(null,'','#'+p)}catch(e){} try{window.scrollTo(0,0)}catch(e){}}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>vaiPara(b.dataset.p));
 document.querySelectorAll('[data-form]').forEach(a=>a.addEventListener('click',()=>ga('abrir_formulario',{origem:a.dataset.form})));
-$('folh').addEventListener('click',()=>ga('abrir_folheto'));document.querySelectorAll('[data-apoio]').forEach(a=>a.addEventListener('click',()=>ga('abrir_apoiador',{apoiador:'Agenda Católica',origem:a.dataset.apoio})));$('lit').addEventListener('click',e=>{if(e.target.closest('[data-ev]'))ga('abrir_evangelho')});
+$('folh').addEventListener('click',()=>ga('abrir_folheto'));document.querySelectorAll('[data-apoio]').forEach(a=>a.addEventListener('click',()=>ga('abrir_apoiador',{apoiador:'Agenda Católica BSB',origem:a.dataset.apoio})));$('lit').addEventListener('click',e=>{if(e.target.closest('[data-ev]'))ga('abrir_evangelho')});
 document.querySelector('.brand').onclick=e=>{e.preventDefault();vaiPara('agora')};
 document.querySelectorAll('#cards .card').forEach(c=>c.onclick=()=>{st.tipo=+c.dataset.t;st.all=false;renderAgora();ga('selecionar_tipo',{tipo:TIPOS[st.tipo]})});
 $('q').oninput=e=>{st.q=e.target.value;renderAgora();gaBusca(e.target.value,'agora')};

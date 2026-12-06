@@ -1,7 +1,4 @@
 data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
-2026-12-04,14:00,16:00,538,Confissões da 1ª sexta,Confissão,,,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
-2026-12-04,15:00,,538,Missa dos Enfermos,Missa,"nesse dia, a Missa das 15h é a dos Enfermos",Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
-2026-12-04,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2026-12-05,09:00,,582,Missa em honra ao Imaculado Coração de Maria,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2026-12-05,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-06,17:00,,582,Missa em latim,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
@@ -281,3 +278,4 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2028-01-08,08:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2028-01-08,15:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
+2028-01-10,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS

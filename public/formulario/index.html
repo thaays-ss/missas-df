@@ -132,11 +132,19 @@ label.f span{font-weight:400;color:var(--faint)}
     <div id="nova" hidden>
       <label class="f" for="novaNome">Nome</label>
       <input type="text" id="novaNome" placeholder="Ex.: Capela São Judas Tadeu">
-      <label class="f" for="novaBairro">Bairro / região</label>
+      <label class="f" for="novaBairro">Bairro / região <span>(obrigatório)</span></label>
       <input type="text" id="novaBairro" placeholder="Ex.: Guará II">
       <p class="hint"><button class="lnk" id="voltaLista" type="button">Voltar para a lista</button></p>
     </div>
     <div class="esc" id="esc" hidden><div><b id="escNome"></b><small id="escBairro"></small></div><button class="lnk" id="trocar" type="button">trocar</button></div>
+    <div id="confBairro" hidden style="margin-top:12px">
+      <p style="margin:0 0 8px;font-weight:600;font-size:15px">Ela fica em <span id="cbNome" style="color:var(--blue)"></span>?</p>
+      <p class="hint" id="cbAviso" style="margin:-4px 0 10px" hidden></p>
+      <div class="duas" id="cbBtns">
+        <button class="big" type="button" data-cb="1">Sim, é essa</button>
+        <button class="big" type="button" data-cb="0">Não, é outra</button>
+      </div>
+    </div>
   </section>
 
   <section class="card" id="c2" hidden>
@@ -267,13 +275,17 @@ const OPC = []; for (let m = 300; m <= 1425; m += 15) OPC.push(hhmm(m));
 
 // ---------- 1. paróquia ----------
 const idx = D.par.map(r => [r, sem(r[1]+" "+r[2])]);
+// igrejas com o mesmo nome em bairros diferentes (ex.: Guadalupe da Asa Sul e de Ceilândia)
+const chave = n => sem(n).replace(/^(paroquia|santuario|capela)\s+/, "").replace(/bem-aventurada virgem maria/, "nossa senhora").trim();
+const DUP = {}; D.par.forEach(r => { const k = chave(r[1]); DUP[k] = (DUP[k]||0) + 1 });
+let bairroOk = false;
 function lista(){
   const q = sem($("q").value.trim());
   const L = $("lista");
   if (q.length < 2) { L.hidden = true; return }
   const ws = q.split(/\s+/);
   const r = idx.filter(([,s]) => ws.every(w => s.includes(w))).slice(0,30);
-  L.innerHTML = r.length ? r.map(([x]) => `<button type="button" data-id="${x[0]}">${x[1]}<br><small>${x[2]||""}</small></button>`).join("")
+  L.innerHTML = r.length ? r.map(([x]) => `<button type="button" data-id="${x[0]}">${x[1]}<br><small>📍 <b style="color:var(--ink2)">${x[2]||"bairro não informado"}</b>${(DUP[chave(x[1])]||0) > 1 ? " · tem outra igreja com esse nome" : ""}</small></button>`).join("")
     : `<p class="hint" style="padding:10px 14px;margin:0">Não achamos. Tente outra palavra ou clique em "Não está na lista".</p>`;
   L.hidden = false;
 }
@@ -283,11 +295,18 @@ function escolhe(id){
   par = D.par.find(r => r[0] === id); if (!par) return;
   nova = false;
   $("busca").hidden = true; $("nova").hidden = true; $("esc").hidden = false;
-  $("escNome").textContent = par[1]; $("escBairro").textContent = par[2] || "";
+  $("escNome").textContent = par[1]; $("escBairro").textContent = "📍 " + (par[2] || "bairro não informado");
+  bairroOk = false; $("confBairro").hidden = false; $("cbNome").textContent = par[2] || "(bairro não informado)";
+  document.querySelectorAll("#cbBtns .big").forEach(b => b.classList.remove("on"));
+  const k = chave(par[1]), outras = D.par.filter(r => r[0] !== par[0] && chave(r[1]) === k).map(r => r[2]).filter(Boolean);
+  $("cbAviso").hidden = !outras.length; $("cbAviso").textContent = outras.length ? "Atenção: existe outra igreja com esse nome em " + outras.join(", ") + "." : "";
   carrega(); mostra(); ga("form_paroquia", {paroquia: par[1]});
 }
-$("trocar").onclick = () => { par = null; $("esc").hidden = true; $("busca").hidden = false; $("q").value = ""; lista(); $("q").focus() };
-$("naoLista").onclick = () => { nova = true; par = null; $("busca").hidden = true; $("nova").hidden = false; $("novaNome").focus(); carrega(); mostra() };
+$("cbBtns").onclick = e => { const b = e.target.closest(".big"); if (!b) return;
+  if (b.dataset.cb === "1") { bairroOk = true; document.querySelectorAll("#cbBtns .big").forEach(x => x.classList.toggle("on", x === b)); $("erro").hidden = true; ga("form_bairro_ok") }
+  else { const nome = par ? par[1] : ""; $("trocar").onclick(); $("q").value = nome.replace(/^Paróquia\s+/i, "").split(" ").slice(0, 3).join(" "); lista() } };
+$("trocar").onclick = () => { par = null; bairroOk = false; $("confBairro").hidden = true; $("esc").hidden = true; $("busca").hidden = false; $("q").value = ""; lista(); $("q").focus() };
+$("naoLista").onclick = () => { nova = true; par = null; $("confBairro").hidden = true; $("busca").hidden = true; $("nova").hidden = false; $("novaNome").focus(); carrega(); mostra() };
 $("voltaLista").onclick = () => { nova = false; $("nova").hidden = true; $("busca").hidden = false; mostra() };
 
 // carrega o que a base tem hoje para dentro do editor
@@ -414,6 +433,8 @@ $("enviar").onclick = async () => {
   const nome = nova ? $("novaNome").value.trim() : par && par[1];
   if (!nome) { $("erro").textContent = "Falta o nome da paróquia."; $("erro").hidden = false; return }
   const erro = m => { $("erro").textContent = m; $("erro").hidden = false };
+  if (!nova && !bairroOk) { erro("Confirme o bairro da igreja (passo 1)."); $("c1").scrollIntoView({behavior:"smooth"}); return }
+  if (nova && !$("novaBairro").value.trim()) { erro("Falta o bairro da igreja (passo 1)."); $("novaBairro").focus(); return }
   if (!quem) { erro("Falta dizer quem está enviando (passo 5)."); $("c4").scrollIntoView({behavior:"smooth"}); return }
   if (quem === "paroquiano" && !$("contatoPar").value.trim()) { erro("Falta o contato da paróquia (passo 5)."); $("contatoPar").focus(); return }
   if (!ENDPOINT || ENDPOINT.indexOf("script.google") < 0) { $("erro").textContent = "O formulário ainda está sendo configurado. Tente de novo mais tarde."; $("erro").hidden = false; return }

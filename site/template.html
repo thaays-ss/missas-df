@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Onde tem missa? · DF</title>
+<title>Missa no DF · Onde tem missa hoje?</title>
 <link rel="canonical" href="https://missanodf.com.br/">
 <script>
 // Link antigo (workers.dev) → domínio novo. Só redireciona se o domínio novo já estiver respondendo,
@@ -22,11 +22,15 @@ gtag('config','G-W4FQ67EYSJ',{send_page_view:false});
 </script>
 <meta name="description" content="Horários de missa, confissão e adoração no Distrito Federal, reunidos do site da Arquidiocese de Brasília e de uma planilha colaborativa.">
 <link rel="icon" href="data:image/png;base64,/*ICON*/">
+<link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
+<meta name="theme-color" content="#0B2F42">
+<meta property="og:title" content="Missa no DF · Onde tem missa hoje?">
+<meta property="og:image" content="https://missanodf.com.br/marca/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Cinzel:wght@500;600&family=Libre+Franklin:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:wght@500;600;700&family=Cinzel:wght@500;600&family=Libre+Franklin:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>/*LEAFLETCSS*/</style>
 <style>
-:root{--bg:#F8F8F5;--band:#EFF4F7;--blue:#084D6E;--ink:#0B2F42;--ink2:#3C4558;--mute:#5B6476;--faint:#7D8597;--line:#DCE1E8;--line2:#E8ECF1;--bd:#C3CCD8;--missa:#084D6E;--conf:#5E3A87;--ador:#A67C1A;--gold:#C9A24A}
+:root{--bg:#F8F8F5;--band:#EFF4F7;--blue:#084D6E;--ink:#0B2F42;--ink2:#3C4558;--mute:#5B6476;--faint:#7D8597;--line:#DCE1E8;--line2:#E8ECF1;--bd:#C3CCD8;--missa:#084D6E;--conf:#5E3A87;--ador:#A67C1A;--gold:#C9A24A;--marinho:#0B2F42;--dourado-claro:#F2D58A;--dourado-texto:#8A6A1E;--ador-texto:#7A5A10;--marca:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Libre Franklin',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -35,17 +39,17 @@ a{color:var(--blue);text-decoration:none}a:hover{color:#063A53;text-decoration:u
 .cinzel{font-family:'Cinzel',Georgia,serif;letter-spacing:.14em;text-transform:uppercase}
 .wrap{max-width:1280px;margin:0 auto;background:var(--bg)}
 /* header */
-header.top{position:sticky;top:0;z-index:1000;background:var(--blue);color:#fff}
+header.top{position:sticky;top:0;z-index:1000;background:var(--marinho);color:#fff}
 .topin{max-width:1280px;margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 36px}
 .brand{display:flex;align-items:center;gap:14px;color:#fff}.brand:hover{text-decoration:none;color:#fff}
-.brand img{height:40px;width:auto;display:block}
+.brand img{height:54px;width:auto;display:block}
 .brand .nm{display:flex;flex-direction:column;gap:1px}
 .brand b{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:600;line-height:1;white-space:nowrap}
 .brand small{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;color:#B9D3E0;white-space:nowrap}
 nav{display:flex;gap:30px;height:100%;align-items:stretch}
 nav button{all:unset;cursor:pointer;display:flex;align-items:center;font-size:15px;color:#C9DCE6;white-space:nowrap;border-bottom:3px solid transparent;padding-top:3px}
 nav button:hover{color:#fff}
-nav button.on{color:#fff;font-weight:600;border-color:#fff}
+nav button.on{color:#fff;font-weight:600;border-color:var(--dourado-claro)}
 nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .page{display:none}.page.on{display:block}
 /* band agora */
@@ -143,7 +147,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .apoio{background:#FBF7EF;border-bottom:1px solid #EADBC8}
 .apoioin{max-width:1280px;margin:0 auto;padding:8px 36px;display:flex;align-items:center;gap:10px;font-size:13.5px;color:#5B6476;box-sizing:border-box}
 .apoioin img{width:28px;height:28px;border-radius:6px;display:block;flex:none}
-.apoioin .k{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8A6A1F}
+.apoioin .k{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado-texto)}
 .apoioin b{color:#0B2F42;font-weight:600}
 .apoioin a{margin-left:auto;font-weight:600;color:#084D6E;white-space:nowrap}
 @media (max-width:760px){.apoioin{padding:8px 16px;gap:8px}.apoioin .k{font-size:9.5px}.apoioin .fr{display:none}}
@@ -155,7 +159,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .qs .sec{display:flex;flex-direction:column;gap:12px}
 .qs .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .qs .nums div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:4px}
-.qs .nums b{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:600;line-height:1;color:var(--blue)}
+.qs .nums b{font-family:var(--marca);font-size:34px;font-weight:600;line-height:1;color:var(--blue);font-variant-numeric:lining-nums}
 .qs .nums span{font-size:13px;color:var(--mute)}
 .qs ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:q}
 .qs ol li{display:flex;gap:14px;font-size:15.5px;line-height:1.55;color:var(--ink2);counter-increment:q}
@@ -164,7 +168,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .qs .ac{background:#fff;border:1px solid #EADBC8;border-radius:16px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:18px 26px;align-items:flex-start}
 .qs .ac img{width:112px;height:112px;border-radius:14px;display:block;flex:none}
 .qs .ac>div{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:10px}
-.qs .ac .k{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;color:#8A6A1F}
+.qs .ac .k{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;color:var(--dourado-texto)}
 .qs .quem{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:flex-start}
 .qs .quem>div:first-child{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:10px}
 .qs .fale{flex:1 1 300px;min-width:0;background:var(--blue);color:#fff;border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
@@ -182,7 +186,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .nhero p{margin:0;font-size:16.5px;line-height:1.55;color:#F0D9C8;max-width:520px}
 .ncont{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border-radius:99px;background:#F2D58A;color:#3A0B14;font-weight:600;white-space:nowrap;line-height:1}
 .ncont .ic{width:40px;height:40px;border-radius:99px;background:#5C1220;display:flex;align-items:center;justify-content:center;flex:none}
-.ncont .n{display:inline-flex;align-items:baseline;gap:6px}.ncont .n b{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700}.ncont .n span{font-size:15px}
+.ncont .n{display:inline-flex;align-items:baseline;gap:6px}.ncont .n b{font-family:var(--marca);font-size:26px;font-weight:700}.ncont .n span{font-size:15px}
 .nfolh{align-self:flex-start;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border-radius:12px;border:1px solid #8C3A48;background:#6E1A2B;color:#FBEFD9;text-decoration:none;max-width:100%}
 .nfolh:hover{background:#7A2234;color:#fff;text-decoration:none}
 .nfolh b{font-size:15px;display:block}.nfolh small{font-size:12.5px;color:#E6C9B6}
@@ -197,7 +201,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .natalhos a b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.1}
 .natalhos a small{font-size:12.5px}
 .na24{background:#5C1220;border-color:#5C1220!important;color:#FFF6E3}.na24 .d{color:#F2D58A}.na24 small{color:#E6C9B6}
-.nagalo{background:#FFFDF8;border-color:#D9BE7A!important;color:#3A0B14}.nagalo .d{color:#8A6A1F}.nagalo small{color:#6B5646}
+.nagalo{background:#FFFDF8;border-color:#D9BE7A!important;color:#3A0B14}.nagalo .d{color:var(--dourado-texto)}.nagalo small{color:#6B5646}
 .na25{background:#fff;border-color:#5C1220!important;color:#3A0B14}.na25 .d{color:#8A2A36}.na25 small{color:#7A6152}
 .naconf{background:#fff;border-color:#5E3A87!important;color:#2A1A12}.naconf .d{color:#5E3A87}.naconf small{color:#7A6152}
 .nfil{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1px solid #EADBC8;border-radius:14px;padding:16px}
@@ -215,13 +219,13 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .nsec h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:32px;line-height:1.1;color:#3A0B14}
 .nsec .qt{font-size:13px;color:#7A6152}
 .nsec.galo{background:#FFFDF8;border:1.5px solid #D9BE7A;box-shadow:0 0 0 6px #F6EEDB;border-radius:16px;padding:18px 20px}
-.nsec.galo .cab{border-bottom:1px solid #E3D3A8;align-items:center}.nsec.galo .cal{background:#5C1220}.nsec.galo .tt span{color:#8A6A1F}
+.nsec.galo .cab{border-bottom:1px solid #E3D3A8;align-items:center}.nsec.galo .cal{background:#5C1220}.nsec.galo .tt span{color:var(--dourado-texto)}
 .nsec.galo .tt small{font-size:14px;color:#6B5646}
 .nsec.conf .cab{border-bottom-color:#5E3A87}.nsec.conf .cal{background:#5E3A87}.nsec.conf .tt span{color:#5E3A87}
 .nhr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 0;border-bottom:1px solid #EADBC8}
 .nhr .h{flex:0 0 104px;display:flex;flex-direction:column}
 .nhr .h b{font-family:'Cormorant Garamond',serif;font-size:29px;font-weight:600;line-height:1.05;color:#8A2A36}
-.galo .nhr .h b{font-size:25px;color:#8A6A1F}
+.galo .nhr .h b{font-size:25px;color:var(--dourado-texto)}
 .nhr .h span{font-size:12px;color:#7A6152}
 .nhr .car{flex:1 1 480px;min-width:0;display:flex;align-items:center;gap:8px}
 .nhr .cards{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
@@ -248,7 +252,7 @@ a.navpar:hover{background:rgba(201,162,74,.15);text-decoration:none;color:#fff}
 a.navpar:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .parban{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;margin:22px 36px 4px;padding:18px 24px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px}
 .parban .tx{flex:1 1 320px;min-width:0}
-.parban .k{display:block;font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9A7A2E;margin-bottom:4px}
+.parban .k{display:block;font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-texto);margin-bottom:4px}
 .parban .q{display:block;font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.15;color:var(--ink)}
 .parban .s{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.45}
 .parban a.bt{flex:none;padding:10px 20px;border-radius:99px;border:1.5px solid var(--blue);color:var(--blue);font-weight:600;font-size:14px;text-decoration:none}
@@ -295,7 +299,7 @@ footer b{color:var(--ink);font-weight:600}
 /* números */
 .kpis{padding:32px 36px 0;display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line)}
 .kpi{display:flex;flex-direction:column;gap:4px;padding:0 0 26px 28px;border-left:1px solid var(--line)}.kpi:first-child{border-left:0;padding-left:0}
-.kpi b{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:500;line-height:1}.kpi span{font-size:14px;color:var(--ink2)}
+.kpi b{font-family:var(--marca);font-size:38px;font-weight:600;line-height:1;font-variant-numeric:lining-nums}.kpi span{font-size:14px;color:var(--ink2)}
 .two{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}.two:last-of-type{border-bottom:0}
 .cell{padding:26px 36px 28px;display:flex;flex-direction:column;gap:6px;min-width:0}.two .cell:first-child{border-right:1px solid var(--line)}
 .sub{font-size:14px;color:var(--mute);margin-bottom:12px}
@@ -318,7 +322,7 @@ footer b{color:var(--ink);font-weight:600}
 @media (max-width:760px){
  html{scroll-padding-top:110px}
  .topin{padding:12px 16px 0;height:auto;flex-direction:column;align-items:flex-start;gap:6px}
- .brand img{height:32px}.brand b{font-size:23px}
+ .brand img{height:42px}.brand b{font-size:23px}
  nav{height:44px;gap:22px;overflow-x:auto;width:100%;scrollbar-width:none}
  .bandin{padding:22px 16px;gap:16px}.dedL{font-size:27px}
  .search{height:52px;padding:0 16px}.search input{font-size:16px}
@@ -341,7 +345,7 @@ footer b{color:var(--ink);font-weight:600}
 <body>
 <header class="top">
  <div class="topin">
-  <a class="brand" href="#agora" data-go="agora"><img src="data:image/png;base64,/*ICON*/" alt=""><span class="nm"><b>Onde tem missa?</b><small>DISTRITO FEDERAL</small></span></a>
+  <a class="brand" href="#agora" data-go="agora" aria-label="Missa no DF · início"><img src="/marca/logo-horizontal-negativa.png" alt="Missa no DF.com.br" width="194" height="54"></a>
   <a class="navpar mob" href="/formulario/" data-form="menu-celular">Atualizar</a>
   <nav>
     <button data-p="agora" class="on">Agora</button>
@@ -515,7 +519,7 @@ footer b{color:var(--ink);font-weight:600}
   <div class="sec">
    <span class="kick">QUEM SOMOS</span>
    <h1>Um jeito simples de achar onde tem missa no DF</h1>
-   <p>O Onde tem missa? nasceu de uma pergunta de todo dia: “ainda dá tempo de ir à missa hoje? E de me confessar depois do trabalho?”. Os horários existiam, mas estavam espalhados em sites, cartazes, grupos de WhatsApp e perfis de Instagram.</p>
+   <p>O Missa no DF nasceu de uma pergunta de todo dia: “ainda dá tempo de ir à missa hoje? E de me confessar depois do trabalho?”. Os horários existiam, mas estavam espalhados em sites, cartazes, grupos de WhatsApp e perfis de Instagram.</p>
    <p>O site junta tudo isso num lugar só, com mapa e rota até a igreja: missas, confissões e adoração ao Santíssimo das paróquias e capelas do Distrito Federal. É gratuito, não tem anúncio e é feito por voluntários.</p>
   </div>
   <div class="nums"><div><b id="qsH"></b><span>horários por semana</span></div><div><b id="qsI"></b><span>igrejas e capelas</span></div><div><b>1 h</b><span>entre uma atualização e outra</span></div></div>
@@ -806,7 +810,7 @@ function renderNum(){
 // ---------- Google Analytics
 const ABA_N={agora:'Agora',natal:'Missa de Natal',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos'};let abaAtual='agora',_pv0=false;
 function ga(ev,p){try{if(window.gtag)gtag('event',ev,Object.assign({aba:abaAtual},p||{}))}catch(e){}}
-function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Onde tem missa? · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
+function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
 let _bt;function gaBusca(v,aba){clearTimeout(_bt);v=(v||'').trim();if(v.length<3)return;_bt=setTimeout(()=>ga('search',{search_term:v.toLowerCase()}),1500)}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.rota');if(!a)return;ga('ver_rota',{paroquia:a.dataset.n||'',regiao:a.dataset.r||'',tipo:a.dataset.t==='mapa'?'':(a.dataset.t||''),especial:a.dataset.e||'',origem:a.dataset.t==='mapa'?'mapa':'lista'})});
 (()=>{let v=null;try{v=localStorage.getItem('ga_ok')||localStorage.getItem('ga_optout')}catch(e){}const n=$('gaNote');if(v)return;n.hidden=false;
@@ -895,8 +899,8 @@ $('hora').onchange=e=>{st.hora=e.target.value;st.all=false;renderAgora();ga('fil
 $('eq').oninput=e=>{renderEsp();gaBusca(e.target.value,'especiais')};$('eper').onchange=e=>{renderEsp();ga('filtrar',{filtro:'periodo',valor:e.target.value+' dias'})};$('ereg').onchange=e=>{renderEsp();ga('filtrar',{filtro:'regiao',valor:e.target.value||'todas'})};
 $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',{tipo:TIPOS[st.tipo]});if(!st.all)$('listScroll').scrollTop=0};
 (()=>{const g=String(DATA.gerado||'');const m=g.match(/^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?/);$('gerado').textContent=m?`Base atualizada em ${m[3]}/${m[2]}/${m[1]}${m[4]?' às '+m[4]:''}.`:''})();
-(()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Onde tem missa? DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
-(()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Onde tem missa? · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
+(()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Missa no DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
+(()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
 (()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1101&&md<=1226)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('natal');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal'].includes(h0))vaiPara(h0);else gaPage('agora');

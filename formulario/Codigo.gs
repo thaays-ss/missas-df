@@ -131,11 +131,11 @@ function publica_(sh, linha) {
   // 2. Natal (24/12 e 25/12) → aba Especiais
   const natal = [];
   horas_(g("24/12")).forEach(h => natal.push(h === "00:00"
-    ? ["Missa do Galo", "25/12/" + ANO, "00:00"] : ["Missa do Galo", "24/12/" + ANO, h]));
+    ? ["Missa do Galo", "25/12/" + ANO, "00:00"] : [h >= "23:00" ? "Missa do Galo" : "Missa da Noite de Natal", "24/12/" + ANO, h]));
   horas_(g("25/12")).forEach(h => natal.push(["Missa de Natal", "25/12/" + ANO, h]));
   if (natal.length) {
     const es = cur.getSheetByName("Especiais");
-    apaga_(es, row => mesmaIgreja_(row[0], igreja) && /^Missa (do Galo|de Natal)$/.test(row[1]));
+    apaga_(es, row => mesmaIgreja_(row[0], igreja) && /^Missa (do Galo|de Natal|da Noite de Natal)$/.test(row[1]));
     acrescenta_(es, natal.map(([cel, data, h]) =>
       [igreja, cel, "Missa", "Só uma vez", data, "", "", "", "", h, "", "", "Solenidades e festas", ""]));
     feito.push("Natal: " + natal.length + " missas");

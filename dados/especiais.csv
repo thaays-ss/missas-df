@@ -1,6 +1,4 @@
 data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
-2026-12-08,08:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
-2026-12-08,15:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-11,19:30,,90009,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2026-12-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-14,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -338,3 +336,4 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-10,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2028-01-11,19:30,,90009,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2028-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2028-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul

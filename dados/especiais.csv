@@ -13,6 +13,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,7867,Missa da Noite de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-24,19:00,,662,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2026-12-24,19:00,,662,Missa da Noite de Natal,Missa,na Capela Santos Anjos da Guarda,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
+2026-12-24,19:00,,582,Missa da Noite de Natal,Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,570,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -27,6 +28,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,7867,Missa de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-25,19:00,,540,Missa de Natal,Missa,,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-25,19:00,,662,Missa de Natal,Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
+2026-12-25,19:00,,582,Missa de Natal,Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
@@ -36,6 +38,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,19:00,,7867,Missa de Fim de Ano,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-31,19:00,,662,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2026-12-31,19:00,,662,Missa de Ano-Novo,Missa,na Capela Santos Anjos da Guarda,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
+2026-12-31,19:00,,582,Missa de Ano-Novo,Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-31,20:00,,570,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,08:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
@@ -48,6 +51,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,18:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,19:00,,7867,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-01-01,19:00,,662,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
+2027-01-01,19:00,,582,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2027-01-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-01-02,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul

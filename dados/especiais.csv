@@ -26,6 +26,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,1688387,Missa da Noite de Natal,Missa,,Solenidades e festas,Capela Sant'Ana e São Joaquim,Ceilândia
 2026-12-24,19:00,,1492921,Missa da Noite de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-24,19:00,,659,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora da Esperança,Vicente Pires
+2026-12-24,19:00,,666,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,570,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -36,6 +37,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,10:00,,540,Missa de Natal,Missa,em inglês,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-25,10:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
+2026-12-25,10:00,,666,Missa de Natal,Missa,na Capela,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-25,11:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,12:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,18:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
@@ -44,6 +46,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,662,Missa de Natal,Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2026-12-25,19:00,,582,Missa de Natal,Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2026-12-25,19:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
+2026-12-25,19:00,,666,Missa de Natal,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto

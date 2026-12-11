@@ -36,7 +36,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,10:00,,540,Missa de Natal,Missa,em inglês,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-25,10:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
-2026-12-25,11:00,,1492921,Missa votiva,Missa,,Votiva,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-25,11:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,12:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,18:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
@@ -201,7 +200,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-06-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-06-21,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,São Pio de Pietrelcina,Setor Sudoeste
-2027-06-25,11:00,,1492921,Missa votiva,Missa,,Votiva,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-06-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2027-06-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-29,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul

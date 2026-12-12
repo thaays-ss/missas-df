@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script>if(location.protocol==='http:'&&!/^(localhost|127\.)/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Missa no DF · Onde tem missa hoje?</title>
@@ -673,7 +674,12 @@ function renderAgora(){
  const hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
  $('nowLine').textContent=`${DIA_LOW[wd]}, ${d.getDate()} de ${MESES[d.getMonth()]} · ${hh}`.toUpperCase();
  $('dedHoje').textContent=DED[wd];
- const tl=tempoLit(d), lt=(DATA.lit||{})[ymd(d)];
+ let tl=tempoLit(d); const lt=(DATA.lit||{})[ymd(d)];
+ {const C={verde:['verde','#2F7A4F'],roxo:['roxa','#5E3A87'],branco:['branca','#FFFFFF'],verm:['vermelha','#A3262A'],rosa:['rosa','#D98CB3']};
+  let k=null;const c=norm(lt&&lt[2]||''),nm=lt&&lt[0]||'';
+  if(/rox|violet/.test(c))k='roxo';else if(/branc/.test(c))k='branco';else if(/verm/.test(c))k='verm';else if(/verde/.test(c))k='verde';else if(/rosa|rose/.test(c))k='rosa';
+  else if(/Festa|Solenidade/.test(nm))k=/m[áa]rtir|Paix[ãa]o|Pentecostes|Ap[óo]stolo/i.test(nm)?'verm':'branco';
+  if(k)tl={...tl,cor:C[k][0],hex:C[k][1]};}
  $('lit').innerHTML=`<i style="background:${tl.hex};box-shadow:0 0 0 1px ${tl.hex==='#FFFFFF'?'#9DBBCB':tl.hex}"></i><span>${esc(lt&&lt[0]?lt[0]:tl.nome)} · cor litúrgica ${tl.cor}${lt&&lt[1]?` · <a href="https://www.cnbb.org.br/liturgia-diaria/" target="_blank" rel="noopener" data-ev="1">Evangelho: ${esc(lt[1])}</a>`:''}</span>`;
  // folheto O Povo de Deus (Arquidiocese de Brasília): o de hoje, senão o do próximo domingo, senão o último
  {const F=DATA.folh||[], h=ymd(d), fo=F.find(f=>f[0]===h)||F.find(f=>f[0]>h)||F.slice().reverse().find(f=>f[0]<h), el=$('folh');

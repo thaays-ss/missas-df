@@ -28,7 +28,7 @@ def _get(url):
 def _liturgia(d):
     j = _get(API.format(d=d.day, m=d.month, a=d.year))
     ev = (j.get("leituras", {}).get("evangelho") or [{}])[0]
-    return [j.get("liturgia", ""), ev.get("referencia", "")]
+    return [j.get("liturgia", ""), ev.get("referencia", ""), j.get("cor", "")]
 
 
 def _nome_folheto(resto):
@@ -77,7 +77,7 @@ def busca(cache_path):
     for i in range(0, 8):
         d = hoje + timedelta(days=i)
         k = d.isoformat()
-        if cache["lit"].get(k, [""])[0]:
+        if len(cache["lit"].get(k, [])) >= 3 and cache["lit"][k][0]:
             lit[k] = cache["lit"][k]
             continue
         try:

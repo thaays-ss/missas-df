@@ -1,0 +1,14 @@
+name: sonda-ssl
+on: workflow_dispatch
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for h in missanodf.com.br www.missanodf.com.br missas-df.thaysoaresilva0.workers.dev; do
+            echo "=== $h"; echo | openssl s_client -servername $h -connect $h:443 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName || echo "SEM CERT"
+            curl -sS -o /dev/null -w "http=%{http_code} redir=%{redirect_url} ssl_verify=%{ssl_verify_result}\n" https://$h/ || true
+            curl -sS -o /dev/null -w "plain http=%{http_code} redir=%{redirect_url}\n" http://$h/ || true
+          done
+          dig +short missanodf.com.br A; dig +short www.missanodf.com.br; dig +short CAA missanodf.com.br
+          curl -s "https://transparencyreport.google.com/transparencyreport/api/v3/safebrowsing/status?site=missanodf.com.br" | head -c 300; echo

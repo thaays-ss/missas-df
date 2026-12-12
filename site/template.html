@@ -184,6 +184,10 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .nhero .k{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.2em;color:#F2D58A}
 .nhero h1{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(38px,6vw,66px);line-height:1.02;color:#FFF6E3}
 .nhero p{margin:0;font-size:16.5px;line-height:1.55;color:#F0D9C8;max-width:520px}
+.nnum{align-self:flex-start;display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px;padding:7px 16px;border:1px solid rgba(242,213,138,.55);border-radius:14px;background:rgba(255,246,227,.06);color:#F2D58A;font-size:14.5px;line-height:1.3}
+.nnum b{font-family:'Playfair Display',serif;font-weight:700;font-size:22px;color:#FFF3C9}
+.nnum span{white-space:nowrap}
+.nnum:empty{display:none}
 .ncont{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border-radius:99px;background:#F2D58A;color:#3A0B14;font-weight:600;white-space:nowrap;line-height:1}
 .ncont .ic{width:40px;height:40px;border-radius:99px;background:#5C1220;display:flex;align-items:center;justify-content:center;flex:none}
 .ncont .n{display:inline-flex;align-items:baseline;gap:6px}.ncont .n b{font-family:var(--marca);font-size:26px;font-weight:700}.ncont .n span{font-size:15px}
@@ -494,6 +498,7 @@ footer b{color:var(--ink);font-weight:600}
     <span class="k">TEMPO DO ADVENTO DO SENHOR</span>
     <h1>Missas de Natal no DF</h1>
     <p>Noite de Natal e Natal do Senhor: onde celebrar o nascimento de Jesus, perto de você.</p>
+    <span class="nnum" id="nNum"></span>
     <span class="ncont" id="ncont"><span class="ic"><svg width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg></span><span class="n"><b id="nDias"></b><span id="nDiasTx">dias para o Natal</span></span></span>
     <a class="nfolh" id="nFolh" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><span><b>Folheto O Povo de Deus · Natal do Senhor</b><small id="nFolhTx">a Arquidiocese publica alguns dias antes</small></span></a>
    </div>
@@ -841,6 +846,9 @@ function natTopo(){
  $('nDom').innerHTML=doms.map((x,i)=>`<div class="${i<acesas?'on':''}"><b>${nm[i]}</b>${x.getDate()}/${x.getMonth()+1}</div>`).join('');
  const W=['DOMINGO','SEGUNDA','TERÇA','QUARTA','QUINTA','SEXTA','SÁBADO'];$('nw24').textContent=W[new Date(Y,11,24).getDay()];$('nw25').textContent=W[natal.getDay()];
  const F=DATA.folh||[],fo=F.find(f=>f[0]===Y+'-12-25')||F.find(f=>f[0]===Y+'-12-24'),el=$('nFolh');
+ {const a24=Y+'-12-24',a25=Y+'-12-25',nat=e=>e.cat===2||/natal|galo|vig[ií]lia/i.test(e.tit||''),
+   M=ESP.filter(e=>e.tipo!==1&&e.tipo!==2&&(e.data===a24||e.data===a25)&&nat(e)),ig=new Set(M.map(e=>e.pid)).size;
+  $('nNum').innerHTML=M.length?`<span><b>${fmt(M.length)}</b> missas de Natal mapeadas</span><span>· em <b>${fmt(ig)}</b> igrejas</span>`:'';}
  if(fo){el.href=fo[2];$('nFolhTx').textContent='abrir o PDF · '+fo[1]}else{el.removeAttribute('href');$('nFolhTx').textContent='a Arquidiocese publica alguns dias antes'}
 }
 function natDados(){

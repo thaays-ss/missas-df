@@ -16,6 +16,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,São Pio de Pietrelcina,Setor Sudoeste
 2026-12-24,17:00,,587,Missa da Noite de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2026-12-24,17:00,,1826729,Missa da Noite de Natal,Missa,,Solenidades e festas,Capela Nossa Senhora Aparecida (Vicente Pires),Vicente Pires
+2026-12-24,17:00,,3403,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
+2026-12-24,17:00,,3403,Missa da Noite de Natal,Missa,no subsolo,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-24,18:00,,540,Missa da Noite de Natal,Missa,,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-24,19:00,,531,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-24,19:00,,7867,Missa da Noite de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
@@ -26,6 +28,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,1492921,Missa da Noite de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-24,19:00,,659,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora da Esperança,Vicente Pires
 2026-12-24,19:00,,666,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
+2026-12-24,19:00,,3403,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
+2026-12-24,19:00,,3403,Missa da Noite de Natal,Missa,no subsolo,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,570,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -38,7 +42,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,10:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-25,10:00,,666,Missa de Natal,Missa,na Capela,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-25,11:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2026-12-25,11:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-25,12:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
+2026-12-25,18:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-25,18:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,19:00,,7867,Missa de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-25,19:00,,540,Missa de Natal,Missa,,Solenidades e festas,Bom Jesus,Asa Sul
@@ -48,29 +54,36 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,666,Missa de Natal,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
+2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2026-12-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2026-12-29,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2026-12-31,17:00,,3403,Missa de Ano-Novo,Missa,"vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-31,19:00,,531,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-31,19:00,,7867,Missa de Ano-Novo,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-31,19:00,,662,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2026-12-31,19:00,,662,Missa de Ano-Novo,Missa,na Capela Santos Anjos da Guarda,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2026-12-31,19:00,,582,Missa de Ano-Novo,Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2026-12-31,19:00,,1492921,Missa de Ano-Novo,Missa,Missa de ação de graças pelo encerramento do ano,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
+2026-12-31,19:00,,3403,Missa de Ano-Novo,Missa,"vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-31,20:00,,570,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2026-12-31,21:00,,3403,Missa de Ano-Novo,Missa,"vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,08:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,09:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,11:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-01,11:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,12:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,14:00,16:00,538,Confissões da 1ª sexta,Confissão,,,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-01-01,15:00,,538,Missa dos Enfermos,Missa,"nesse dia, a Missa das 15h é a dos Enfermos",Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-01-01,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2027-01-01,18:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,18:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,19:00,,7867,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-01-01,19:00,,662,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2027-01-01,19:00,,582,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
+2027-01-01,20:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-01-02,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-01-02,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte

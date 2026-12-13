@@ -1,6 +1,4 @@
 data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
-2026-12-11,19:30,,90009,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
-2026-12-11,20:00,,660,Mutirão de confissões · Setor XIII,Confissão,início às 20h,,São Miguel Arcanjo,Recanto das Emas
 2026-12-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-12,17:00,,1492921,Missa solene · 32º ano da sagração da Catedral,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-14,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -371,3 +369,4 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-11,19:30,,90009,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2028-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
 2028-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
+2028-01-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS

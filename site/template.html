@@ -194,6 +194,22 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .ncont .n{display:inline-flex;align-items:baseline;gap:6px}.ncont .n b{font-family:var(--marca);font-size:26px;font-weight:700}.ncont .n span{font-size:15px}
 .nfolh{align-self:flex-start;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border-radius:12px;border:1px solid #8C3A48;background:#6E1A2B;color:#FBEFD9;text-decoration:none;max-width:100%}
 .nfolh:hover{background:#7A2234;color:#fff;text-decoration:none}
+.nnov{border-color:#B8913A;background:#4A0F1A;text-align:left;font:inherit;cursor:pointer}
+.nnov:hover{background:#5C1220}
+.nmodal{position:fixed;inset:0;z-index:100000;background:rgba(11,47,66,.72);display:flex;align-items:center;justify-content:center;padding:12px}
+.nmodal[hidden]{display:none}
+.nmbox{background:#FFFDF8;width:min(760px,100%);height:min(92vh,100%);max-height:calc(100dvh - 24px);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.nmhd{display:flex;align-items:flex-start;gap:12px;padding:16px 18px 10px;background:#5C1220;color:#FBEFD9}
+.nmhd .k{font-family:Cinzel,serif;font-size:11px;letter-spacing:.14em;color:#F2D58A;display:block}
+.nmhd h2{margin:2px 0 0;font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1.15;color:#fff}
+.nmhd button{margin-left:auto;background:none;border:0;color:#F2D58A;font-size:28px;line-height:1;cursor:pointer;padding:0 4px}
+.nmdias{display:flex;gap:6px;overflow-x:auto;padding:10px 18px;background:#5C1220;border-top:1px solid #7A2234}
+.nmdias button{flex:0 0 auto;border:1px solid #8C3A48;background:transparent;color:#F0D9C8;border-radius:999px;padding:5px 11px;font:600 13px 'Libre Franklin',sans-serif;cursor:pointer}
+.nmdias button.on{background:#F2D58A;color:#5C1220;border-color:#F2D58A}
+.nmpg{flex:1;overflow:auto;padding:12px;background:#EFE9DD;text-align:center}
+.nmpg canvas{display:block;margin:0 auto 10px;max-width:100%;height:auto;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.nmpg .msg{padding:40px 10px;color:#5C1220}
+.nmft{padding:10px 18px;font-size:13px;color:#5b4a3a;border-top:1px solid #E7DCC6;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
 .nfolh b{font-size:15px;display:block}.nfolh small{font-size:12.5px;color:#E6C9B6}
 .ncoroa{flex:0 1 340px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .ncoroa svg{max-width:100%;height:auto}
@@ -492,6 +508,14 @@ footer b{color:var(--ink);font-weight:600}
 </section>
 
 <!-- MISSA DE NATAL -->
+<div class="nmodal" id="nModal" hidden role="dialog" aria-modal="true" aria-labelledby="nmT">
+ <div class="nmbox">
+  <div class="nmhd"><div><span class="k" id="nmK">NOVENA DE NATAL</span><h2 id="nmT"></h2></div><button type="button" id="nmX" aria-label="Fechar">×</button></div>
+  <div class="nmdias" id="nmDias"></div>
+  <div class="nmpg" id="nmPg"></div>
+  <div class="nmft"><span>Novena do Natal · Pe. Francisco Faus</span><a href="/natal/novena-do-natal.pdf" target="_blank" rel="noopener" id="nmPdf">Baixar o PDF completo</a></div>
+ </div>
+</div>
 <section class="page" id="pg-natal">
  <div class="nat">
   <div class="nhero">
@@ -502,6 +526,7 @@ footer b{color:var(--ink);font-weight:600}
     <span class="nnum" id="nNum"></span>
     <span class="ncont" id="ncont"><span class="ic"><svg width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg></span><span class="n"><b id="nDias"></b><span id="nDiasTx">dias para o Natal</span></span></span>
     <a class="nfolh" id="nFolh" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><span><b>Folheto O Povo de Deus · Natal do Senhor</b><small id="nFolhTx">a Arquidiocese publica alguns dias antes</small></span></a>
+    <button type="button" class="nfolh nnov" id="nNov" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.7" aria-hidden="true"><path d="M12 2l1.8 4.6L18.5 8l-4.7 1.4L12 14l-1.8-4.6L5.5 8l4.7-1.4z"/><path d="M5 21h14M7 21v-5h10v5"/></svg><span><b id="nNovT">Novena de Natal</b><small id="nNovS">ler a meditação de hoje</small></span></button>
    </div>
    <div class="ncoroa"><span id="nCoroa"></span><div class="dom" id="nDom"></div></div>
   </div>
@@ -841,6 +866,7 @@ function natCoroa(acesas){
  let v='';for(let i=0;i<4;i++){v+=`<rect x="${X[i]-10}" y="${Y[i]}" width="20" height="${160-Y[i]-4}" rx="3" fill="${C[i]}"/>`;v+=i<acesas?fl(X[i],Y[i]):`<line x1="${X[i]}" y1="${Y[i]-8}" x2="${X[i]}" y2="${Y[i]}" stroke="#D9BFA8" stroke-width="2"/>`}
  return `<svg width="320" height="200" viewBox="0 0 300 190" role="img" aria-label="Coroa do Advento com ${acesas} ${acesas===1?'vela acesa':'velas acesas'}"><ellipse cx="150" cy="160" rx="138" ry="24" fill="none" stroke="#1F4D3A" stroke-width="18"/><ellipse cx="150" cy="160" rx="138" ry="24" fill="none" stroke="#3E7A5A" stroke-width="5" stroke-dasharray="3 9"/><circle cx="40" cy="166" r="5" fill="#D21F3C"/><circle cx="100" cy="182" r="5" fill="#D21F3C"/><circle cx="205" cy="183" r="5" fill="#D21F3C"/><circle cx="262" cy="166" r="5" fill="#D21F3C"/>${v}</svg>`}
 function natTopo(){
+ novTopo();
  const {d}=agoraSP(),Y=natAno(),natal=new Date(Y,11,25),hoje=new Date(d.getFullYear(),d.getMonth(),d.getDate());
  const dias=Math.round((natal-hoje)/864e5);
  $('nDias').textContent=dias>1?dias:dias===1?'1':'';$('nDiasTx').textContent=dias>1?'dias para o Natal':dias===1?'dia para o Natal':(dias===0?'Feliz e santo Natal!':'Tempo do Natal');
@@ -879,6 +905,30 @@ function natGrupos(lista,chave){
   const pos=it.length>3?`${i*3+1}–${Math.min(i*3+3,it.length)} de ${it.length}`:'';
   const hora=chave==='galo'&&h.startsWith('00:0')?'Meia-noite':natH(h);
   return `<div class="nhr"><div class="h"><b>${hora}</b><span>${it.length} ${it.length>1?'missas':'missa'}</span></div><div class="car">${it.length>3?`<button class="nseta" data-k="${k}" data-v="${i-1}" ${i===0?'disabled':''} aria-label="Igrejas anteriores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>`:''}<div class="cards">${it.slice(i*3,i*3+3).map(e=>natCard(e)).join('')}</div>${it.length>3?`<button class="nseta" data-k="${k}" data-v="${i+1}" ${i>=max?'disabled':''} aria-label="Próximas igrejas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>`:''}</div><span class="pos">${pos}</span></div>`}).join('')}
+
+// ---- Novena de Natal: 16/12 = 1º dia ... 24/12 = 9º dia; troca sozinha à meia-noite (horário de Brasília)
+const NOV=[['O anjo anuncia a Maria','Lc 1,26-38',2,5],['São José','Mt 1,18-25',6,8],['Maria visita Isabel','Lc 1,39-44',9,12],['As alegrias de Maria e Isabel','Lc 1,41-55',13,16],['Os pastores','Lc 2,8-20',16,19],['A estrela dos Magos','Mt 2,1-10',20,22],['A adoração dos Magos','Mt 2,9-12',23,25],['As portas de Belém','Lc 2,1-7',26,29],['Jesus nasce em Belém','Lc 2,1-20',30,33]];
+let novPdf=null,novDia=0;
+function novHoje(){const {d}=agoraSP();if(d.getMonth()!==11)return d.getMonth()===10?0:-1;const n=d.getDate()-15;return n<1?0:n>9?-1:n}
+function novTopo(){const n=novHoje(),b=$('nNov');if(n<0){b.hidden=true;return}b.hidden=false;
+ const i=Math.max(n,1)-1;$('nNovT').textContent=n?`Novena de Natal · ${n}º dia`:'Novena de Natal';
+ $('nNovS').textContent=n?`${NOV[i][0]} · ler a meditação de hoje`:'começa dia 16/12 · ler o 1º dia'}
+function novScript(src){return new Promise((ok,er)=>{const t=document.createElement('script');t.src=src;t.onload=ok;t.onerror=er;document.head.appendChild(t)})}
+async function novAbrir(dia){novDia=dia;const N=NOV[dia-1];$('nmK').textContent=`NOVENA DE NATAL · ${dia}º DIA · ${N[1]}`;$('nmT').textContent=N[0];
+ $('nmDias').innerHTML=NOV.map((x,i)=>`<button type="button" data-d="${i+1}" class="${i+1===dia?'on':''}">${i+1}º dia</button>`).join('');
+ const pg=$('nmPg');pg.innerHTML='<div class="msg">Carregando…</div>';pg.scrollTop=0;$('nModal').hidden=false;document.body.style.overflow='hidden';
+ try{if(!window.pdfjsLib){await novScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'}
+  if(!novPdf)novPdf=await pdfjsLib.getDocument('/natal/novena-do-natal.pdf').promise;
+  if(novDia!==dia)return;pg.innerHTML='';const w=Math.min(pg.clientWidth-24,720),r=window.devicePixelRatio||1;
+  for(let p=N[2];p<=N[3];p++){const pa=await novPdf.getPage(p),v1=pa.getViewport({scale:1}),sc=w/v1.width,v=pa.getViewport({scale:sc*r}),c=document.createElement('canvas');
+   c.width=v.width;c.height=v.height;c.style.width=Math.round(v.width/r)+'px';pg.appendChild(c);await pa.render({canvasContext:c.getContext('2d'),viewport:v}).promise;if(novDia!==dia)return}
+ }catch(e){pg.innerHTML='<div class="msg">Não consegui abrir aqui. <a href="/natal/novena-do-natal.pdf" target="_blank" rel="noopener">Abra o PDF da novena</a>.</div>'}}
+function novFechar(){$('nModal').hidden=true;document.body.style.overflow=''}
+$('nNov').addEventListener('click',()=>{const n=Math.max(novHoje(),1);ga('abrir_novena',{dia:n});novAbrir(n)});
+$('nmDias').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ga('abrir_novena',{dia:+b.dataset.d});novAbrir(+b.dataset.d)}});
+$('nmX').addEventListener('click',novFechar);$('nModal').addEventListener('click',e=>{if(e.target.id==='nModal')novFechar()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('nModal').hidden)novFechar()});
+setInterval(novTopo,60000);
 function renderNatal(){
  if(!NAT.ok){NAT.ok=true;$('nreg').innerHTML='<option value="">Todas as regiões</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
   $('nq').addEventListener('input',e=>{NAT.pos={};renderNatal();gaBusca(e.target.value)});$('nreg').addEventListener('change',e=>{NAT.pos={};renderNatal();ga('filtrar',{filtro:'regiao_natal',valor:e.target.value})});

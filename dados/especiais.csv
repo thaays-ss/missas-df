@@ -47,6 +47,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Comunidade Nossa Senhora Auxiliadora,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Comunidade Nossa Senhora Aparecida,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-24,19:30,,650,Missa da Vigília de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,570,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -57,6 +58,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,07:30,,633,Missa de Natal,Missa,,Solenidades e festas,Santuário Arquidiocesano Menino Jesus,Brazlândia
 2026-12-25,08:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-25,08:00,,636,Missa de Natal,Missa,na Matriz,Solenidades e festas,São José,Brazlândia
+2026-12-25,08:00,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
 2026-12-25,08:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,09:00,,7867,Missa de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -97,6 +99,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,566,Missa de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
+2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
 2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2026-12-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -127,6 +130,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Comunidade Nossa Senhora Auxiliadora,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Comunidade Nossa Senhora Aparecida,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-31,19:30,,650,Missa de Ano-Novo,Missa,"Missa de Ação de Graças, na Matriz",Solenidades e festas,Maria Auxiliadora,Arniqueira
 2026-12-31,20:00,,570,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-31,20:00,,608,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora de Fátima,Gama
 2026-12-31,20:00,,611,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora Auxiliadora dos Cristãos,Gama

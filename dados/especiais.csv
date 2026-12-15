@@ -25,6 +25,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,18:00,,592,Missa da Noite de Natal,Missa,na Capela Anunciação,Solenidades e festas,São José Operário,Ceilândia
 2026-12-24,18:00,,592,Missa da Noite de Natal,Missa,na Capela Espírito Santo,Solenidades e festas,São José Operário,Ceilândia
 2026-12-24,18:00,,592,Missa da Noite de Natal,Missa,na Capela Abadia,Solenidades e festas,São José Operário,Ceilândia
+2026-12-24,18:00,,652,Missa da Noite de Natal,Missa,Missa da Vigília de Natal,Solenidades e festas,Nossa Senhora Auxiliadora,Vicente Pires
 2026-12-24,18:30,,549,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-24,19:00,,531,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-24,19:00,,7867,Missa da Noite de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
@@ -128,6 +129,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
 2026-12-25,19:30,,4535,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora das Dores,Samambaia
+2026-12-25,19:30,,652,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora Auxiliadora,Vicente Pires
 2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2026-12-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -138,6 +140,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,17:00,,636,Missa de Ano-Novo,Missa,na Capela Nossa Senhora do Perpétuo Socorro (Almécegas),Solenidades e festas,São José,Brazlândia
 2026-12-31,17:00,,609,Missa de Ano-Novo,Missa,na Capela Rainha da Paz,Solenidades e festas,Nossa Senhora da Conceição,Gama
 2026-12-31,18:00,,7662,Missa de Ano-Novo,Missa,,Solenidades e festas,Paróquia São João Paulo II,Guará I
+2026-12-31,18:00,,652,Missa de Ano-Novo,Missa,"Vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,Nossa Senhora Auxiliadora,Vicente Pires
 2026-12-31,18:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,19:00,,531,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-31,19:00,,7867,Missa de Ano-Novo,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
@@ -226,6 +229,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-01-01,19:30,,4535,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora das Dores,Samambaia
+2027-01-01,19:30,,652,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-01,20:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-01-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia

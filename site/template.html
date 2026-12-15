@@ -683,7 +683,12 @@ const CAT_N=['','Votiva','Solenidades e festas','Destaque'];
 const NOTA_PALAVRA='Celebração da Palavra: não é missa. Tem as leituras e, em geral, a comunhão, mas sem a consagração.';
 function espDia(dia){const {d,wd}=agoraSP();const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7));const iso=ymd(D);
  return ESP.filter(e=>e.data===iso&&e.ini).map(e=>({pid:e.pid,tipo:e.tipo===3?0:e.tipo,wd:dia,ini:e.ini,fim:e.fim,h:hm(e.ini)/60,aprox:0,nome:e.nome,bairro:e.bairro,reg:e.reg,lat:e.lat,lng:e.lng,rota:e.rota,busca:e.busca,esp:e.cat,tit:e.tit,palavra:e.tipo===3}))}
-const comEsp=dia=>R.concat(espDia(dia));
+// Natal e Ano-Novo: se a igreja divulgou as missas do dia (24, 25, 31/12 e 01/01), elas substituem as missas da semana
+const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
+function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
+ if(!DIAS_FESTA.includes(iso.slice(5)))return R.concat(E);
+ const subs=new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid));
+ return R.filter(r=>!(r.tipo===0&&subs.has(r.pid))).concat(E)}
 function filtra(tipo,dia,min,hoje){const q=norm(st.q);
  return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
   (st.hora==='agora'?(!hoje||mins(r)>=min||aberto(r,min)):st.hora==='todo'?true:periodo(r.h)===+st.hora)).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome))}

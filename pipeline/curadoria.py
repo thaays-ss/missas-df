@@ -201,6 +201,8 @@ def aplica(caminho, h, p, avisos):
     idx.update({k(r.paroquia): r.paroquia_id for r in p.itertuples() if k(r.paroquia) not in idx})
 
     # --- igrejas novas e correções
+    # "Corrigir nome para" = "(remover do site)": cadastro antigo/duplicado ou que não é mais católico
+    ocultas = set()
     for _, r in nov.iterrows():
         nome = str(r.get("Nome") or "").strip()
         if not nome or nome == "nan":
@@ -218,6 +220,9 @@ def aplica(caminho, h, p, avisos):
         for col, campo in (("bairro", "Bairro"), ("regiao", "Região"), ("endereco", "Endereço"), ("contato", "Contato (telefone/Instagram da igreja)")):
             if not vazio(r.get(campo)):
                 p.loc[i, col] = str(r.get(campo)).strip()
+        if not vazio(novo_nome) and re.match(r"\(?\s*(remover|ocultar|tirar)", str(novo_nome).strip(), re.I):
+            ocultas.add(pid)
+            continue
         if not vazio(novo_nome):
             p.loc[i, "paroquia"] = str(novo_nome).strip()
             if vazio(link):
@@ -309,4 +314,9 @@ def aplica(caminho, h, p, avisos):
             occ.append(dict(data=d.isoformat(), inicio=hi or "", fim=hf or "", paroquia_id=pid, celebracao=tit or tipo,
                             tipo=tipo, obs=obs, categoria=cat))
     especiais = pd.DataFrame(occ, columns=["data", "inicio", "fim", "paroquia_id", "celebracao", "tipo", "obs", "categoria"]).sort_values(["data", "inicio"])
+    if ocultas:
+        p = p[~p.paroquia_id.isin(ocultas)].reset_index(drop=True)
+        h = h[~h.paroquia_id.isin(ocultas)].reset_index(drop=True)
+        especiais = especiais[~especiais.paroquia_id.isin(ocultas)].reset_index(drop=True)
+        avisos.append(f"curadoria: {len(ocultas)} igreja(s) fora do site (cadastro antigo/duplicado)")
     return h, p, especiais

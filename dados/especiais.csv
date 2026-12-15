@@ -40,9 +40,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,630,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Maria de Nazaré,Samambaia
 2026-12-24,19:00,,630,Missa da Noite de Natal,Missa,na Capela Nossa Senhora do Monte Calvário,Solenidades e festas,Maria de Nazaré,Samambaia
 2026-12-24,19:00,,541,Missa da Noite de Natal,Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
+2026-12-24,19:00,,566,Missa da Noite de Natal,Missa,na Comunidade São José,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,609,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Conceição,Gama
+2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Comunidade Nossa Senhora Auxiliadora,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-24,19:30,,566,Missa da Noite de Natal,Missa,na Comunidade Nossa Senhora Aparecida,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,588,Missa da Noite de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-24,20:00,,570,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -58,6 +62,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,09:00,,1067,Missa de Natal,Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
 2026-12-25,09:00,,636,Missa de Natal,Missa,na Capela Divino Espírito Santo (Curralinho),Solenidades e festas,São José,Brazlândia
+2026-12-25,09:30,,566,Missa de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-25,10:00,,540,Missa de Natal,Missa,em inglês,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-25,10:00,,1492921,Missa de Natal,Missa,,Solenidades e festas,Catedral Militar Rainha da Paz,Eixo Monumental
 2026-12-25,10:00,,666,Missa de Natal,Missa,na Capela,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
@@ -89,6 +94,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,529,Missa de Natal,Missa,,Solenidades e festas,São Camilo de Lellis,Asa Sul
 2026-12-25,19:00,,630,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria de Nazaré,Samambaia
 2026-12-25,19:00,,630,Missa de Natal,Missa,na Capela Nossa Senhora do Monte Calvário,Solenidades e festas,Maria de Nazaré,Samambaia
+2026-12-25,19:00,,566,Missa de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
@@ -118,6 +124,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,19:00,,609,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Conceição,Gama
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
+2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Comunidade Nossa Senhora Auxiliadora,Solenidades e festas,São João Bosco,Núcleo Bandeirante
+2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Comunidade Nossa Senhora Aparecida,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-31,20:00,,570,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-31,20:00,,608,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora de Fátima,Gama
 2026-12-31,20:00,,611,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora Auxiliadora dos Cristãos,Gama
@@ -129,6 +138,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,09:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,09:00,,1067,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
 2027-01-01,09:00,,636,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Divino Espírito Santo (Curralinho),Solenidades e festas,São José,Brazlândia
+2027-01-01,09:30,,566,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2027-01-01,10:00,,541,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2027-01-01,11:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,11:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
@@ -159,6 +169,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Camilo de Lellis,Asa Sul
 2027-01-01,19:00,,630,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Maria de Nazaré,Samambaia
 2027-01-01,19:00,,630,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Nossa Senhora do Monte Calvário,Solenidades e festas,Maria de Nazaré,Samambaia
+2027-01-01,19:00,,566,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-01-01,20:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras

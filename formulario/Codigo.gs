@@ -183,5 +183,5 @@ function horas_(txt) {
 }
 
 function doGet() {
-  return ContentService.createTextOutput("Formulário Onde tem missa? · DF: no ar.");
+  return ContentService.createTextOutput("Formulário Missa no DF: no ar · CÓDIGO NOVO (versão 16/12).");
 }

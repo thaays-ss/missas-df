@@ -126,6 +126,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,09:00,,1067,Missa de Natal,Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
 2026-12-25,09:00,,636,Missa de Natal,Missa,na Capela Divino Espírito Santo (Curralinho),Solenidades e festas,São José,Brazlândia
 2026-12-25,09:00,,587,Missa de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
+2026-12-25,09:00,,7867,Missa de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-25,09:30,,566,Missa de Natal,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
 2026-12-25,09:30,,547,Missa de Natal,Missa,,Solenidades e festas,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-25,09:30,,634,Missa de Natal,Missa,,Solenidades e festas,São Sebastião,Brazlândia
@@ -207,6 +208,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,501,Missa de Natal,Missa,,Solenidades e festas,Santa Cruz e Santa Edwiges,Asa Sul
 2026-12-25,19:00,,554,Missa de Natal,Missa,,Solenidades e festas,São José Operário,Asa Norte
 2026-12-25,19:00,,628,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora das Graças,Samambaia
+2026-12-25,19:00,,7867,Missa de Natal,Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
@@ -405,6 +407,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-11,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-01-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-01-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-01-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -439,6 +442,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-02-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-02-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-02-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-02-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-02-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-02-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-02-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -475,6 +479,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-03-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-03-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-03-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-03-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-03-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-03-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-03-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -513,6 +518,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-04-12,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-04-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
 2027-04-12,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
+2027-04-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-04-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-04-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-04-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -549,6 +555,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-05-10,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-05-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-05-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-05-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-05-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-05-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -582,6 +589,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-06-08,15:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-06-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-06-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-06-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-06-13,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-06-14,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
@@ -620,6 +628,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-07-12,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-07-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
 2027-07-12,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
+2027-07-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-07-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-07-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-07-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -654,6 +663,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-08-09,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-08-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-08-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-08-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-08-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-08-16,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -689,6 +699,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-09-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-09-12,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-09-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-09-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-09-13,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-09-13,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-09-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
@@ -727,6 +738,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-10-11,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-10-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-10-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-10-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-10-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-10-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -761,6 +773,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-11-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-11-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-11-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-11-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-11-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-11-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2027-11-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -797,6 +810,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-12-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2027-12-12,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,Maria de Nazaré,Samambaia
 2027-12-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2027-12-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-12-13,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-12-13,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2027-12-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
@@ -835,6 +849,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-10,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,Bom Jesus,Asa Sul
 2028-01-11,19:30,,90010,Missa votiva,Missa,,Votiva,Mosteiro de São Bento,Lago Sul
 2028-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,Nossa Senhora de Guadalupe,Asa Sul
+2028-01-12,19:30,,7867,Missa com Bênção das Rosas,Missa,,Votiva,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2028-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,São Camilo de Lellis,Asa Sul
 2028-01-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001

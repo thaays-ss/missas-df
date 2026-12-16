@@ -687,7 +687,9 @@ function espDia(dia){const {d,wd}=agoraSP();const D=new Date(d.getFullYear(),d.g
 // Natal e Ano-Novo: se a igreja divulgou as missas do dia (24, 25, 31/12 e 01/01), elas substituem as missas da semana
 const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
 function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
- if(!DIAS_FESTA.includes(iso.slice(5)))return R.concat(E);
+ // em qualquer dia, linhas chamadas "Confissões" ou "Sem confissões" trocam as confissões da semana daquela igreja (mutirão não troca, só soma)
+ if(!DIAS_FESTA.includes(iso.slice(5))){const troca=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit)).map(e=>e.pid));
+  return R.filter(r=>!(r.tipo===1&&troca.has(r.pid))).concat(E)}
  const subs=new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid));
  // o mesmo vale para confissões: a especial do dia substitui a da semana; linha sem horário ("Sem confissões") só esconde a da semana
  const subC=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1).map(e=>e.pid));

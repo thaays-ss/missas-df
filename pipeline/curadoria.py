@@ -314,6 +314,17 @@ def aplica(caminho, h, p, avisos):
             occ.append(dict(data=d.isoformat(), inicio=hi or "", fim=hf or "", paroquia_id=pid, celebracao=tit or tipo,
                             tipo=tipo, obs=obs, categoria=cat))
     especiais = pd.DataFrame(occ, columns=["data", "inicio", "fim", "paroquia_id", "celebracao", "tipo", "obs", "categoria"]).sort_values(["data", "inicio"])
+    # mesma igreja, dia e hora: a solenidade (ex.: 01/01) fica e a votiva que coincide vira observação
+    chave = ["data", "inicio", "paroquia_id", "tipo"]
+    sol = especiais[especiais.categoria == "Solenidades e festas"]
+    if len(sol):
+        sk = set(map(tuple, sol[chave].values))
+        bate = especiais.apply(lambda r: r.categoria == "Votiva" and tuple(r[chave]) in sk, axis=1)
+        for _, v in especiais[bate].iterrows():
+            m = (especiais.categoria == "Solenidades e festas") & (especiais[chave] == v[chave]).all(axis=1)
+            nota = f"também {v.celebracao}"
+            especiais.loc[m, "obs"] = especiais.loc[m, "obs"].map(lambda o: o if nota in o else (f"{o} · {nota}" if o else nota))
+        especiais = especiais[~bate].reset_index(drop=True)
     if ocultas:
         p = p[~p.paroquia_id.isin(ocultas)].reset_index(drop=True)
         h = h[~h.paroquia_id.isin(ocultas)].reset_index(drop=True)

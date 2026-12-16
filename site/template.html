@@ -688,7 +688,9 @@ const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
 function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
  if(!DIAS_FESTA.includes(iso.slice(5)))return R.concat(E);
  const subs=new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid));
- return R.filter(r=>!(r.tipo===0&&subs.has(r.pid))).concat(E)}
+ // o mesmo vale para confissões: a especial do dia substitui a da semana; linha sem horário ("Sem confissões") só esconde a da semana
+ const subC=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1).map(e=>e.pid));
+ return R.filter(r=>!(r.tipo===0&&subs.has(r.pid))&&!(r.tipo===1&&subC.has(r.pid))).concat(E)}
 function filtra(tipo,dia,min,hoje){const q=norm(st.q);
  return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
   (st.hora==='agora'?(!hoje||mins(r)>=min||aberto(r,min)):st.hora==='todo'?true:periodo(r.h)===+st.hora)).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome))}
@@ -896,7 +898,7 @@ function natDados(){
  const missa=ESP.filter(e=>e.tipo!==1&&e.tipo!==2&&(e.data===a24||e.data===a25)&&natalina(e)&&ok(e));
  const galo=e=>(e.data===a24&&e.ini>='23:00')||(e.data===a25&&e.ini&&e.ini<'03:00');
  return {d24:missa.filter(e=>e.data===a24&&!galo(e)),galo:missa.filter(galo),d25:missa.filter(e=>e.data===a25&&!galo(e)),
-  conf:ESP.filter(e=>e.tipo===1&&e.data>=hoje&&e.data<=a25&&ok(e)).sort((x,y)=>(x.data+x.ini).localeCompare(y.data+y.ini))}
+  conf:ESP.filter(e=>e.tipo===1&&e.ini&&e.data>=hoje&&e.data<=a25&&ok(e)).sort((x,y)=>(x.data+x.ini).localeCompare(y.data+y.ini))}
 }
 const natH=h=>{if(!h)return '—';const [a,b]=h.split(':');return (+a)+'h'+(b==='00'?'':b)};
 function natCard(e,conf){

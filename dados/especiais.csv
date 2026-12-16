@@ -107,6 +107,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,20:00,,558,Missa da Noite de Natal,Missa,,Solenidades e festas,São José Operário,Candangolândia
 2026-12-24,20:00,,638,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santa Clara e São Francisco de Assis,Jardim Botânico
 2026-12-24,20:00,,672,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São Vicente de Paulo,Planaltina
+2026-12-24,20:00,,628,Missa do Galo,Missa,,Solenidades e festas,Nossa Senhora das Graças,Samambaia
 2026-12-24,23:00,,659,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora da Esperança,Vicente Pires
 2026-12-25,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
 2026-12-25,07:00,,1067,Missa de Natal,Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
@@ -207,6 +208,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,601,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Glória,Ceilândia
 2026-12-25,19:00,,501,Missa de Natal,Missa,,Solenidades e festas,Santa Cruz e Santa Edwiges,Asa Sul
 2026-12-25,19:00,,554,Missa de Natal,Missa,,Solenidades e festas,São José Operário,Asa Norte
+2026-12-25,19:00,,628,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora das Graças,Samambaia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira

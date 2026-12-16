@@ -133,6 +133,7 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .bd.b4{background:#C9A24A;color:#0B2F42}.bd.b1{background:#F5EEDC;color:#7A5A12}.bd.b2{background:#DDEDF3;color:#084D6E}.bd.b3{background:#E2EFE6;color:#2F6B57}
 .nm1{display:flex;align-items:center;gap:6px;min-width:0}
 .item .n .nota{font-size:11.5px;color:#2F6B57;font-style:italic;white-space:normal;line-height:1.35}
+.item .n .nota.ob{color:#5B6B73}
 .ganote{position:fixed;left:16px;bottom:16px;z-index:2000;max-width:420px;background:var(--ink);color:#F3F5F9;border-radius:10px;padding:12px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;line-height:1.4;box-shadow:0 8px 24px rgba(11,47,66,.25)}
 .ganote span{flex:1 1 220px}.ganote button{all:unset;cursor:pointer;font-weight:600;padding:6px 12px;border-radius:99px;background:#fff;color:var(--ink)}.ganote button.lnk{background:none;color:#CFDFE7;text-decoration:underline;padding:6px 4px}
 .ganote button:focus-visible{outline:2px solid var(--gold)}.ganote[hidden]{display:none}
@@ -610,8 +611,8 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const naDia=i=>(i===0||i===6?'no ':'na ')+DIA_CURTO[i];
 const $=id=>document.getElementById(id);
 
-// linhas: [pid,tipo,wd,inicio,fim,hora,aprox,atual,fonte,local]
-const R=DATA.rows.map(r=>{const p=DATA.par[r[0]]; return {pid:r[0],tipo:r[1],wd:r[2],ini:r[3],fim:r[4],h:r[5],aprox:r[6],atual:r[7],fonte:r[8],local:r[9],nome:p[0],bairro:p[1],reg:p[2],lat:p[3],lng:p[4],rota:p[5],busca:norm(p[0]+' '+p[1]+' '+p[2])}});
+// linhas: [pid,tipo,wd,inicio,fim,hora,aprox,atual,fonte,local,obs]
+const R=DATA.rows.map(r=>{const p=DATA.par[r[0]]; return {pid:r[0],tipo:r[1],wd:r[2],ini:r[3],fim:r[4],h:r[5],aprox:r[6],atual:r[7],fonte:r[8],local:r[9],obs:r[10]||'',nome:p[0],bairro:p[1],reg:p[2],lat:p[3],lng:p[4],rota:p[5],busca:norm(p[0]+' '+p[1]+' '+p[2])}});
 const ESP=(DATA.esp||[]).map(e=>{const p=DATA.par[e[3]]||['', '', '', null, null, '#', '', ''];return {data:e[0],ini:e[1],fim:e[2],pid:e[3],tit:e[4],tipo:e[5],obs:e[6],cat:e[7]||0,nome:p[0],bairro:p[1],reg:p[2],lat:p[3],lng:p[4],rota:p[5],busca:norm(p[0]+' '+p[1]+' '+p[2]+' '+e[4]+' '+e[6])}});
 const periodo=h=>h<12?0:h<18?1:2;
 const mins=r=>Math.round(r.h*60);
@@ -682,7 +683,7 @@ const aberto=(r,m)=>!!r.fim&&mins(r)<=m&&fimMin(r)>m;
 const CAT_N=['','Votiva','Solenidades e festas','Destaque'];
 const NOTA_PALAVRA='Celebração da Palavra: não é missa. Tem as leituras e, em geral, a comunhão, mas sem a consagração.';
 function espDia(dia){const {d,wd}=agoraSP();const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7));const iso=ymd(D);
- return ESP.filter(e=>e.data===iso&&e.ini).map(e=>({pid:e.pid,tipo:e.tipo===3?0:e.tipo,wd:dia,ini:e.ini,fim:e.fim,h:hm(e.ini)/60,aprox:0,nome:e.nome,bairro:e.bairro,reg:e.reg,lat:e.lat,lng:e.lng,rota:e.rota,busca:e.busca,esp:e.cat,tit:e.tit,palavra:e.tipo===3}))}
+ return ESP.filter(e=>e.data===iso&&e.ini).map(e=>({pid:e.pid,tipo:e.tipo===3?0:e.tipo,wd:dia,ini:e.ini,fim:e.fim,h:hm(e.ini)/60,aprox:0,nome:e.nome,bairro:e.bairro,reg:e.reg,lat:e.lat,lng:e.lng,rota:e.rota,busca:e.busca,esp:e.cat,tit:e.tit,obs:e.obs||'',palavra:e.tipo===3}))}
 // Natal e Ano-Novo: se a igreja divulgou as missas do dia (24, 25, 31/12 e 01/01), elas substituem as missas da semana
 const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
 function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
@@ -698,7 +699,7 @@ function itemHTML(r,m,hoje){let cls='none',txt='—';
  if(hoje){const dif=mins(r)-m;if(is24(r)){cls='hot';txt='aberta 24h'}else if(aberto(r,m)){cls='hot';txt='até '+r.fim}else{cls=dif<0?'past':dif<=15?'hot':'';txt=dif<0?'já começou':emTxt(dif)}}
  const sub=(r.palavra?'Celebração da Palavra':r.tit?r.tit:TIPOS[r.tipo])+(is24(r)?' 24h':r.fim?' até '+r.fim:'')+(r.aprox?' (aprox.)':'')+' · '+(r.bairro||r.reg);
  const bd=r.palavra?'<span class="bd b3">Não é missa</span>':r.esp?`<span class="bd b${r.esp===3?4:r.esp}">${r.esp===1?'Votiva':r.esp===3?'Destaque':'Solenidade/festa'}</span>`:'';
- return `<div class="item"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
+ return `<div class="item"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${r.obs&&r.obs!==r.tit?`<span class="nota ob">${esc(r.obs)}</span>`:''}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
 function renderAgora(){
  const {d,wd,min}=agoraSP();
  montaSelects(wd);

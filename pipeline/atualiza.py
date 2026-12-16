@@ -121,7 +121,8 @@ def para_site(h, p, esp, gerado):
     rows = []
     for r in h.itertuples():
         rows.append([int(r.paroquia_id), TIPOS.index(r.tipo), WD[r.dia], r.inicio, r.fim if isinstance(r.fim, str) else "",
-                     round(float(r.hora_num), 4), int(bool(r.aproximado)), str(r.atualizado_em), FONTES.index(r.fonte), r.local])
+                     round(float(r.hora_num), 4), int(bool(r.aproximado)), str(r.atualizado_em), FONTES.index(r.fonte), r.local,
+                     r.obs if isinstance(r.obs, str) and r.fonte == curadoria.FONTE else ""])
     CAT = {"": 0, "Votiva": 1, "Solenidades e festas": 2, "Destaque": 3}
     E = [[r.data, r.inicio, r.fim, int(r.paroquia_id), r.celebracao, curadoria.TIPOS_ESP.index(r.tipo), r.obs, CAT.get(r.categoria, 0)]
          for r in esp.itertuples()]
@@ -212,7 +213,7 @@ def main():
                              "Provável problema na planilha (coluna apagada?). Site NÃO foi atualizado.")
 
     cols_h = ["paroquia_id", "paroquia", "tipo", "dia_semana", "horario", "inicio", "fim", "hora_num", "faixa_horario",
-              "local", "aproximado", "regiao", "bairro", "endereco", "latlng", "como_chegar", "fonte", "atualizado_em"]
+              "local", "aproximado", "regiao", "bairro", "endereco", "latlng", "como_chegar", "fonte", "atualizado_em", "obs"]
     novo_csv = h.reindex(columns=cols_h).to_csv(index=False)
     esp_f = DADOS / "especiais.csv"
     esp_out = esp.merge(p[["paroquia_id", "paroquia", "bairro"]], on="paroquia_id", how="left")

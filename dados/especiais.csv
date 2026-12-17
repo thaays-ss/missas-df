@@ -193,7 +193,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,10:00,,488,Missa de Natal,Missa,,Solenidades e festas,Santuário Santo Antônio,Asa Sul
 2026-12-25,10:00,,545,Missa de Natal,Missa,,Solenidades e festas,Divino Espírito Santo Paráclito,Park Way
 2026-12-25,10:00,,655,Missa de Natal,Missa,,Solenidades e festas,São Francisco - Vicente Pires,Vicente Pires
-2026-12-25,10:00,,620,Missa de Natal,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
+2026-12-25,10:00,,620,Missa de Natal,Missa,na Capela,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-25,10:30,,587,Missa de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2026-12-25,10:30,,528,Missa de Natal,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-25,10:30,,615,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
@@ -295,7 +295,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:30,,676,Missa de Natal,Missa,na Capela São Miguel Arcanjo,Solenidades e festas,Divino Espírito Santo,Planaltina
 2026-12-25,19:30,,643,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora Aparecida,São Sebastião
 2026-12-25,19:30,,615,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
-2026-12-25,19:30,,620,Missa de Natal,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
+2026-12-25,19:30,,620,Missa de Natal,Missa,na Matriz,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-25,20:00,,642,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santa Maria dos Pobres,Paranoá
 2026-12-25,20:00,,638,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santa Clara e São Francisco de Assis,Jardim Botânico
@@ -390,6 +390,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,20:00,,545,Missa de Ano-Novo,Missa,,Solenidades e festas,Divino Espírito Santo Paráclito,Park Way
 2026-12-31,20:00,,4539,Missa de Ano-Novo,Missa,,Solenidades e festas,São José Operário,Samambaia
 2026-12-31,21:00,,3403,Missa de Ano-Novo,Missa,"vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
+2026-12-31,21:00,,620,Missa de Ano-Novo,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-31,22:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-01,,,547,Sem confissões,Confissão,não haverá confissões,,Santuário Basílica São Francisco de Assis,Asa Norte
 2027-01-01,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
@@ -455,6 +456,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,18:30,,541,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2027-01-01,18:30,,549,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-01,18:30,,528,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
+2027-01-01,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-01-01,19:00,,7867,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Paróquia Bem-Aventurada Virgem Maria de Guadalupe,Ceilândia
 2027-01-01,19:00,,662,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São Gabriel Arcanjo,Recanto das Emas
 2027-01-01,19:00,,582,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Imaculado Coração de Maria,Taguatinga
@@ -497,6 +499,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:30,,672,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São Vicente de Paulo,Planaltina
 2027-01-01,19:30,,587,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2027-01-01,19:30,,615,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
+2027-01-01,19:30,,620,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2027-01-01,20:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-01-01,20:00,,642,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Santa Maria dos Pobres,Paranoá
@@ -537,6 +540,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-02-05,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-02-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-02-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-02-05,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-02-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-02-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-02-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -574,6 +578,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-03-05,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-03-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-03-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-03-05,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-03-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-03-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-03-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -610,6 +615,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-04-02,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-04-02,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-04-02,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-04-02,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-04-02,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-04-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-04-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -656,6 +662,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-05-07,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-05-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-05-07,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-05-07,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-05-07,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-05-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-05-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -684,6 +691,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-06-04,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-06-04,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-06-04,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-06-04,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-06-04,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-06-04,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-06-04,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -720,6 +728,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-07-02,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-07-02,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-07-02,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-07-02,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-07-02,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-07-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-07-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -760,6 +769,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-08-06,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-08-06,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-08-06,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-08-06,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-08-06,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-08-06,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-08-06,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -793,6 +803,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-09-03,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-09-03,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-09-03,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-09-03,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-09-03,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-09-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-09-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -829,6 +840,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-10-01,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-10-01,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-10-01,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-10-01,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-10-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,Imaculada Conceição de Maria,Taguatinga
 2027-10-01,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-10-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
@@ -868,6 +880,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-11-05,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-11-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-11-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-11-05,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-11-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-11-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-11-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -904,6 +917,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-12-03,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-12-03,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-12-03,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-12-03,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-12-03,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2027-12-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-12-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
@@ -950,6 +964,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-07,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2028-01-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2028-01-07,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2028-01-07,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2028-01-07,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
 2028-01-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2028-01-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia

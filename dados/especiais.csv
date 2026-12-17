@@ -142,6 +142,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,20:00,,669,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora da Providência,Santa Maria
 2026-12-24,20:00,,545,Missa da Noite de Natal,Missa,,Solenidades e festas,Divino Espírito Santo Paráclito,Park Way
 2026-12-24,20:00,,583,Missa da Noite de Natal,Missa,,Solenidades e festas,Imaculada Conceição,Taguatinga
+2026-12-24,20:00,,620,Missa da Noite de Natal,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-24,22:30,,655,Missa da Noite de Natal,Missa,,Solenidades e festas,São Francisco - Vicente Pires,Vicente Pires
 2026-12-24,23:00,,659,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora da Esperança,Vicente Pires
 2026-12-25,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
@@ -192,6 +193,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,10:00,,488,Missa de Natal,Missa,,Solenidades e festas,Santuário Santo Antônio,Asa Sul
 2026-12-25,10:00,,545,Missa de Natal,Missa,,Solenidades e festas,Divino Espírito Santo Paráclito,Park Way
 2026-12-25,10:00,,655,Missa de Natal,Missa,,Solenidades e festas,São Francisco - Vicente Pires,Vicente Pires
+2026-12-25,10:00,,620,Missa de Natal,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-25,10:30,,587,Missa de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2026-12-25,10:30,,528,Missa de Natal,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-25,10:30,,615,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
@@ -293,6 +295,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:30,,676,Missa de Natal,Missa,na Capela São Miguel Arcanjo,Solenidades e festas,Divino Espírito Santo,Planaltina
 2026-12-25,19:30,,643,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora Aparecida,São Sebastião
 2026-12-25,19:30,,615,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
+2026-12-25,19:30,,620,Missa de Natal,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-25,20:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-25,20:00,,642,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santa Maria dos Pobres,Paranoá
 2026-12-25,20:00,,638,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santa Clara e São Francisco de Assis,Jardim Botânico

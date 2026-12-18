@@ -1,10 +1,5 @@
 {
  "lit": {
-  "2026-12-17": [
-   "5ª feira da 3ª Semana do Advento",
-   "Mt 1,1-17",
-   "Roxo"
-  ],
   "2026-12-18": [
    "6ª feira da 3ª Semana do Advento",
    "Mt 1,18-24",
@@ -39,6 +34,11 @@
    "Natal do Senhor (Missa da Noite)",
    "Lc 2, 1-14",
    "Branco"
+  ],
+  "2026-12-25": [
+   "Natal de Nosso Senhor Jesus Cristo, Solenidade",
+   "Jo 1, 1-18",
+   "Branco"
   ]
  },
  "folh": [
@@ -59,7 +59,7 @@
   ],
   [
    "2026-12-25",
-   "Natal Dia",
+   "Natal de Nosso Senhor Jesus Cristo, Solenidade",
    "https://arqbrasilia.com.br/wp-content/uploads/2026/12/06-Povo-Deus-62-25_12_NATAL-Dia-Prova-Final-1.pdf"
   ]
  ]

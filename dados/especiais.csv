@@ -17,6 +17,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,07:30,,1180455,Missa,Missa,,,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-24,07:30,,531,Missa,Missa,4ª semana do Advento,,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-24,08:00,,601,Missa,Missa,na Capela · última missa do Advento,,Nossa Senhora da Glória,Ceilândia
+2026-12-24,08:00,,542,Missa,Missa,4ª semana do Advento,,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-24,08:30,,541,Missa,Missa,,,São Pedro de Alcântara,Lago Sul
 2026-12-24,09:00,11:30,547,Confissões,Confissão,,,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-24,12:00,,1180455,Missa da Vigília de Natal,Missa,,Solenidades e festas,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -40,6 +41,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,17:00,,538,Missa da Noite de Natal,Missa,,Solenidades e festas,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2026-12-24,17:00,18:30,531,Confissões,Confissão,,,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-24,17:00,,535,Missa da Noite de Natal,Missa,nas Tendas,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
+2026-12-24,17:00,,1118879,Missa da Noite de Natal,Missa,,Solenidades e festas,Santuário Mãe Rainha de Schoenstatt,DF-001
 2026-12-24,18:00,,540,Missa da Noite de Natal,Missa,,Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-24,18:00,,592,Missa da Noite de Natal,Missa,na Capela Anunciação,Solenidades e festas,São José Operário,Ceilândia
 2026-12-24,18:00,,592,Missa da Noite de Natal,Missa,na Capela Espírito Santo,Solenidades e festas,São José Operário,Ceilândia
@@ -103,6 +105,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,578,Missa da Noite de Natal,Missa,,Solenidades e festas,São João Batista,Taguatinga
 2026-12-24,19:00,,610,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora Aparecida,Gama
 2026-12-24,19:00,,535,Missa da Noite de Natal,Missa,nas Tendas,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
+2026-12-24,19:00,,624,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Santa Luzia,Samambaia
+2026-12-24,19:00,,624,Missa da Noite de Natal,Missa,na Capela São José Operário,Solenidades e festas,Santa Luzia,Samambaia
+2026-12-24,19:00,,624,Missa da Noite de Natal,Missa,na Capela Santo Antônio Maria Zaccaria,Solenidades e festas,Santa Luzia,Samambaia
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,609,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Conceição,Gama
@@ -176,6 +181,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,08:00,,601,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Glória,Ceilândia
 2026-12-25,08:00,,676,Missa de Natal,Missa,na Matriz,Solenidades e festas,Divino Espírito Santo,Planaltina
 2026-12-25,08:00,,610,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora Aparecida,Gama
+2026-12-25,08:00,,542,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-25,08:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,08:30,,1180455,Missa de Natal,Missa,,Solenidades e festas,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -216,9 +222,12 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,10:00,,660,Missa de Natal,Missa,na Capela Santa Rita de Cássia,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
 2026-12-25,10:00,,660,Missa de Natal,Missa,na Capela Nossa Senhora das Graças,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
 2026-12-25,10:00,,535,Missa de Natal,Missa,no Templo,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
+2026-12-25,10:00,,624,Missa de Natal,Missa,na Capela Santo Antônio Maria Zaccaria,Solenidades e festas,Santa Luzia,Samambaia
+2026-12-25,10:00,,624,Missa de Natal,Missa,na Capela São José Operário,Solenidades e festas,Santa Luzia,Samambaia
 2026-12-25,10:30,,587,Missa de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2026-12-25,10:30,,528,Missa de Natal,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-25,10:30,,615,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
+2026-12-25,10:30,,1118879,Missa de Natal,Missa,,Solenidades e festas,Santuário Mãe Rainha de Schoenstatt,DF-001
 2026-12-25,11:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-25,11:00,,3403,Missa de Natal,Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-25,11:00,,529,Missa de Natal,Missa,,Solenidades e festas,São Camilo de Lellis,Asa Sul
@@ -229,6 +238,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,11:00,,1180455,Missa de Natal,Missa,,Solenidades e festas,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-25,12:00,,563,Missa de Natal,Missa,,Solenidades e festas,Maria Imaculada,Guará II
 2026-12-25,12:00,,610,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora Aparecida,Gama
+2026-12-25,12:00,,542,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-25,12:15,,541,Missa de Natal,Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2026-12-25,12:15,,549,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-25,12:15,,547,Missa de Natal,Missa,,Solenidades e festas,Santuário Basílica São Francisco de Assis,Asa Norte
@@ -313,6 +323,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,538,Missa de Natal,Missa,,Solenidades e festas,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2026-12-25,19:00,,535,Missa de Natal,Missa,no Templo,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
 2026-12-25,19:00,,7860,Missa de Natal,Missa,na Matriz,Solenidades e festas,Paróquia São Sebastião,São Sebastião
+2026-12-25,19:00,,624,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santa Luzia,Samambaia
+2026-12-25,19:00,,542,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira
@@ -346,6 +358,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,07:30,,529,Missa,Missa,,,São Camilo de Lellis,Asa Sul
 2026-12-31,07:30,,531,Missa,Missa,Oitava de Natal,,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-31,08:00,,601,Missa,Missa,na Capela · 7º dia da Oitava de Natal,,Nossa Senhora da Glória,Ceilândia
+2026-12-31,08:00,,542,Missa,Missa,Oitava de Natal,,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-31,08:30,,541,Missa,Missa,,,São Pedro de Alcântara,Lago Sul
 2026-12-31,09:00,11:30,547,Confissões,Confissão,,,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-31,16:00,18:30,547,Confissões,Confissão,,,Santuário Basílica São Francisco de Assis,Asa Norte
@@ -358,6 +371,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,17:00,,1812,Missa de Ano-Novo,Missa,na Capela,Solenidades e festas,Paróquia São Rafael Arcanjo,Recanto das Emas
 2026-12-31,17:00,19:00,531,Confissões,Confissão,,,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-31,17:00,,535,Missa de Ano-Novo,Missa,nas Tendas,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
+2026-12-31,17:00,,1118879,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Mãe Rainha de Schoenstatt,DF-001
+2026-12-31,17:00,,542,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-31,17:30,,530,Missa de Ano-Novo,Missa,"começa com Exposição do Santíssimo e Te Deum, depois a missa",Solenidades e festas,Nossa Senhora do Carmo,Asa Sul
 2026-12-31,18:00,,7662,Missa de Ano-Novo,Missa,,Solenidades e festas,Paróquia São João Paulo II,Guará I
 2026-12-31,18:00,,652,Missa de Ano-Novo,Missa,"Vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,Nossa Senhora Auxiliadora,Vicente Pires
@@ -366,6 +381,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,18:00,,607,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Carmo,Gama
 2026-12-31,18:00,,563,Missa de Ano-Novo,Missa,,Solenidades e festas,Maria Imaculada,Guará II
 2026-12-31,18:00,,555,Missa de Ano-Novo,Missa,,Solenidades e festas,Mãe da Divina Misericórdia,Asa Norte
+2026-12-31,18:00,,666,Te Deum com Adoração Eucarística,Adoração,"na Matriz, antes da missa das 19h",,Sagrada Família de Nazaré,Santa Maria
 2026-12-31,18:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,18:30,,528,Missa de Ano-Novo,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-31,19:00,,531,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
@@ -406,6 +422,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,19:00,,578,Missa de Ano-Novo,Missa,,Solenidades e festas,São João Batista,Taguatinga
 2026-12-31,19:00,,641,Adoração ao Santíssimo,Adoração,antes da missa das 20h,,São Francisco de Assis,Núcleo Rural Nova Betânia
 2026-12-31,19:00,,538,Missa de Ano-Novo,Missa,,Solenidades e festas,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2026-12-31,19:00,,666,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
+2026-12-31,19:00,,542,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
@@ -450,6 +468,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,08:00,,636,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São José,Brazlândia
 2027-01-01,08:00,,547,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Basílica São Francisco de Assis,Asa Norte
 2027-01-01,08:00,,601,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Nossa Senhora da Glória,Ceilândia
+2027-01-01,08:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2027-01-01,08:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,09:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,09:00,,1067,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
@@ -472,8 +491,10 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,10:00,,538,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-01-01,10:00,,660,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Santa Rita de Cássia,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
 2027-01-01,10:00,,660,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Nossa Senhora das Graças,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
+2027-01-01,10:00,,666,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2027-01-01,10:30,,587,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
 2027-01-01,10:30,,615,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Nossa Senhora da Imaculada Conceição,Sobradinho
+2027-01-01,10:30,,1118879,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-01-01,11:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,11:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,11:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Camilo de Lellis,Asa Sul
@@ -483,6 +504,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,11:00,,510,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário São João Bosco,Asa Sul
 2027-01-01,12:00,,585,"Missa de Santa Maria, Mãe de Deus",Missa,também Missa das Rosas de Santa Teresinha,Solenidades e festas,Imaculada Conceição de Maria,Taguatinga
 2027-01-01,12:00,,563,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Maria Imaculada,Guará II
+2027-01-01,12:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2027-01-01,12:15,,541,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2027-01-01,12:15,,549,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-01,12:15,,547,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Basílica São Francisco de Assis,Asa Norte
@@ -548,6 +570,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:00,,641,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Francisco de Assis,Núcleo Rural Nova Betânia
 2027-01-01,19:00,,538,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-01-01,19:00,,7860,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Paróquia São Sebastião,São Sebastião
+2027-01-01,19:00,,666,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
+2027-01-01,19:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho

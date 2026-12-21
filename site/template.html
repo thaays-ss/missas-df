@@ -496,12 +496,11 @@ footer b{color:var(--ink);font-weight:600}
   <a class="navpar mob" href="/formulario/" data-form="menu-celular">Atualizar</a>
   <a class="ig mob" href="https://www.instagram.com/missanodf/" target="_blank" rel="noopener" data-ig="menu-celular" aria-label="Siga o Missa no DF no Instagram (@missanodf)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
   <nav>
-    <button data-p="agora" class="on">Agora</button>
+    <button data-p="agora" class="on">Missa agora</button>
     <button data-p="natal" class="natbtn" hidden>Missa de Natal</button>
-    <button data-p="anonovo" class="natbtn anobtn" hidden>Missa de Ano-Novo</button>
+    <button data-p="anonovo" class="natbtn anobtn" hidden>Solenidade Santa Maria</button>
     <button data-p="conf">Confissão à noite</button>
     <button data-p="esp">Especiais</button>
-    <button data-p="num">Números da base</button>
     <button data-p="quem">Quem somos</button>
     <a class="navpar" href="/formulario/" data-form="menu">Atualizar horários</a>
     <a class="ig" href="https://www.instagram.com/missanodf/" target="_blank" rel="noopener" data-ig="menu" aria-label="Siga o Missa no DF no Instagram (@missanodf)" title="@missanodf no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
@@ -552,7 +551,7 @@ footer b{color:var(--ink);font-weight:600}
         <span class="small" style="margin-bottom:8px" id="heatSub"></span>
         <div class="heat" id="heat1"></div>
       </div>
-      <div class="natal anoban" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
+      <div class="natal anoban" data-natal hidden><span class="k">Solenidade de Santa Maria, Mãe de Deus · 31/12 e 01/01</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
       <div class="espbox" id="espHoje" hidden></div>
       <div class="ded" id="ded"></div>
     </div>
@@ -592,7 +591,7 @@ footer b{color:var(--ink);font-weight:600}
       </div>
     </div>
   </div>
-  <div class="natal anoban natal-esp" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
+  <div class="natal anoban natal-esp" data-natal hidden><span class="k">Solenidade de Santa Maria, Mãe de Deus · 31/12 e 01/01</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
   <div class="ebar">
     <div class="echips" id="ecat" role="group" aria-label="Categoria"></div>
     <div class="echips sub" id="esub" role="group" aria-label="Celebração"></div>
@@ -679,11 +678,11 @@ footer b{color:var(--ink);font-weight:600}
 <!-- MISSA DE ANO-NOVO -->
 <section class="page" id="pg-anonovo">
 <div class="acol" id="anoColeta" hidden>
-  <span class="k">VÉSPERA E SANTA MARIA, MÃE DE DEUS · 31/12 E 01/01</span>
-  <h1>Missas de Ano-Novo</h1>
+  <span class="k">VÉSPERA E SOLENIDADE · 31/12 E 01/01</span>
+  <h1>Solenidade de Santa Maria, Mãe de Deus</h1>
   <p>Estamos reunindo os horários das missas de <b>31 de dezembro</b> e da <b>Solenidade de 1º de janeiro</b> nas paróquias do DF. A página com todas as missas abre no dia <b>26/12</b>.</p>
   <p><b>A sua paróquia já divulgou os horários?</b> Manda pra gente em 2 minutos. Vale para a equipe da paróquia e para paroquianos.</p>
-  <a class="bt" href="/formulario/" data-form="anonovo-coleta">Informar horários de Ano-Novo</a>
+  <a class="bt" href="/formulario/" data-form="anonovo-coleta">Informar horários da Solenidade</a>
  </div>
 <div class="ano">
  <header class="ahero">
@@ -1052,7 +1051,7 @@ function renderNum(){
 
 // ---------- eventos
 // ---------- Google Analytics
-const ABA_N={agora:'Agora',natal:'Missa de Natal',anonovo:'Missa de Ano-Novo',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
+const ABA_N={agora:'Agora',natal:'Missa de Natal',anonovo:'Solenidade Santa Maria',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
 function ga(ev,p){try{if(window.gtag)gtag('event',ev,Object.assign({aba:abaAtual},p||{}))}catch(e){}}
 function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
 let _bt;function gaBusca(v,aba){clearTimeout(_bt);v=(v||'').trim();if(v.length<3)return;_bt=setTimeout(()=>ga('search',{search_term:v.toLowerCase()}),1500)}
@@ -1230,7 +1229,7 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const g=String(DATA.gerado||'');const m=g.match(/^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?/);$('gerado').textContent=m?`Base atualizada em ${m[3]}/${m[2]}/${m[1]}${m[4]?' às '+m[4]:''}.`:''})();
 (()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Missa no DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
 (()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>x.innerHTML='Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a>');document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>x.innerHTML='Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas da Solenidade →</a>');document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
 let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else gaPage('agora');

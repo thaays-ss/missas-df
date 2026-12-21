@@ -109,6 +109,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,19:00,,586,Missa da Noite de Natal,Missa,,Solenidades e festas,Santo Antônio,Ceilândia
 2026-12-24,19:00,,534,Missa da Noite de Natal,Missa,,Solenidades e festas,Nossa Senhora das Dores,Cruzeiro
 2026-12-24,19:00,,561,Missa da Noite de Natal,Missa,,Solenidades e festas,São Paulo Apóstolo,Guará I
+2026-12-24,19:00,,594,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São Francisco de Assis I,Ceilândia
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,636,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,São José,Brazlândia
 2026-12-24,19:30,,609,Missa da Noite de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora da Conceição,Gama
@@ -187,6 +188,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,08:00,,676,Missa de Natal,Missa,na Matriz,Solenidades e festas,Divino Espírito Santo,Planaltina
 2026-12-25,08:00,,610,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora Aparecida,Gama
 2026-12-25,08:00,,542,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
+2026-12-25,08:00,,594,Missa de Natal,Missa,na Matriz,Solenidades e festas,São Francisco de Assis I,Ceilândia
 2026-12-25,08:30,,531,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-25,08:30,,1180455,Missa de Natal,Missa,,Solenidades e festas,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-25,09:00,,570,Missa de Natal,Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
@@ -339,6 +341,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,19:00,,542,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-25,19:00,,597,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2026-12-25,19:00,,534,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora das Dores,Cruzeiro
+2026-12-25,19:00,,594,Missa de Natal,Missa,na Matriz,Solenidades e festas,São Francisco de Assis I,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,588,Missa de Natal,Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-25,19:30,,650,Missa de Natal,Missa,na Matriz,Solenidades e festas,Maria Auxiliadora,Arniqueira

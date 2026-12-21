@@ -71,6 +71,16 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .search input{all:unset;flex:1;font-size:18px;color:var(--ink);min-width:0}.search input::placeholder{color:var(--faint)}
 .ring{width:16px;height:16px;border:2px solid var(--ink);border-radius:50%;flex:none}
 .lbl{font-size:13px;font-weight:600;color:var(--ink2)}
+.subt{display:flex;flex-wrap:wrap;gap:8px}
+.subt button{all:unset;cursor:pointer;box-sizing:border-box;display:inline-flex;align-items:baseline;gap:8px;padding:11px 18px;border-radius:99px;border:1.5px solid var(--tc,var(--blue));color:var(--tc,var(--blue));background:#fff;font-weight:600;font-size:15px}
+.subt button small{font-weight:400;font-size:12.5px;opacity:.85}
+.subt button:hover{background:color-mix(in srgb,var(--tc,var(--blue)) 8%,#fff)}
+.subt button.on{background:var(--tc,var(--blue));color:#fff}
+.subt button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.subtop{padding:24px 36px 0}
+.ptit{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:40px;line-height:1;color:var(--tc,var(--blue));margin:0}
+.ptit i{width:14px;height:14px;border-radius:50%;background:var(--tc,var(--blue))}
+nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-color:#E0C27A}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .card{all:unset;cursor:pointer;height:84px;border-radius:12px;padding:0 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;background:#fff;border:1.5px solid var(--bd);color:var(--ink);box-sizing:border-box}
 .card:hover{border-color:var(--blue)}
@@ -473,7 +483,7 @@ footer b{color:var(--ink);font-weight:600}
  nav{height:44px;gap:22px;overflow-x:auto;width:100%;scrollbar-width:none}
  .bandin{padding:22px 16px;gap:16px}.dedL{font-size:27px}
  .search{height:52px;padding:0 16px}.search input{font-size:16px}
- .cards{grid-template-columns:1fr;gap:8px}
+ .cards{grid-template-columns:1fr;gap:8px}.subtop{padding:16px 16px 0}.subt{flex-wrap:nowrap;overflow-x:auto}.subt button{padding:9px 14px;font-size:14px;flex:none}.subt button:not([data-sub=hoje]) small{display:none}.ptit{font-size:32px}
  .card{height:auto;padding:12px 16px;flex-direction:row;align-items:center;justify-content:space-between}
  .card .nm{font-size:22px}.card .sb{font-size:12px;text-align:right}
  .sels{grid-template-columns:1fr 1fr;gap:8px}.sels .sel:last-child{grid-column:1/-1}
@@ -496,11 +506,11 @@ footer b{color:var(--ink);font-weight:600}
   <a class="navpar mob" href="/formulario/" data-form="menu-celular">Atualizar</a>
   <a class="ig mob" href="https://www.instagram.com/missanodf/" target="_blank" rel="noopener" data-ig="menu-celular" aria-label="Siga o Missa no DF no Instagram (@missanodf)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
   <nav>
-    <button data-p="agora" class="on">Missa agora</button>
+    <button data-p="agora" data-t="0" class="on">Missa</button>
+    <button data-p="agora" data-t="1">Confissão</button>
+    <button data-p="agora" data-t="2">Adoração</button>
     <button data-p="natal" class="natbtn" hidden>Missa de Natal</button>
     <button data-p="anonovo" class="natbtn anobtn" hidden>Solenidade Santa Maria</button>
-    <button data-p="conf">Confissão à noite</button>
-    <button data-p="esp">Especiais</button>
     <button data-p="quem">Quem somos</button>
     <a class="navpar" href="/formulario/" data-form="menu">Atualizar horários</a>
     <a class="ig" href="https://www.instagram.com/missanodf/" target="_blank" rel="noopener" data-ig="menu" aria-label="Siga o Missa no DF no Instagram (@missanodf)" title="@missanodf no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
@@ -519,14 +529,10 @@ footer b{color:var(--ink);font-weight:600}
       <span class="lit" id="lit"></span>
       <a class="folh" id="folh" target="_blank" rel="noopener" hidden></a>
     </div>
+    <h1 class="ptit" id="ptit"><i></i><span></span></h1>
     <label class="search"><span class="ring"></span><input id="q" placeholder="Buscar igreja, bairro ou região" autocomplete="off" aria-label="Buscar igreja, bairro ou região"></label>
     <div style="display:flex;flex-direction:column;gap:10px">
-      <span class="lbl">O que você procura?</span>
-      <div class="cards" id="cards">
-        <button class="card on" data-t="0"><span class="nm"><i style="background:var(--missa)"></i>Missa</span><span class="sb"></span></button>
-        <button class="card" data-t="1"><span class="nm"><i style="background:var(--conf)"></i>Confissão</span><span class="sb"></span></button>
-        <button class="card" data-t="2"><span class="nm"><i style="background:var(--ador)"></i>Adoração</span><span class="sb"></span></button>
-      </div>
+      <div class="subt" id="subt" role="group" aria-label="O que ver"></div>
       <div class="sels">
         <label class="sel"><select id="dia" aria-label="Dia"></select></label>
         <label class="sel"><select id="hora" aria-label="Horário"></select></label>
@@ -561,6 +567,7 @@ footer b{color:var(--ink);font-weight:600}
 
 <!-- CONFISSÃO -->
 <section class="page" id="pg-conf">
+  <div class="subt subtop" data-subt="conf" role="group" aria-label="O que ver"></div>
   <div class="chead">
     <div><h2>Onde me confessar depois do trabalho</h2><p>Confissões que começam a partir das 18h. A coluna “até” mostra quando o atendimento termina, quando a paróquia informa. Toque num dia para filtrar.</p></div>
     <div>
@@ -581,6 +588,7 @@ footer b{color:var(--ink);font-weight:600}
 
 <!-- ESPECIAIS -->
 <section class="page" id="pg-esp">
+  <div class="subt subtop" data-subt="esp" role="group" aria-label="O que ver"></div>
   <div class="chead">
     <div><h2>Missas e celebrações especiais</h2><p>Missas votivas, que se repetem todo mês num dia fixo, e solenidades e festas, como Natal, Nossa Senhora Aparecida e Semana Santa. As festas que mudam de data a cada ano, como Cinzas e Páscoa, são calculadas automaticamente. No dia, elas também aparecem na aba Agora.</p></div>
     <div class="efil">
@@ -917,6 +925,7 @@ function renderAgora(){
  const quando=hoje?(st.hora==='agora'?'hoje, a partir de agora':st.hora==='todo'?'hoje':'hoje '+PER[+st.hora]):naDia(dia)+(st.hora==='todo'?'':' '+PER[+st.hora]);
  document.querySelectorAll('#cards .card').forEach(c=>{const t=+c.dataset.t;c.classList.toggle('on',t===st.tipo);c.setAttribute('aria-pressed',t===st.tipo);
   c.querySelector('.sb').textContent=t===2?'Diante do Santíssimo':`${fmt(filtra(t,dia,min,hoje).length)} ${quando}`});
+ try{subtRender();const hb=$('subt').querySelector('[data-sub="hoje"]');if(hb){const nn=filtra(st.tipo,dia,min,hoje).length;hb.innerHTML=(hoje?'Hoje':'Horários')+`<small>${fmt(nn)} ${quando.replace(/^hoje,? ?/,'')||'hoje'}</small>`}navMarca(abaAtual)}catch(e){console.error(e)}
  const tn=TIPOS[st.tipo].toLowerCase();
  const lista=filtra(st.tipo,dia,min,hoje);
  const doDia=comEsp(dia).filter(r=>r.tipo===st.tipo&&r.wd===dia&&(!st.reg||r.reg===st.reg)&&(!st.q||r.busca.includes(norm(st.q)))).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome));
@@ -1186,7 +1195,7 @@ function renderNatal(){
  h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>','PREPARAÇÃO PARA O NATAL','Confissões especiais',D.conf.length?D.conf.length+' horários':'')+(D.conf.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${D.conf.map(e=>natCard(e,true)).join('')}</div>`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
  $('nlist').innerHTML=h;
  const gc=$('nlist').querySelector('[data-go-conf]');if(gc)gc.onclick=e=>{e.preventDefault();vaiPara('conf')};
- const ga2=$('nlist').querySelector('[data-go-agora]');if(ga2)ga2.onclick=e=>{e.preventDefault();vaiPara('agora');try{const b=document.querySelector('#cards .card[data-t="1"]');if(b)b.click()}catch(_){}};
+ const ga2=$('nlist').querySelector('[data-go-agora]');if(ga2)ga2.onclick=e=>{e.preventDefault();vaiPara('agora');st.tipo=1;st.all=false;renderAgora()};
 }
 const PRES_BIG=`<svg width="44" height="44" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg>`;
 (()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1226){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}if(md>=1221||md<=106){const b=document.querySelector('nav button[data-p="anonovo"]');if(b)b.hidden=false}})();
@@ -1209,11 +1218,24 @@ function renderEnglish(){const {sem,esp,prox:x,hj}=enDados();
  $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
  $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
  const r=sem[0]||x;if(r)$('enRota').href=r.rota}
-function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===(p==='english'?'agora':p)));document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
+
+// ---------- menu por categoria (Missa · Confissão · Adoração) e abas de cada uma ----------
+const TCOR=['#084D6E','#5E3A87','#A67C1A'],TNOME=['Missa','Confissão','Adoração'];
+function navMarca(p){const t=p==='agora'?st.tipo:(p==='esp'||p==='english')?0:p==='conf'?1:null;
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.t!==undefined?(t!==null&&+x.dataset.t===t):x.dataset.p===p))}
+function subtHTML(t,aba){const n=(R.length?null:null);
+ const T=[[['hoje','Hoje'],['esp','Especiais','votivas, solenidades e festas'],['english','Em inglês']],[['hoje','Hoje'],['conf','À noite','depois das 18h']],[['hoje','Hoje']]][t];
+ return T.map(([k,l,s])=>`<button data-sub="${k}" class="${k===aba?'on':''}" aria-pressed="${k===aba}">${l}${s?`<small>${s}</small>`:''}</button>`).join('')}
+function subtLiga(el,t){el.style.setProperty('--tc',TCOR[t]);el.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.sub;
+ if(k==='hoje'){st.tipo=t;st.all=false;vaiPara('agora');renderAgora()}else vaiPara(k);scrollTo(0,0);ga('filtro_especial',{filtro:'aba_'+TNOME[t]+'_'+k})})}
+function subtRender(){const t=st.tipo,el=$('subt');el.innerHTML=subtHTML(t,'hoje');subtLiga(el,t);
+ $('enBan').style.display=t===0&&!$('enBan').hidden?'':'none';const pt=$('ptit');pt.style.setProperty('--tc',TCOR[t]);pt.querySelector('span').textContent=TNOME[t];
+ document.querySelectorAll('[data-subt]').forEach(x=>{const tt=x.dataset.subt==='conf'?1:0;x.innerHTML=subtHTML(tt,x.dataset.subt);subtLiga(x,tt)})}
+function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);navMarca(p);document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
  try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='anonovo')renderAno();if(p==='english')renderEnglish();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
  setTimeout(()=>{map1&&map1.invalidateSize();if(p==='conf'&&map2){map2.invalidateSize();renderConf()}if(p==='esp'&&map3){map3.invalidateSize();renderEsp()}},60);
  try{history.replaceState(null,'','#'+p)}catch(e){} try{window.scrollTo(0,0)}catch(e){}}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>vaiPara(b.dataset.p));
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{if(b.dataset.t!==undefined){st.tipo=+b.dataset.t;st.all=false;vaiPara('agora');renderAgora();scrollTo(0,0);ga('selecionar_tipo',{tipo:TIPOS[st.tipo]})}else vaiPara(b.dataset.p)});
 document.querySelectorAll('[data-ig]').forEach(a=>a.addEventListener('click',()=>ga('abrir_instagram',{origem:a.dataset.ig})));
 document.querySelectorAll('[data-form]').forEach(a=>a.addEventListener('click',()=>ga('abrir_formulario',{origem:a.dataset.form})));
 $('folh').addEventListener('click',()=>ga('abrir_folheto'));document.querySelectorAll('[data-apoio]').forEach(a=>a.addEventListener('click',()=>ga('abrir_apoiador',{apoiador:'Agenda Católica BSB',origem:a.dataset.apoio})));$('lit').addEventListener('click',e=>{if(e.target.closest('[data-ev]'))ga('abrir_evangelho')});

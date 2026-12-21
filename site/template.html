@@ -179,6 +179,41 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .qs .fale a{display:flex;align-items:center;justify-content:center;padding:12px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;text-align:center}
 .qs .fale a.z{background:#F2D58A;color:#2A1E05}.qs .fale a.f{border:1.5px solid #9DBBCB;color:#fff;font-weight:600;font-size:14px}
 .qs .fale a.m{padding:0;color:#fff;font-weight:600;font-size:13.5px;text-decoration:underline;display:inline}
+
+/* ---------- subpágina Missa em inglês ---------- */
+.enban{display:flex;align-items:center;gap:16px;padding:14px 36px;background:#D9EDF4;border-bottom:1px solid #BFE0EC;color:var(--ink);cursor:pointer}
+.enban:hover{background:#CBE6F0;color:var(--ink);text-decoration:none}
+.enban .tx{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.enban b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:700;line-height:1.15}
+.enban .s{font-size:14px;color:var(--ink2)}
+.enban .go{flex:none;font-size:14px;font-weight:600;color:var(--blue);white-space:nowrap}
+.en{display:flex;flex-direction:column;gap:36px;padding-bottom:36px}
+.enhero{position:relative;overflow:hidden;background:var(--marinho);color:#fff;border-radius:0 0 18px 18px;padding:26px 36px 40px;display:flex;flex-wrap:wrap;gap:28px 44px;align-items:flex-end;justify-content:space-between}
+.enhero>svg{position:absolute;right:0;top:0;height:100%;width:62%;opacity:.55;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.enhero>div{position:relative}
+.enback{all:unset;cursor:pointer;font-size:14px;font-weight:600;color:#C9DCE6;padding:8px 0}
+.enback:hover{color:#fff;text-decoration:underline}.enback:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.enhero .tx{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.enhero h1{margin:14px 0 0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(40px,6vw,66px);line-height:1.02;text-wrap:balance}
+.eninf{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:17px;line-height:1.45;color:#D9EDF4}.eninf b{color:#fff}
+.enigl{display:inline-flex;align-items:center;gap:10px;min-height:46px;margin-top:4px;padding:0 18px 0 14px;border:1px solid #8EC3D8;border-radius:99px;color:#fff;font-weight:600;font-size:15px}
+.enigl:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.ennext{flex:0 1 350px;min-width:0;background:#FFFDF8;color:var(--ink);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:4px}
+.ennext .l{font-size:14px;font-weight:600;color:var(--dourado-texto)}
+.ennext .h{font-family:var(--marca);font-size:46px;font-weight:700;line-height:1.05;color:var(--blue);font-variant-numeric:lining-nums}
+.ennext .d{font-size:17px;font-weight:600}.ennext .w{font-size:14.5px;line-height:1.45;color:var(--ink2)}
+.enbt{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;margin-top:12px;padding:0 20px;border-radius:99px;font-weight:700;font-size:15px;background:var(--blue);color:#fff}
+.enbt:hover{background:#063A53;color:#fff;text-decoration:none}
+.encols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px 48px;padding:0 36px}
+.en h2{margin:0 0 12px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:32px;line-height:1.1}
+.enrow{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--line)}
+.enrow .h{font-size:22px;font-weight:700;color:var(--blue);line-height:1.2;font-variant-numeric:tabular-nums}
+.enrow b{display:block;font-size:17px;line-height:1.35}.enrow span{font-size:14.5px;line-height:1.5;color:var(--ink2)}
+.enrow.x .h{color:var(--dourado-texto)}
+.enloc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.enloc h2{margin:0}.enloc p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}.enloc p b{color:var(--ink)}
+.enpt{margin:0 36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:820px}
+@media (max-width:760px){.enban{padding:14px 16px;gap:10px}.enhero{padding:16px 16px 24px}.enhero>svg{width:100%;opacity:.35}.ennext{flex:1 1 100%}.encols{grid-template-columns:minmax(0,1fr);padding:0 16px}.enpt{margin:0 16px}.enrow{grid-template-columns:100px minmax(0,1fr)}}
 /* ---------- aba Missa de Natal ---------- */
 .nat{display:flex;flex-direction:column;gap:28px;padding-bottom:28px;color:#2A1A12}
 .nhero{background:#5C1220;color:#FBEFD9;border-radius:0 0 18px 18px;padding:40px 36px 36px;display:flex;flex-wrap:wrap;gap:28px 44px;align-items:center;justify-content:space-between}
@@ -411,6 +446,7 @@ footer b{color:var(--ink);font-weight:600}
       </div>
     </div>
   </div></div>
+  <a class="enban" href="#english" id="enBan"><span class="tx"><b>Missa em inglês <span lang="en">· Holy Mass in English</span></b><span class="s" id="enBanS"></span></span><span class="go">Ver →</span></a>
   <div class="parban"><div class="tx"><span class="k">Ajude a manter o site em dia</span><span class="q">Conhece os horários de uma paróquia?</span><span class="s">Seja da equipe da paróquia ou paroquiano, confirme as missas, confissões e adoração e conte pra gente como será o Natal.</span></div><a class="bt" href="/formulario/" data-form="banner">Atualizar horários</a></div>
   <div class="destaq" id="destaq" hidden></div>
   <div class="grid3">
@@ -550,6 +586,27 @@ footer b{color:var(--ink);font-weight:600}
 </section>
 
 <!-- QUEM SOMOS -->
+<!-- MISSA EM INGLÊS (subpágina de Agora) -->
+<section class="page" id="pg-english"><div class="en" lang="en">
+ <div class="enhero"><svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g stroke="#0B2F42" stroke-width="7"><path d="M500 470 L660 470 L656 425 L499 456Z" fill="#084D6E" fill-opacity="0.95"/><path d="M660 470 L830 470 L822 392 L656 425Z" fill="#084D6E" fill-opacity="0.72"/><path d="M830 470 L1190 470 L1175 322 L822 392Z" fill="#084D6E" fill-opacity="0.45"/><path d="M499 456 L656 425 L642 382 L495 443Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M656 425 L822 392 L800 317 L642 382Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M822 392 L1175 322 L1132 179 L800 317Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M495 443 L642 382 L621 342 L488 431Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M642 382 L800 317 L763 248 L621 342Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M800 317 L1132 179 L1062 48 L763 248Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M488 431 L621 342 L593 307 L479 421Z" fill="#8EC3D8" fill-opacity="0.95"/><path d="M621 342 L763 248 L713 187 L593 307Z" fill="#8EC3D8" fill-opacity="0.72"/><path d="M763 248 L1062 48 L967 -67 L713 187Z" fill="#8EC3D8" fill-opacity="0.45"/><path d="M479 421 L593 307 L558 279 L469 412Z" fill="#084D6E" fill-opacity="0.95"/><path d="M593 307 L713 187 L652 137 L558 279Z" fill="#084D6E" fill-opacity="0.72"/><path d="M713 187 L967 -67 L852 -162 L652 137Z" fill="#084D6E" fill-opacity="0.45"/><path d="M469 412 L558 279 L518 258 L457 405Z" fill="#C9A24A" fill-opacity="0.95"/><path d="M558 279 L652 137 L583 100 L518 258Z" fill="#C9A24A" fill-opacity="0.72"/><path d="M652 137 L852 -162 L721 -232 L583 100Z" fill="#C9A24A" fill-opacity="0.45"/><path d="M457 405 L518 258 L475 244 L444 401Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M518 258 L583 100 L508 78 L475 244Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M583 100 L721 -232 L578 -275 L508 78Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M444 401 L475 244 L430 240 L430 400Z" fill="#BFE0EC" fill-opacity="0.95"/><path d="M475 244 L508 78 L430 70 L430 240Z" fill="#BFE0EC" fill-opacity="0.72"/><path d="M508 78 L578 -275 L430 -290 L430 70Z" fill="#BFE0EC" fill-opacity="0.45"/><path d="M430 400 L430 240 L385 244 L416 401Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M430 240 L430 70 L352 78 L385 244Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M430 70 L430 -290 L282 -275 L352 78Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M416 401 L385 244 L342 258 L403 405Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M385 244 L352 78 L277 100 L342 258Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M352 78 L282 -275 L139 -232 L277 100Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M403 405 L342 258 L302 279 L391 412Z" fill="#084D6E" fill-opacity="0.95"/><path d="M342 258 L277 100 L208 137 L302 279Z" fill="#084D6E" fill-opacity="0.72"/><path d="M277 100 L139 -232 L8 -162 L208 137Z" fill="#084D6E" fill-opacity="0.45"/><path d="M391 412 L302 279 L267 307 L381 421Z" fill="#F2D58A" fill-opacity="0.95"/><path d="M302 279 L208 137 L147 187 L267 307Z" fill="#F2D58A" fill-opacity="0.72"/><path d="M208 137 L8 -162 L-107 -67 L147 187Z" fill="#F2D58A" fill-opacity="0.45"/><path d="M381 421 L267 307 L239 342 L372 431Z" fill="#8EC3D8" fill-opacity="0.95"/><path d="M267 307 L147 187 L97 248 L239 342Z" fill="#8EC3D8" fill-opacity="0.72"/><path d="M147 187 L-107 -67 L-202 48 L97 248Z" fill="#8EC3D8" fill-opacity="0.45"/><path d="M372 431 L239 342 L218 382 L365 443Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M239 342 L97 248 L60 317 L218 382Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M97 248 L-202 48 L-272 179 L60 317Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M365 443 L218 382 L204 425 L361 456Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M218 382 L60 317 L38 392 L204 425Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M60 317 L-272 179 L-315 322 L38 392Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M361 456 L204 425 L200 470 L360 470Z" fill="#084D6E" fill-opacity="0.95"/><path d="M204 425 L38 392 L30 470 L200 470Z" fill="#084D6E" fill-opacity="0.72"/><path d="M38 392 L-315 322 L-330 470 L30 470Z" fill="#084D6E" fill-opacity="0.45"/></g></svg>
+  <div class="tx"><button class="enback" id="enBack" lang="pt-BR">← Missa agora</button>
+   <h1>Holy Mass in English in Brasília</h1>
+   <ul class="eninf"><li><b>Sundays, 12 noon</b> at Bom Jesus Parish, 601 Sul</li><li><b>Live Rosary</b> every night, 10 pm</li></ul>
+   <a class="enigl" href="https://www.instagram.com/holymassinbrasilia/" target="_blank" rel="noopener" data-ig="missa-em-ingles"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg><span>@holymassinbrasilia</span></a></div>
+  <div class="ennext" id="enNext"></div>
+ </div>
+ <div class="encols">
+  <div><h2>Mass times</h2><div id="enList"></div></div>
+  <div class="enloc"><h2>Getting there</h2>
+   <p><b>Bom Jesus Parish</b> (Paróquia Bom Jesus)<br>Av. L2 Sul, Quadra 601, Módulo 3/4<br>Asa Sul, Brasília</p>
+   <p>For a taxi or ride app, search for <b>“Paróquia Bom Jesus, 601 Sul”</b>.</p>
+   <p>Parish office: <b>(61) 3226-5553</b>, phone and WhatsApp<br>Monday to Friday, 8:00 am to 5:30 pm</p>
+   <a class="enbt rota" id="enRota" data-n="Bom Jesus" data-r="Plano Piloto" data-t="Missa" data-e="Inglês" target="_blank" rel="noopener">Get directions</a>
+  </div>
+ </div>
+ <div class="enpt" lang="pt-BR"><b>Em português:</b> a missa em inglês é aberta a todos, inclusive a quem está aprendendo o idioma. Horários podem mudar em feriados e festas: confirme no Instagram da comunidade ou com a paróquia antes de sair.</div>
+</div></section>
+
 <section class="page" id="pg-quem">
  <div class="qs">
   <div class="sec">
@@ -859,7 +916,7 @@ function renderNum(){
 
 // ---------- eventos
 // ---------- Google Analytics
-const ABA_N={agora:'Agora',natal:'Missa de Natal',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos'};let abaAtual='agora',_pv0=false;
+const ABA_N={agora:'Agora',natal:'Missa de Natal',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
 function ga(ev,p){try{if(window.gtag)gtag('event',ev,Object.assign({aba:abaAtual},p||{}))}catch(e){}}
 function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
 let _bt;function gaBusca(v,aba){clearTimeout(_bt);v=(v||'').trim();if(v.length<3)return;_bt=setTimeout(()=>ga('search',{search_term:v.toLowerCase()}),1500)}
@@ -961,8 +1018,26 @@ function renderNatal(){
 const PRES_BIG=`<svg width="44" height="44" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg>`;
 (()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1226){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}})();
 
-function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===p));document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
- try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
+// ---------- subpágina Missa em inglês: lê as linhas com "em inglês" na observação da planilha
+const EN_W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],EN_M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const enH=s=>{if(s==='12:00')return '12 noon';const h=+s.slice(0,2),m=s.slice(3,5);return (h%12||12)+(m==='00'?'':':'+m)+(h<12?' am':' pm')};
+const enTem=o=>/ingl[eê]s/i.test(o||'');
+function enDados(){const {d,min}=agoraSP(),hj=ymd(d);
+ const sem=R.filter(r=>r.tipo===0&&enTem(r.obs)),esp=ESP.filter(e=>e.tipo===0&&e.ini&&enTem(e.obs)&&(e.data>hj||(e.data===hj&&hm(e.ini)+60>min))).sort((a,b)=>(a.data+a.ini).localeCompare(b.data+b.ini));
+ const L=esp.map(e=>({...e,D:new Date(e.data+'T12:00')}));
+ for(let i=0;i<8;i++){const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i,12),iso=ymd(D);
+  sem.forEach(r=>{if(r.wd!==D.getDay()||(i===0&&mins(r)+60<=min))return;
+   if(DIAS_FESTA.includes(iso.slice(5))&&ESP.some(e=>e.data===iso&&e.pid===r.pid&&e.tipo===0&&e.cat===2))return;
+   if(!L.some(x=>ymd(x.D)===iso&&x.pid===r.pid&&x.ini===r.ini))L.push({...r,data:iso,D})})}
+ L.sort((a,b)=>(a.data+a.ini).localeCompare(b.data+b.ini));return {sem,esp,prox:L[0],hj}}
+function enBanner(){const x=enDados().prox,b=$('enBan');b.hidden=!x;if(!x){b.style.display='none';return}
+ $('enBanS').textContent=`Próxima: ${DIA_CURTO[x.D.getDay()]}, ${x.D.getDate()}/${x.D.getMonth()+1}, às ${x.ini.replace(':00','h').replace(':','h')} · ${x.nome}, ${x.bairro}`}
+function renderEnglish(){const {sem,esp,prox:x,hj}=enDados();
+ $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
+ $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
+ const r=sem[0]||x;if(r)$('enRota').href=r.rota}
+function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===(p==='english'?'agora':p)));document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
+ try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='english')renderEnglish();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
  setTimeout(()=>{map1&&map1.invalidateSize();if(p==='conf'&&map2){map2.invalidateSize();renderConf()}if(p==='esp'&&map3){map3.invalidateSize();renderEsp()}},60);
  try{history.replaceState(null,'','#'+p)}catch(e){} try{window.scrollTo(0,0)}catch(e){}}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>vaiPara(b.dataset.p));
@@ -983,7 +1058,8 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
 (()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1101&&md<=1226)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('natal');scrollTo(0,0)}))})();
 renderAgora();renderNum();
-let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal'].includes(h0))vaiPara(h0);else gaPage('agora');
+$('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
+let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','english'].includes(h0))vaiPara(h0);else gaPage('agora');
 setInterval(()=>{if($('pg-agora').classList.contains('on'))renderAgora()},60000);
 </script>
 </body>

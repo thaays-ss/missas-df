@@ -28,7 +28,7 @@ gtag('config','G-W4FQ67EYSJ',{send_page_view:false});
 <meta property="og:title" content="Missa no DF · Onde tem missa hoje?">
 <meta property="og:image" content="https://missanodf.com.br/marca/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:wght@500;600;700&family=Cinzel:wght@500;600&family=Libre+Franklin:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Cinzel:wght@500;600&family=Libre+Franklin:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>/*LEAFLETCSS*/</style>
 <style>
 :root{--bg:#F8F8F5;--band:#EFF4F7;--blue:#084D6E;--ink:#0B2F42;--ink2:#3C4558;--mute:#5B6476;--faint:#7D8597;--line:#DCE1E8;--line2:#E8ECF1;--bd:#C3CCD8;--missa:#084D6E;--conf:#5E3A87;--ador:#A67C1A;--gold:#C9A24A;--marinho:#0B2F42;--dourado-claro:#F2D58A;--dourado-texto:#8A6A1E;--ador-texto:#7A5A10;--marca:'Playfair Display',Georgia,serif}
@@ -214,6 +214,87 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .enloc h2{margin:0}.enloc p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}.enloc p b{color:var(--ink)}
 .enpt{margin:0 36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:820px}
 @media (max-width:760px){.enban{padding:14px 16px;gap:10px}.enhero{padding:16px 16px 24px}.enhero>svg{width:100%;opacity:.35}.ennext{flex:1 1 100%}.encols{grid-template-columns:minmax(0,1fr);padding:0 16px}.enpt{margin:0 16px}.enrow{grid-template-columns:100px minmax(0,1fr)}}
+/* ---------- aba Missa de Ano-Novo ---------- */
+.ano{--ink:#0B2F42;--blue:#084D6E;--ceu:#4A90B8;--ceu2:#2F7FA3;--ceu3:#BFE0EC;--ceu4:#E4F2F9;--ou:#C9A24A;--outx:#8A6A1E;--perola:#FFFDF8;display:flex;flex-direction:column;gap:28px;padding-bottom:28px;}
+.ahero{position:relative;overflow:hidden;border-radius:0 0 18px 18px;padding:36px 36px 36px;display:grid;grid-template-columns:1fr 400px;grid-template-areas:"tit med" "rest med";gap:6px 36px;align-items:center;
+ background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0,rgba(255,255,255,0) 38%),radial-gradient(circle at 92% 12%,#8FDBF2 0,rgba(143,219,242,0) 42%),radial-gradient(circle at 70% 90%,#BDE9F7 0,rgba(189,233,247,0) 45%),linear-gradient(135deg,#EEF9FD 0%,#CFEFFA 45%,#A7DDF1 100%)}
+.ahero .tit{grid-area:tit;position:relative;z-index:1;display:flex;flex-direction:column;gap:6px}
+.ahero .rest{grid-area:rest;margin-top:10px;position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;align-self:start}
+.ahero .k{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.2em;color:var(--outx)}
+.ahero h1{margin:0;display:flex;flex-direction:column;line-height:1;color:#1D5F86}
+.ahero h1 .s1{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(34px,4.6vw,52px);margin-left:4px}
+.ahero h1 .s2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(76px,11vw,128px);line-height:1.05;margin:-10px 0 -6px 6px;background:linear-gradient(180deg,#2F7FA3,#145A80);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.05em .2em .12em .18em;overflow:visible}
+.ahero h1 .s3{font-family:'Libre Franklin',sans-serif;font-weight:500;font-size:clamp(15px,2vw,22px);letter-spacing:.32em;color:#1D5F86;margin:4px 0 0 calc(18px + 1.4em)}
+.ahero p{margin:0;font-size:16.5px;line-height:1.55;color:#2E5367;max-width:520px}
+.anum{align-self:flex-start;display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px;padding:7px 16px;border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.6);color:#2E5367;font-size:14.5px;line-height:1.3}
+.anum b{font-family:'Playfair Display',serif;font-weight:700;font-size:22px;color:var(--ceu2)}
+.anum span{white-space:nowrap}
+.acont{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border-radius:99px;background:#fff;border:1px solid var(--ceu3);color:var(--ink);font-weight:600;white-space:nowrap;line-height:1;box-shadow:0 2px 10px rgba(47,127,163,.14)}
+.acont .ic{width:40px;height:40px;border-radius:99px;background:var(--ceu);display:flex;align-items:center;justify-content:center;flex:none}
+.acont .n{display:inline-flex;align-items:baseline;gap:6px}.acont .n b{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--ceu2)}.acont .n span{font-size:15px}
+.afolh{align-self:flex-start;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border-radius:12px;border:1px solid var(--ceu3);background:rgba(255,255,255,.8);color:var(--ink);text-decoration:none;max-width:100%}
+.afolh:hover{background:#fff}
+.afolh b{font-size:15px;display:block;color:var(--blue)}.afolh small{font-size:12.5px;color:#56707D}
+.ail{grid-area:med;position:relative;z-index:1;display:flex;justify-content:center}
+.ail img{width:100%;max-width:400px;height:auto;display:block;-webkit-mask-image:radial-gradient(closest-side at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 50%,#000 72%,transparent 100%)}
+.abody{padding:0 36px;display:flex;flex-direction:column;gap:28px}
+.aatal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.aatal a{display:flex;flex-direction:column;gap:4px;padding:15px 17px;border-radius:14px;text-decoration:none;min-height:88px;border:1.5px solid}
+.aatal a .d{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.14em}
+.aatal a b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.1}
+.aatal a small{font-size:12.5px}
+.na31{background:#fff;border-color:var(--ceu)!important;color:var(--ink)}.na31 .d{color:var(--ceu2)}.na31 small{color:#56707D}
+.na01{background:var(--ceu);border-color:var(--ceu)!important;color:#fff}.na01 .d{color:#FFF3C9}.na01 small{color:#E4F2F9}
+.nareza{background:var(--perola);border-color:#D9BE7A!important;color:var(--ink)}.nareza .d{color:var(--outx)}.nareza small{color:#6B5E4A}
+.afil{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1px solid #D6E8F1;border-radius:14px;padding:16px}
+.afil label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;color:#36586A}
+.afil label:first-child{flex:1 1 300px}.afil label:last-child{flex:0 1 240px}
+.afil input,.afil select{font:inherit;font-weight:400;font-size:15px;padding:12px 14px;border:1px solid #C3CCD8;border-radius:10px;background:#fff;color:var(--ink)}
+.afil input{border:1.5px solid var(--ink)}
+#alist{display:flex;flex-direction:column;gap:44px}
+.asec{display:flex;flex-direction:column;gap:6px;scroll-margin-top:12px}
+.asec .cab{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 18px;padding-bottom:12px;border-bottom:2px solid var(--ceu)}
+.asec .cal{display:flex;flex-direction:column;align-items:center;justify-content:center;width:68px;height:72px;border-radius:12px;background:var(--ceu);color:#fff;flex:none}
+.asec .cal span{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.12em;color:#FFF3C9}.asec .cal b{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:700;line-height:1}
+.asec .tt{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.asec .tt span{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.14em;color:var(--ceu2)}
+.asec h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:32px;line-height:1.1;color:var(--ink)}
+.asec .tt small{font-size:14px;color:#56707D}
+.asec .qt{font-size:13px;color:#56707D}
+.asec.sol{background:var(--perola);border:1.5px solid #D9BE7A;box-shadow:0 0 0 6px #EEF6FA;border-radius:16px;padding:18px 20px}
+.asec.sol .cab{border-bottom:1px solid #E3D3A8;align-items:center}.asec.sol .tt span{color:var(--outx)}
+.asec.reza .cab{border-bottom-color:#D9BE7A}.asec.reza .cal{background:var(--perola);border:1.5px solid #D9BE7A}.asec.reza .tt span{color:var(--outx)}
+.ahr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 0;border-bottom:1px solid #E1EDF3}
+.ahr .h{flex:0 0 104px;display:flex;flex-direction:column}
+.ahr .h b{font-family:'Cormorant Garamond',serif;font-size:29px;font-weight:600;line-height:1.05;color:var(--ceu2)}
+.ahr .h span{font-size:12px;color:#56707D}
+.ahr .car{flex:1 1 480px;min-width:0;display:flex;align-items:center;gap:8px}
+.ahr .cards{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
+.acard{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:#fff;border:1px solid #DCEAF1}
+.acard .i{display:flex;flex-direction:column;min-width:0}.acard .i b{font-size:14px;line-height:1.3;color:var(--ink)}.acard .i span{font-size:12.5px;color:#56707D}
+.acard a.rota{flex:0 0 38px;width:38px;height:38px;border-radius:99px;border:1.5px solid var(--blue);display:flex;align-items:center;justify-content:center}
+.aseta{flex:0 0 40px;width:40px;height:40px;border-radius:99px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;border:1.5px solid var(--ceu2);background:#fff;color:var(--ceu2)}
+.aseta:disabled{border:1px solid #DCEAF1;background:#F4F9FB;color:#A9C3CF;cursor:default}
+.ahr .pos{flex:0 0 70px;font-size:12px;color:#56707D;text-align:right}
+.avazio{margin:8px 0 4px;font-size:14.5px;color:#56707D}
+.reza-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;padding-top:10px}
+.reza-g div{background:#fff;border:1px solid #EADFC4;border-radius:12px;padding:14px 16px}
+.reza-g b{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;line-height:1.15;margin-bottom:4px}
+.reza-g p{margin:0;font-size:14px;color:#36586A}
+.play{margin-top:12px;display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:99px;border:1px solid #D9BE7A;background:var(--perola);cursor:pointer;font:inherit;text-align:left;color:var(--ink)}
+.play:hover{background:#FFF7E3}
+.play .ic{width:34px;height:34px;border-radius:99px;background:var(--ceu2);display:flex;align-items:center;justify-content:center;flex:none}
+.play b{display:block;font:600 14px 'Libre Franklin',sans-serif;margin:0}.play small{font-size:12px;color:#6B5E4A}
+.reza-g b{font-family:'Cormorant Garamond',serif}
+.acta{background:var(--ceu2);color:#fff;border-radius:16px;padding:22px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
+.acta b{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;line-height:1.15;color:#fff;display:block}
+.acta span{font-size:14px;color:#E4F2F9}
+.acta a{padding:12px 22px;border-radius:99px;background:#F2D58A;color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.anota{margin:0;font-size:13px;color:#56707D;text-align:center}
+@media (max-width:760px){.ahero{padding:22px 14px 26px;border-radius:0;grid-template-columns:1fr 132px;grid-template-areas:"tit med" "rest rest";gap:10px 6px}.ahero h1 .s2{margin-left:0}.ahero h1 .s3{letter-spacing:.22em;margin-left:22px}.ahero .k{font-size:10.5px;letter-spacing:.14em}.ail{align-self:center;margin-right:-8px}.abody{padding:0 16px}.ahr .h{flex-basis:100%;flex-direction:row;align-items:baseline;gap:10px}.ahr .pos{flex-basis:auto}.asec.sol{padding:16px 12px}}
+.natal.anoban{background:linear-gradient(135deg,#E9F6FC,#BFE5F3);color:#0B2F42;border:1px solid #A9D8EC}.natal.anoban .k{color:#8A6A1E}.natal.anoban a{color:#084D6E}
+nav button.anobtn{color:#8FD3EE}
+.play[hidden],.afolh[hidden]{display:none}
 /* ---------- aba Missa de Natal ---------- */
 .nat{display:flex;flex-direction:column;gap:28px;padding-bottom:28px;color:#2A1A12}
 .nhero{background:#5C1220;color:#FBEFD9;border-radius:0 0 18px 18px;padding:40px 36px 36px;display:flex;flex-wrap:wrap;gap:28px 44px;align-items:center;justify-content:space-between}
@@ -410,6 +491,7 @@ footer b{color:var(--ink);font-weight:600}
   <nav>
     <button data-p="agora" class="on">Agora</button>
     <button data-p="natal" class="natbtn" hidden>Missa de Natal</button>
+    <button data-p="anonovo" class="natbtn anobtn" hidden>Missa de Ano-Novo</button>
     <button data-p="conf">Confissão à noite</button>
     <button data-p="esp">Especiais</button>
     <button data-p="num">Números da base</button>
@@ -447,7 +529,7 @@ footer b{color:var(--ink);font-weight:600}
     </div>
   </div></div>
   <a class="enban" href="#english" id="enBan"><span class="tx"><b>Missa em inglês <span lang="en">· Holy Mass in English</span></b><span class="s" id="enBanS"></span></span><span class="go">Ver →</span></a>
-  <div class="parban"><div class="tx"><span class="k">Ajude a manter o site em dia</span><span class="q">Conhece os horários de uma paróquia?</span><span class="s">Seja da equipe da paróquia ou paroquiano, confirme as missas, confissões e adoração e conte pra gente como será o Natal.</span></div><a class="bt" href="/formulario/" data-form="banner">Atualizar horários</a></div>
+  <div class="parban"><div class="tx"><span class="k">Ajude a manter o site em dia</span><span class="q">Conhece os horários de uma paróquia?</span><span class="s">Seja da equipe da paróquia ou paroquiano, confirme as missas, confissões e adoração e conte pra gente como será o Ano-Novo.</span></div><a class="bt" href="/formulario/" data-form="banner">Atualizar horários</a></div>
   <div class="destaq" id="destaq" hidden></div>
   <div class="grid3">
     <div class="col fit"><div class="fitin">
@@ -463,7 +545,7 @@ footer b{color:var(--ink);font-weight:600}
         <span class="small" style="margin-bottom:8px" id="heatSub"></span>
         <div class="heat" id="heat1"></div>
       </div>
-      <div class="natal" data-natal hidden><span class="k">Natal 2026 · Missa do Galo e Missas de Natal</span><span class="tx">Estamos reunindo os horários de Natal das paróquias do DF. <a href="#natal" data-natal-ir="1">Veja as missas de Natal →</a> Sua paróquia já definiu? <a href="/formulario/" data-form="natal">Mande os horários</a></span></div>
+      <div class="natal anoban" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx">Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a></span></div>
       <div class="espbox" id="espHoje" hidden></div>
       <div class="ded" id="ded"></div>
     </div>
@@ -503,7 +585,7 @@ footer b{color:var(--ink);font-weight:600}
       </div>
     </div>
   </div>
-  <div class="natal natal-esp" data-natal hidden><span class="k">Natal 2026 · Missa do Galo e Missas de Natal</span><span class="tx">Estamos reunindo os horários de Natal das paróquias do DF. <a href="#natal" data-natal-ir="1">Veja as missas de Natal →</a> Sua paróquia já definiu? <a href="/formulario/" data-form="natal">Mande os horários</a></span></div>
+  <div class="natal anoban natal-esp" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx">Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a></span></div>
   <div class="ebar">
     <div class="echips" id="ecat" role="group" aria-label="Categoria"></div>
     <div class="echips sub" id="esub" role="group" aria-label="Celebração"></div>
@@ -587,6 +669,46 @@ footer b{color:var(--ink);font-weight:600}
 
 <!-- QUEM SOMOS -->
 <!-- MISSA EM INGLÊS (subpágina de Agora) -->
+<!-- MISSA DE ANO-NOVO -->
+<section class="page" id="pg-anonovo">
+<div class="ano">
+ <header class="ahero">
+  <div class="tit">
+   <span class="k">OITAVA DO NATAL · 1º DE JANEIRO</span>
+   <h1><span class="s1">Santa</span><span class="s2">Maria</span><span class="s3">MÃE DE DEUS</span></h1>
+  </div>
+  <div class="rest">
+   <p>Comece o ano novo no colo da Mãe. As missas do dia 31 à noite e do dia 1º, Solenidade de Nossa Senhora, nas igrejas do DF.</p>
+   <span class="anum" id="aNum"></span>
+   <a class="afolh" id="aFolh" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9A24A" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><span><b>Folheto O Povo de Deus · Santa Maria, Mãe de Deus</b><small>leituras da missa do dia 1º, da Arquidiocese de Brasília</small></span></a>
+   <span class="acont"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.2 6.1 6.3.2-5 3.9 1.8 6.2-5.3-3.6-5.3 3.6 1.8-6.2-5-3.9 6.3-.2z" fill="#FFF3C9"/></svg></span><span class="n"><b id="aDias"></b><span id="aDiasTx"></span></span></span>
+  </div>
+  <div class="ail"><img src="/anonovo/maria.jpg" loading="lazy" alt="Nossa Senhora com o Menino Jesus nos braços" width="616" height="600"></div>
+ </header>
+ <div class="abody">
+  <div class="aatal">
+   <a href="#areza" data-air="areza" class="nareza"><span class="d">VIRADA DO ANO</span><b>Para rezar</b><small>Te Deum e Dia da Paz</small></a>
+   <a href="#a31" data-air="a31" class="na31"><span class="d">31/12 · <span id="aw31"></span></span><b>Véspera</b><small>missas de Ano-Novo</small></a>
+   <a href="#a01" data-air="a01" class="na01"><span class="d">01/01 · <span id="aw01"></span></span><b>Mãe de Deus</b><small>missas da Solenidade</small></a>
+  </div>
+  <section class="asec reza" id="areza">
+   <div class="cab"><div class="cal"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.2 6.1 6.3.2-5 3.9 1.8 6.2-5.3-3.6-5.3 3.6 1.8-6.2-5-3.9 6.3-.2z" fill="#C9A24A"/></svg></div><div class="tt"><span>NA VIRADA DO ANO</span><h2>Para rezar</h2></div></div>
+   <div class="reza-g">
+    <div><b>Por que dia 1º?</b><p>Oito dias depois do Natal, a Igreja celebra Maria como Mãe de Deus. É dia santo de guarda: dia de ir à missa, como no domingo.</p></div>
+    <div><b>Te Deum e Veni Creator</b><p>No dia 31, a Igreja agradece o ano com o hino <i>Te Deum</i>. No dia 1º, pede a luz do Espírito Santo com o <i>Veni Creator</i>.</p><button type="button" class="play" id="tdPlay" hidden aria-label="Ouvir o Te Deum"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path id="tdIc" d="M7 4l13 8-13 8z" fill="#fff"/></svg></span><span><b id="tdTx">Ouvir o Te Deum</b><small>canto gregoriano · <span id="tdT">em latim</span></small></span></button><audio id="tdAudio" preload="none"></audio></div>
+    <div><b>Dia Mundial da Paz</b><p>Desde 1968, o 1º de janeiro também é dia de rezar pela paz, com uma mensagem do Papa para o novo ano.</p></div>
+   </div>
+  </section>
+  <div class="afil">
+   <label>Buscar igreja<input type="search" id="aq" placeholder="Nome da igreja ou bairro" autocomplete="off"></label>
+   <label>Região<select id="areg"><option value="">Todas as regiões</option></select></label>
+  </div>
+  <div id="alist"></div>
+  <div class="acta"><div><b>A missa de Ano-Novo da sua paróquia ainda não está aqui?</b><span>Manda pra gente em 2 minutos. Vale para a equipe da paróquia e para paroquianos.</span></div><a href="/formulario/" data-form="anonovo-pagina">Informar horários</a></div>
+  <p class="anota">Horários de fim de ano mudam: confirme com a paróquia antes de sair.</p>
+ </div>
+</div>
+</section>
 <section class="page" id="pg-english"><div class="en" lang="en">
  <div class="enhero"><svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g stroke="#0B2F42" stroke-width="7"><path d="M500 470 L660 470 L656 425 L499 456Z" fill="#084D6E" fill-opacity="0.95"/><path d="M660 470 L830 470 L822 392 L656 425Z" fill="#084D6E" fill-opacity="0.72"/><path d="M830 470 L1190 470 L1175 322 L822 392Z" fill="#084D6E" fill-opacity="0.45"/><path d="M499 456 L656 425 L642 382 L495 443Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M656 425 L822 392 L800 317 L642 382Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M822 392 L1175 322 L1132 179 L800 317Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M495 443 L642 382 L621 342 L488 431Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M642 382 L800 317 L763 248 L621 342Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M800 317 L1132 179 L1062 48 L763 248Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M488 431 L621 342 L593 307 L479 421Z" fill="#8EC3D8" fill-opacity="0.95"/><path d="M621 342 L763 248 L713 187 L593 307Z" fill="#8EC3D8" fill-opacity="0.72"/><path d="M763 248 L1062 48 L967 -67 L713 187Z" fill="#8EC3D8" fill-opacity="0.45"/><path d="M479 421 L593 307 L558 279 L469 412Z" fill="#084D6E" fill-opacity="0.95"/><path d="M593 307 L713 187 L652 137 L558 279Z" fill="#084D6E" fill-opacity="0.72"/><path d="M713 187 L967 -67 L852 -162 L652 137Z" fill="#084D6E" fill-opacity="0.45"/><path d="M469 412 L558 279 L518 258 L457 405Z" fill="#C9A24A" fill-opacity="0.95"/><path d="M558 279 L652 137 L583 100 L518 258Z" fill="#C9A24A" fill-opacity="0.72"/><path d="M652 137 L852 -162 L721 -232 L583 100Z" fill="#C9A24A" fill-opacity="0.45"/><path d="M457 405 L518 258 L475 244 L444 401Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M518 258 L583 100 L508 78 L475 244Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M583 100 L721 -232 L578 -275 L508 78Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M444 401 L475 244 L430 240 L430 400Z" fill="#BFE0EC" fill-opacity="0.95"/><path d="M475 244 L508 78 L430 70 L430 240Z" fill="#BFE0EC" fill-opacity="0.72"/><path d="M508 78 L578 -275 L430 -290 L430 70Z" fill="#BFE0EC" fill-opacity="0.45"/><path d="M430 400 L430 240 L385 244 L416 401Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M430 240 L430 70 L352 78 L385 244Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M430 70 L430 -290 L282 -275 L352 78Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M416 401 L385 244 L342 258 L403 405Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M385 244 L352 78 L277 100 L342 258Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M352 78 L282 -275 L139 -232 L277 100Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M403 405 L342 258 L302 279 L391 412Z" fill="#084D6E" fill-opacity="0.95"/><path d="M342 258 L277 100 L208 137 L302 279Z" fill="#084D6E" fill-opacity="0.72"/><path d="M277 100 L139 -232 L8 -162 L208 137Z" fill="#084D6E" fill-opacity="0.45"/><path d="M391 412 L302 279 L267 307 L381 421Z" fill="#F2D58A" fill-opacity="0.95"/><path d="M302 279 L208 137 L147 187 L267 307Z" fill="#F2D58A" fill-opacity="0.72"/><path d="M208 137 L8 -162 L-107 -67 L147 187Z" fill="#F2D58A" fill-opacity="0.45"/><path d="M381 421 L267 307 L239 342 L372 431Z" fill="#8EC3D8" fill-opacity="0.95"/><path d="M267 307 L147 187 L97 248 L239 342Z" fill="#8EC3D8" fill-opacity="0.72"/><path d="M147 187 L-107 -67 L-202 48 L97 248Z" fill="#8EC3D8" fill-opacity="0.45"/><path d="M372 431 L239 342 L218 382 L365 443Z" fill="#0E5F85" fill-opacity="0.95"/><path d="M239 342 L97 248 L60 317 L218 382Z" fill="#0E5F85" fill-opacity="0.72"/><path d="M97 248 L-202 48 L-272 179 L60 317Z" fill="#0E5F85" fill-opacity="0.45"/><path d="M365 443 L218 382 L204 425 L361 456Z" fill="#2F7FA3" fill-opacity="0.95"/><path d="M218 382 L60 317 L38 392 L204 425Z" fill="#2F7FA3" fill-opacity="0.72"/><path d="M60 317 L-272 179 L-315 322 L38 392Z" fill="#2F7FA3" fill-opacity="0.45"/><path d="M361 456 L204 425 L200 470 L360 470Z" fill="#084D6E" fill-opacity="0.95"/><path d="M204 425 L38 392 L30 470 L200 470Z" fill="#084D6E" fill-opacity="0.72"/><path d="M38 392 L-315 322 L-330 470 L30 470Z" fill="#084D6E" fill-opacity="0.45"/></g></svg>
   <div class="tx"><button class="enback" id="enBack" lang="pt-BR">← Missa agora</button>
@@ -916,7 +1038,7 @@ function renderNum(){
 
 // ---------- eventos
 // ---------- Google Analytics
-const ABA_N={agora:'Agora',natal:'Missa de Natal',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
+const ABA_N={agora:'Agora',natal:'Missa de Natal',anonovo:'Missa de Ano-Novo',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
 function ga(ev,p){try{if(window.gtag)gtag('event',ev,Object.assign({aba:abaAtual},p||{}))}catch(e){}}
 function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
 let _bt;function gaBusca(v,aba){clearTimeout(_bt);v=(v||'').trim();if(v.length<3)return;_bt=setTimeout(()=>ga('search',{search_term:v.toLowerCase()}),1500)}
@@ -924,6 +1046,40 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 (()=>{let v=null;try{v=localStorage.getItem('ga_ok')||localStorage.getItem('ga_optout')}catch(e){}const n=$('gaNote');if(v)return;n.hidden=false;
  const fecha=()=>{n.hidden=true};$('gaOk').onclick=()=>{try{localStorage.setItem('ga_ok','1')}catch(e){}fecha()};
  $('gaNo').onclick=()=>{try{localStorage.setItem('ga_optout','1')}catch(e){}try{gtag('consent','update',{analytics_storage:'denied'})}catch(e){}fecha()}})();
+
+// ---------- aba Missa de Ano-Novo (31/12 e 01/01) ----------
+const ANO={pos:{},ok:false};
+function anoDados(){const Y=natAno(),a31=Y+'-12-31',a01=(Y+1)+'-01-01',q=norm($('aq').value.trim()),rg=$('areg').value;
+ const ok=e=>(!q||e.busca.includes(q))&&(!rg||e.reg===rg),m=e=>e.tipo!==1&&e.tipo!==2&&e.cat===2;
+ return {d31:ESP.filter(e=>e.data===a31&&m(e)&&ok(e)),d01:ESP.filter(e=>e.data===a01&&m(e)&&ok(e)),all:ESP.filter(e=>(e.data===a31||e.data===a01)&&m(e))}}
+function anoCard(e){const sub=[e.bairro||e.reg,e.tit&&!/^missa (de ano-novo|de santa maria, m[ãa]e de deus)$/i.test(e.tit)?e.tit:'',e.obs].filter(Boolean).join(' · ');
+ return `<div class="acard"><span class="i"><b>${esc(e.nome)}</b><span>${esc(sub)}</span></span>${e.rota?`<a class="rota" aria-label="Ver rota para ${esc(e.nome)}" data-n="${esc(e.nome)}" data-r="${esc(e.reg||'')}" data-t="Missa" data-e="Ano-Novo" data-o="anonovo" href="${esc(e.rota)}" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#084D6E" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></a>`:''}</div>`}
+function anoGrupos(L,ch){const g={};L.forEach(e=>(g[e.ini||'']=g[e.ini||'']||[]).push(e));
+ const seta=(k,v,dis,dir)=>`<button class="aseta" data-k="${k}" data-v="${v}" ${dis?'disabled':''} aria-label="${dir<0?'Igrejas anteriores':'Próximas igrejas'}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="${dir<0?'M15 5l-7 7 7 7':'M9 5l7 7-7 7'}"/></svg></button>`;
+ return Object.keys(g).sort().map(h=>{const it=g[h].sort((x,y)=>x.nome.localeCompare(y.nome,'pt')),k=ch+h,max=Math.max(0,Math.ceil(it.length/3)-1),i=Math.min(ANO.pos[k]||0,max);
+  return `<div class="ahr"><div class="h"><b>${natH(h)}</b><span>${it.length} ${it.length>1?'missas':'missa'}</span></div><div class="car">${it.length>3?seta(k,i-1,i===0,-1):''}<div class="cards">${it.slice(i*3,i*3+3).map(anoCard).join('')}</div>${it.length>3?seta(k,i+1,i>=max,1):''}</div><span class="pos">${it.length>3?`${i*3+1}–${Math.min(i*3+3,it.length)} de ${it.length}`:''}</span></div>`}).join('')}
+function anoTopo(){const Y=natAno(),{d}=agoraSP(),hoje=new Date(d.getFullYear(),d.getMonth(),d.getDate()),alvo=new Date(Y+1,0,1),dias=Math.round((alvo-hoje)/864e5);
+ $('aDias').textContent=dias>0?dias:'Hoje';$('aDiasTx').textContent=dias>1?'dias para a Solenidade':dias===1?'dia para a Solenidade':dias===0?'é a Solenidade':'Feliz Ano-Novo!';
+ const W=['DOMINGO','SEGUNDA','TERÇA','QUARTA','QUINTA','SEXTA','SÁBADO'];$('aw31').textContent=W[new Date(Y,11,31).getDay()];$('aw01').textContent=W[alvo.getDay()];
+ const A=anoDados().all;$('aNum').innerHTML=A.length?`<b>${fmt(A.length)}</b><span>missas mapeadas</span><span>· em <b>${fmt(new Set(A.map(e=>e.pid)).size)}</b> igrejas</span>`:'';
+ const F=DATA.folh||[],fo=F.find(f=>f[0]===(Y+1)+'-01-01'),el=$('aFolh');if(fo){el.href=fo[2];el.hidden=false}else el.hidden=true}
+function renderAno(){
+ if(!ANO.ok){ANO.ok=true;$('areg').innerHTML='<option value="">Todas as regiões</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
+  $('aq').addEventListener('input',e=>{ANO.pos={};renderAno();gaBusca(e.target.value)});$('areg').addEventListener('change',e=>{ANO.pos={};renderAno();ga('filtrar',{filtro:'regiao_anonovo',valor:e.target.value})});
+  $('alist').addEventListener('click',e=>{const b=e.target.closest('.aseta');if(!b||b.disabled)return;ANO.pos[b.dataset.k]=+b.dataset.v;renderAno()});
+  document.querySelectorAll('[data-air]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();const t=$(a.dataset.air);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});ga('filtro_especial',{filtro:'anonovo_'+a.dataset.air})}));
+  $('aFolh').addEventListener('click',()=>ga('abrir_folheto',{origem:'anonovo'}));
+  anoAudio();anoTopo()}
+ const D=anoDados(),filtro=$('aq').value.trim()||$('areg').value,n=a=>a.length?a.length+(a.length>1?' missas':' missa'):'';
+ const vazio=t=>`<p class="avazio">${filtro?'Nenhuma igreja encontrada com essa busca.':t}</p>`;
+ const cab=(id,cls,cal,k,h2,qt,extra)=>`<section class="asec ${cls}" id="${id}"><div class="cab"><div class="cal">${cal}</div><div class="tt"><span>${k}</span><h2>${h2}</h2>${extra||''}</div><span class="qt">${qt}</span></div>`;
+ $('alist').innerHTML=cab('a31','','<span>DEZ</span><b>31</b>','VÉSPERA DA SOLENIDADE','Missa de Ano-Novo',n(D.d31),'<small>As missas da tarde e da noite do dia 31 já são da Solenidade de Nossa Senhora.</small>')+(D.d31.length?anoGrupos(D.d31,'31'):vazio('Os horários do dia 31 vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>'+
+  cab('a01','sol','<span>JAN</span><b>1</b>','SOLENIDADE · DIA SANTO DE GUARDA','Santa Maria, Mãe de Deus',n(D.d01),'<small>Dia de participar da missa, como no domingo. Dia Mundial da Paz.</small>')+(D.d01.length?anoGrupos(D.d01,'01'):vazio('Os horários do dia 1º vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>'}
+function anoAudio(){const a=$('tdAudio'),b=$('tdPlay'),src=a.dataset.src;if(!src)return;a.src=src;b.hidden=false;
+ const PLAY='M7 4l13 8-13 8z',PAUSE='M7 4h4v16H7zM13 4h4v16h-4z',f=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+ b.onclick=()=>{if(a.paused){a.play().catch(()=>{$('tdT').textContent='não foi possível tocar agora'});ga('ouvir_hino',{hino:'te_deum'})}else a.pause()};
+ a.onplay=()=>{$('tdIc').setAttribute('d',PAUSE);$('tdTx').textContent='Pausar o Te Deum'};a.onpause=()=>{$('tdIc').setAttribute('d',PLAY);$('tdTx').textContent='Ouvir o Te Deum'};
+ a.ontimeupdate=()=>{if(a.duration)$('tdT').textContent=f(a.currentTime)+' / '+f(a.duration)}}
 // ---------- aba Missa de Natal ----------
 const NAT={pos:{},ok:false};
 function natAno(){const {d}=agoraSP();return d.getMonth()===0?d.getFullYear()-1:d.getFullYear()}
@@ -1016,7 +1172,7 @@ function renderNatal(){
  const ga2=$('nlist').querySelector('[data-go-agora]');if(ga2)ga2.onclick=e=>{e.preventDefault();vaiPara('agora');try{const b=document.querySelector('#cards .card[data-t="1"]');if(b)b.click()}catch(_){}};
 }
 const PRES_BIG=`<svg width="44" height="44" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg>`;
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1226){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1226){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}if(md>=1221||md<=106){const b=document.querySelector('nav button[data-p="anonovo"]');if(b)b.hidden=false}})();
 
 // ---------- subpágina Missa em inglês: lê as linhas com "em inglês" na observação da planilha
 const EN_W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],EN_M=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -1037,7 +1193,7 @@ function renderEnglish(){const {sem,esp,prox:x,hj}=enDados();
  $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
  const r=sem[0]||x;if(r)$('enRota').href=r.rota}
 function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===(p==='english'?'agora':p)));document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
- try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='english')renderEnglish();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
+ try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='anonovo')renderAno();if(p==='english')renderEnglish();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
  setTimeout(()=>{map1&&map1.invalidateSize();if(p==='conf'&&map2){map2.invalidateSize();renderConf()}if(p==='esp'&&map3){map3.invalidateSize();renderEsp()}},60);
  try{history.replaceState(null,'','#'+p)}catch(e){} try{window.scrollTo(0,0)}catch(e){}}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>vaiPara(b.dataset.p));
@@ -1056,10 +1212,10 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const g=String(DATA.gerado||'');const m=g.match(/^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?/);$('gerado').textContent=m?`Base atualizada em ${m[3]}/${m[2]}/${m[1]}${m[4]?' às '+m[4]:''}.`:''})();
 (()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Missa no DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
 (()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1101&&md<=1226)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('natal');scrollTo(0,0)}))})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
-let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','english'].includes(h0))vaiPara(h0);else gaPage('agora');
+let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else gaPage('agora');
 setInterval(()=>{if($('pg-agora').classList.contains('on'))renderAgora()},60000);
 </script>
 </body>

@@ -215,6 +215,13 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .enpt{margin:0 36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:820px}
 @media (max-width:760px){.enban{padding:14px 16px;gap:10px}.enhero{padding:16px 16px 24px}.enhero>svg{width:100%;opacity:.35}.ennext{flex:1 1 100%}.encols{grid-template-columns:minmax(0,1fr);padding:0 16px}.enpt{margin:0 16px}.enrow{grid-template-columns:100px minmax(0,1fr)}}
 /* ---------- aba Missa de Ano-Novo ---------- */
+.acol{margin:36px;padding:34px 32px;border-radius:18px;background:linear-gradient(135deg,#EEF9FD,#CFEFFA 60%,#A7DDF1);color:#0B2F42;display:flex;flex-direction:column;gap:12px;max-width:760px}
+.acol[hidden]{display:none}.acol .k{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.16em;color:#8A6A1E}
+.acol h1{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(34px,5vw,48px);line-height:1.05}
+.acol p{margin:0;font-size:16px;line-height:1.55;color:#2E5367}
+.acol .bt{align-self:flex-start;margin-top:6px;padding:12px 22px;border-radius:99px;background:#2F7FA3;color:#fff;font-weight:700;text-decoration:none}
+@media (max-width:760px){.acol{margin:20px 16px;padding:24px 18px}}
+.ano[hidden]{display:none}
 .ano{--ink:#0B2F42;--blue:#084D6E;--ceu:#4A90B8;--ceu2:#2F7FA3;--ceu3:#BFE0EC;--ceu4:#E4F2F9;--ou:#C9A24A;--outx:#8A6A1E;--perola:#FFFDF8;display:flex;flex-direction:column;gap:28px;padding-bottom:28px;}
 .ahero{position:relative;overflow:hidden;border-radius:0 0 18px 18px;padding:36px 36px 36px;display:grid;grid-template-columns:1fr 400px;grid-template-areas:"tit med" "rest med";gap:6px 36px;align-items:center;
  background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0,rgba(255,255,255,0) 38%),radial-gradient(circle at 92% 12%,#8FDBF2 0,rgba(143,219,242,0) 42%),radial-gradient(circle at 70% 90%,#BDE9F7 0,rgba(189,233,247,0) 45%),linear-gradient(135deg,#EEF9FD 0%,#CFEFFA 45%,#A7DDF1 100%)}
@@ -545,7 +552,7 @@ footer b{color:var(--ink);font-weight:600}
         <span class="small" style="margin-bottom:8px" id="heatSub"></span>
         <div class="heat" id="heat1"></div>
       </div>
-      <div class="natal anoban" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx">Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a></span></div>
+      <div class="natal anoban" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
       <div class="espbox" id="espHoje" hidden></div>
       <div class="ded" id="ded"></div>
     </div>
@@ -585,7 +592,7 @@ footer b{color:var(--ink);font-weight:600}
       </div>
     </div>
   </div>
-  <div class="natal anoban natal-esp" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx">Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a></span></div>
+  <div class="natal anoban natal-esp" data-natal hidden><span class="k">Ano-Novo · Véspera e Santa Maria, Mãe de Deus</span><span class="tx" data-ano-tx>Estamos reunindo os horários de 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja como enviar os horários →</a></span></div>
   <div class="ebar">
     <div class="echips" id="ecat" role="group" aria-label="Categoria"></div>
     <div class="echips sub" id="esub" role="group" aria-label="Celebração"></div>
@@ -671,6 +678,13 @@ footer b{color:var(--ink);font-weight:600}
 <!-- MISSA EM INGLÊS (subpágina de Agora) -->
 <!-- MISSA DE ANO-NOVO -->
 <section class="page" id="pg-anonovo">
+<div class="acol" id="anoColeta" hidden>
+  <span class="k">VÉSPERA E SANTA MARIA, MÃE DE DEUS · 31/12 E 01/01</span>
+  <h1>Missas de Ano-Novo</h1>
+  <p>Estamos reunindo os horários das missas de <b>31 de dezembro</b> e da <b>Solenidade de 1º de janeiro</b> nas paróquias do DF. A página com todas as missas abre no dia <b>26/12</b>.</p>
+  <p><b>A sua paróquia já divulgou os horários?</b> Manda pra gente em 2 minutos. Vale para a equipe da paróquia e para paroquianos.</p>
+  <a class="bt" href="/formulario/" data-form="anonovo-coleta">Informar horários de Ano-Novo</a>
+ </div>
 <div class="ano">
  <header class="ahero">
   <div class="tit">
@@ -1063,7 +1077,10 @@ function anoTopo(){const Y=natAno(),{d}=agoraSP(),hoje=new Date(d.getFullYear(),
  const W=['DOMINGO','SEGUNDA','TERÇA','QUARTA','QUINTA','SEXTA','SÁBADO'];$('aw31').textContent=W[new Date(Y,11,31).getDay()];$('aw01').textContent=W[alvo.getDay()];
  const A=anoDados().all;$('aNum').innerHTML=A.length?`<b>${fmt(A.length)}</b><span>missas mapeadas</span><span>· em <b>${fmt(new Set(A.map(e=>e.pid)).size)}</b> igrejas</span>`:'';
  const F=DATA.folh||[],fo=F.find(f=>f[0]===(Y+1)+'-01-01'),el=$('aFolh');if(fo){el.href=fo[2];el.hidden=false}else el.hidden=true}
+function anoColeta(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1101&&md<=1225}
 function renderAno(){
+ if(anoColeta()){$('anoColeta').hidden=false;document.querySelector('#pg-anonovo .ano').hidden=true;return}
+ $('anoColeta').hidden=true;document.querySelector('#pg-anonovo .ano').hidden=false;
  if(!ANO.ok){ANO.ok=true;$('areg').innerHTML='<option value="">Todas as regiões</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
   $('aq').addEventListener('input',e=>{ANO.pos={};renderAno();gaBusca(e.target.value)});$('areg').addEventListener('change',e=>{ANO.pos={};renderAno();ga('filtrar',{filtro:'regiao_anonovo',valor:e.target.value})});
   $('alist').addEventListener('click',e=>{const b=e.target.closest('.aseta');if(!b||b.disabled)return;ANO.pos[b.dataset.k]=+b.dataset.v;renderAno()});
@@ -1213,7 +1230,7 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const g=String(DATA.gerado||'');const m=g.match(/^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?/);$('gerado').textContent=m?`Base atualizada em ${m[3]}/${m[2]}/${m[1]}${m[4]?' às '+m[4]:''}.`:''})();
 (()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Missa no DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
 (()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>x.innerHTML='Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de Ano-Novo →</a>');document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
 let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else gaPage('agora');

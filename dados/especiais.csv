@@ -1,5 +1,4 @@
 data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
-2026-12-19,17:00,,598,Missa na Comunidade São José,Missa,"na Comunidade Missionária São José, Incra 7 (Núcleo Rural Alexandre Gusmão, 372)",,Nossa Senhora de Lourdes,Ceilândia
 2026-12-21,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2026-12-21,19:00,,578,Missa com Novena de Natal,Missa,Novena de Natal após a missa,,São João Batista,Taguatinga
 2026-12-21,19:30,,643,Missa com Novena de Natal,Missa,na Matriz,,Nossa Senhora Aparecida,São Sebastião
@@ -1040,3 +1039,5 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,Santuário Mãe Rainha de Schoenstatt,DF-001
 2028-01-24,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2028-01-25,11:00,,1492921,Missa votiva,Missa,,Votiva,Catedral Militar Rainha da Paz,Eixo Monumental
+2028-01-25,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul

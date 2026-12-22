@@ -3,10 +3,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-21,19:00,,578,Missa com Novena de Natal,Missa,Novena de Natal após a missa,,São João Batista,Taguatinga
 2026-12-21,19:30,,643,Missa com Novena de Natal,Missa,na Matriz,,Nossa Senhora Aparecida,São Sebastião
 2026-12-22,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
-2026-12-22,15:00,17:30,565,Confissões,Confissão,atendimento do pároco: confissões e direção espiritual,,São José,Guará I
 2026-12-22,16:00,18:00,530,Confissões,Confissão,,,Nossa Senhora do Carmo,Asa Sul
 2026-12-22,18:00,,578,Confissões,Confissão,a partir das 18h,,São João Batista,Taguatinga
-2026-12-23,09:00,12:00,565,Confissões,Confissão,atendimento do pároco: confissões e direção espiritual,,São José,Guará I
 2026-12-23,09:30,11:00,530,Confissões,Confissão,,,Nossa Senhora do Carmo,Asa Sul
 2026-12-23,15:00,,665,Mutirão de confissões para o Natal,Confissão,para pessoas idosas e com comorbidades,,Santa Mãe de Deus,Santa Maria
 2026-12-23,18:00,,578,Confissões,Confissão,a partir das 18h,,São João Batista,Taguatinga
@@ -24,7 +22,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-24,08:00,,542,Missa,Missa,4ª semana do Advento,,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-24,08:30,,541,Missa,Missa,,,São Pedro de Alcântara,Lago Sul
 2026-12-24,09:00,11:30,547,Confissões,Confissão,,,Santuário Basílica São Francisco de Assis,Asa Norte
-2026-12-24,10:00,12:00,578,Confissões,Confissão,,,São João Batista,Taguatinga
 2026-12-24,12:00,,1180455,Missa da Vigília de Natal,Missa,,Solenidades e festas,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-24,16:00,18:30,547,Confissões,Confissão,,,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-24,17:00,,587,Missa da Noite de Natal,Missa,,Solenidades e festas,Senhor Bom Jesus,Ceilândia
@@ -184,7 +181,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,,,530,Sem confissões,Confissão,não haverá confissões,,Nossa Senhora do Carmo,Asa Sul
 2026-12-25,,,547,Sem confissões,Confissão,não haverá confissões,,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-25,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
-2026-12-25,,,578,Sem confissões,Confissão,não haverá confissões,,São João Batista,Taguatinga
 2026-12-25,06:00,,655,Missa de Natal,Missa,,Solenidades e festas,São Francisco - Vicente Pires,Vicente Pires
 2026-12-25,07:00,,1067,Missa de Natal,Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
 2026-12-25,07:00,,581,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Fátima,Taguatinga
@@ -416,6 +412,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,18:00,,563,Missa de Ano-Novo,Missa,,Solenidades e festas,Maria Imaculada,Guará II
 2026-12-31,18:00,,555,Missa de Ano-Novo,Missa,,Solenidades e festas,Mãe da Divina Misericórdia,Asa Norte
 2026-12-31,18:00,,666,Te Deum com Adoração Eucarística,Adoração,"na Matriz, antes da missa das 19h",,Sagrada Família de Nazaré,Santa Maria
+2026-12-31,18:00,,597,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2026-12-31,18:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,18:30,,528,Missa de Ano-Novo,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-31,18:30,,4513,Missa de Ano-Novo,Missa,,Solenidades e festas,Santo Cura d'Ars,Asa Sul
@@ -572,6 +569,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,18:00,,555,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Mãe da Divina Misericórdia,Asa Norte
 2027-01-01,18:00,,558,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São José Operário,Candangolândia
 2027-01-01,18:00,,4513,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santo Cura d'Ars,Asa Sul
+2027-01-01,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-01-01,18:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,18:30,,541,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2027-01-01,18:30,,549,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
@@ -614,6 +612,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:00,,7860,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Paróquia São Sebastião,São Sebastião
 2027-01-01,19:00,,666,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2027-01-01,19:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
+2027-01-01,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-01-01,19:00,,565,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São José,Guará I
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
@@ -635,6 +634,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,20:00,,1812,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Paróquia São Rafael Arcanjo,Recanto das Emas
 2027-01-01,20:00,,660,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
 2027-01-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-01-02,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-01-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-01-02,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-01-02,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -669,11 +669,14 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-02-05,15:00,,538,Missa dos Enfermos,Missa,"nesse dia, a Missa das 15h é a dos Enfermos",Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-02-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-02-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-02-05,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-02-05,18:30,,510,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário São João Bosco,Asa Sul
 2027-02-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-02-05,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-02-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-02-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-02-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-02-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-02-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-02-06,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-02-06,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -706,10 +709,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-03-05,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-03-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-03-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-03-05,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-03-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-03-05,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-03-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-03-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-03-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-03-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-03-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-03-06,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-03-06,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -741,10 +747,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-04-02,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-04-02,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-04-02,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-04-02,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-04-02,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-04-02,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-04-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-04-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-04-03,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-04-03,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-04-03,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-04-03,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-04-03,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -770,6 +779,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-04-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2027-04-27,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-05-01,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-05-01,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-05-01,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-05-01,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-05-01,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -786,7 +796,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-05-07,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-05-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-05-07,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-05-07,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-05-07,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-05-07,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-05-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-05-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-05-08,08:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
@@ -813,10 +825,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-06-04,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-06-04,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-06-04,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-06-04,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-06-04,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-06-04,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-06-04,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-06-04,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-06-05,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-06-05,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-06-05,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-06-05,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-06-05,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -848,10 +863,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-07-02,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-07-02,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-07-02,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-07-02,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-07-02,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-07-02,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-07-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-07-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-07-03,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-07-03,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-07-03,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-07-03,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-07-03,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -887,10 +905,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-08-06,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-08-06,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-08-06,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-08-06,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-08-06,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-08-06,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-08-06,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-08-06,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-08-07,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-08-07,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-08-07,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-08-07,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-08-07,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -919,10 +940,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-09-03,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-09-03,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-09-03,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-09-03,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-09-03,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-09-03,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-09-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-09-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-09-04,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-09-04,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-09-04,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-09-04,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-09-04,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -954,11 +978,14 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-10-01,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-10-01,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-10-01,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-10-01,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-10-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,Imaculada Conceição de Maria,Taguatinga
 2027-10-01,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-10-01,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-10-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-10-01,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-10-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-10-02,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-10-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-10-02,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-10-02,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -992,10 +1019,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-11-05,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-11-05,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-11-05,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-11-05,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-11-05,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-11-05,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-11-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-11-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-11-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-11-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-11-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-11-06,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-11-06,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -1027,10 +1057,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-12-03,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-12-03,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-12-03,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2027-12-03,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-12-03,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2027-12-03,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-12-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2027-12-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2027-12-04,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2027-12-04,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-12-04,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2027-12-04,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2027-12-04,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -1056,6 +1089,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-12-27,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-12-28,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2028-01-01,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,São José Operário,Ceilândia
+2028-01-01,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2028-01-01,09:00,,582,Missa do 1º sábado,Missa,,Votiva,Imaculado Coração de Maria,Taguatinga
 2028-01-01,09:00,,540,Missa do 1º sábado,Missa,,Votiva,Bom Jesus,Asa Sul
 2028-01-01,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
@@ -1072,7 +1106,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2028-01-07,15:00,,549,Missa da 1ª sexta-feira,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte
 2028-01-07,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2028-01-07,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,Nossa Senhora Aparecida,Gama
+2028-01-07,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2028-01-07,19:00,,545,Missa da 1ª sexta-feira,Missa,,Votiva,Divino Espírito Santo Paráclito,Park Way
+2028-01-07,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2028-01-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho
 2028-01-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,São José Operário,Ceilândia
 2028-01-08,08:00,,549,Missa votiva,Missa,,Votiva,Santuário Nossa Senhora da Saúde,Asa Norte

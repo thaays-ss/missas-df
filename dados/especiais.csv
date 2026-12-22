@@ -2,10 +2,14 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-21,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2026-12-21,19:00,,578,Missa com Novena de Natal,Missa,Novena de Natal após a missa,,São João Batista,Taguatinga
 2026-12-21,19:30,,643,Missa com Novena de Natal,Missa,na Matriz,,Nossa Senhora Aparecida,São Sebastião
+2026-12-22,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
 2026-12-22,16:00,18:00,530,Confissões,Confissão,,,Nossa Senhora do Carmo,Asa Sul
 2026-12-23,09:30,11:00,530,Confissões,Confissão,,,Nossa Senhora do Carmo,Asa Sul
+2026-12-23,15:00,,665,Mutirão de confissões para o Natal,Confissão,para pessoas idosas e com comorbidades,,Santa Mãe de Deus,Santa Maria
 2026-12-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,São Pio de Pietrelcina,Setor Sudoeste
+2026-12-23,20:30,,665,Mutirão de confissões para o Natal,Confissão,"após a missa das 19h30 (aprox.), para toda a comunidade",,Santa Mãe de Deus,Santa Maria
 2026-12-24,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
+2026-12-24,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
 2026-12-24,06:30,,553,Missa,Missa,,,Verbo Divino,Asa Norte
 2026-12-24,07:00,,581,Missa,Missa,com a liturgia do dia,,Nossa Senhora de Fátima,Taguatinga
 2026-12-24,07:30,,529,Missa,Missa,,,São Camilo de Lellis,Asa Sul
@@ -173,6 +177,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
 2026-12-25,,,530,Sem confissões,Confissão,não haverá confissões,,Nossa Senhora do Carmo,Asa Sul
 2026-12-25,,,547,Sem confissões,Confissão,não haverá confissões,,Santuário Basílica São Francisco de Assis,Asa Norte
+2026-12-25,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
 2026-12-25,06:00,,655,Missa de Natal,Missa,,Solenidades e festas,São Francisco - Vicente Pires,Vicente Pires
 2026-12-25,07:00,,1067,Missa de Natal,Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
 2026-12-25,07:00,,581,Missa de Natal,Missa,,Solenidades e festas,Nossa Senhora de Fátima,Taguatinga
@@ -367,6 +372,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-25,20:00,,1812,Missa de Natal,Missa,na Matriz,Solenidades e festas,Paróquia São Rafael Arcanjo,Recanto das Emas
 2026-12-25,20:00,,675,Missa de Natal,Missa,na Matriz,Solenidades e festas,Nossa Senhora Aparecida,Planaltina
 2026-12-25,20:00,,660,Missa de Natal,Missa,na Matriz,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
+2026-12-26,,,665,Sem confissões,Confissão,nesta semana de Natal só haverá o mutirão de 23/12,,Santa Mãe de Deus,Santa Maria
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2026-12-27,09:00,,544,Missa da Sagrada Família,Missa,,,Sagrada Família,Park Way
 2026-12-27,09:15,,615,Missa da Sagrada Família,Missa,na Capela Nossa Senhora da Paz,,Nossa Senhora da Imaculada Conceição,Sobradinho

@@ -202,7 +202,8 @@ def aplica(caminho, h, p, avisos):
 
     # --- igrejas novas e correções
     # "Corrigir nome para" = "(remover do site)": cadastro antigo/duplicado ou que não é mais católico
-    ocultas = set()
+    # igrejas tiradas do site a pedido da Thays (mesmo efeito de "(remover do site)" em Igrejas novas)
+    ocultas = {7867}  # Bem-Aventurada Virgem Maria de Guadalupe — Ceilândia (23/12/2026)
     for _, r in nov.iterrows():
         nome = str(r.get("Nome") or "").strip()
         if not nome or nome == "nan":

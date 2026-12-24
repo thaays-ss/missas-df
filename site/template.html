@@ -1070,7 +1070,7 @@ function renderNum(){
 // ---------- Google Analytics
 const ABA_N={agora:'Agora',natal:'Missa de Natal',anonovo:'Solenidade Santa Maria',conf:'Confissão à noite',esp:'Especiais',num:'Números da base',quem:'Quem somos',english:'Missa em inglês'};let abaAtual='agora',_pv0=false;
 function ga(ev,p){try{if(window.gtag)gtag('event',ev,Object.assign({aba:abaAtual},p||{}))}catch(e){}}
-function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
+function gaPage(p){abaAtual=p;_pv0=true;try{const u=location.origin+location.pathname+location.search;ga('page_view',{page_title:'Missa no DF · '+ABA_N[p],page_location:u+(p==='agora'?'':'#'+p)})}catch(e){}}
 let _bt;function gaBusca(v,aba){clearTimeout(_bt);v=(v||'').trim();if(v.length<3)return;_bt=setTimeout(()=>ga('search',{search_term:v.toLowerCase()}),1500)}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.rota');if(!a)return;ga('ver_rota',{paroquia:a.dataset.n||'',regiao:a.dataset.r||'',tipo:a.dataset.t==='mapa'?'':(a.dataset.t||''),especial:a.dataset.e||'',origem:a.dataset.t==='mapa'?'mapa':'lista'})});
 (()=>{let v=null;try{v=localStorage.getItem('ga_ok')||localStorage.getItem('ga_optout')}catch(e){}const n=$('gaNote');if(v)return;n.hidden=false;

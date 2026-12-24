@@ -309,6 +309,10 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .acta a{padding:12px 22px;border-radius:99px;background:#F2D58A;color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
 .anota{margin:0;font-size:13px;color:#56707D;text-align:center}
 @media (max-width:760px){.ahero{padding:22px 14px 26px;border-radius:0;grid-template-columns:1fr 132px;grid-template-areas:"tit med" "rest rest";gap:10px 6px}.ahero h1 .s2{margin-left:0}.ahero h1 .s3{letter-spacing:.22em;margin-left:22px}.ahero .k{font-size:10.5px;letter-spacing:.14em}.ail{align-self:center;margin-right:-8px}.abody{padding:0 16px}.ahr .h{flex-basis:100%;flex-direction:row;align-items:baseline;gap:10px}.ahr .pos{flex-basis:auto}.asec.sol{padding:16px 12px}}
+.natal.natal24{margin:0;border-radius:12px;background:#5C1220;color:#FBEFD9;border:1px solid #8A2A36}.natal.natal24 .k{color:#F2D58A}.natal.natal24 a{color:#F2D58A;font-weight:700}
+.avconf{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border-radius:12px;background:#F3EDF9;border:1.5px solid #B79AD9;color:#3B2258;font-size:14.5px;line-height:1.5}
+.avconf[hidden]{display:none}.avconf b{color:#5E3A87}.avconf a{color:#5E3A87;font-weight:700}
+.avconf.top{margin:20px 36px 0}@media (max-width:760px){.avconf.top{margin:14px 16px 0}}
 .natal.anoban{background:linear-gradient(135deg,#E9F6FC,#BFE5F3);color:#0B2F42;border:1px solid #A9D8EC}.natal.anoban .k{color:#8A6A1E}.natal.anoban a{color:#084D6E}
 nav button.anobtn{color:#8FD3EE}
 .afolh[hidden]{display:none}.plays{display:flex;flex-direction:column;gap:8px;margin-top:12px}.plays .play{margin-top:0}.plays .cred{font-size:11px;color:#8A8F93}.reza-g .plays{border:0;padding:0;background:none;border-radius:0}.reza-g .play b{font:600 14px 'Libre Franklin',sans-serif;margin:0;display:block}
@@ -529,6 +533,8 @@ footer b{color:var(--ink);font-weight:600}
       <span class="lit" id="lit"></span>
       <a class="folh" id="folh" target="_blank" rel="noopener" hidden></a>
     </div>
+    <div class="natal natal24" data-natal24 hidden><span class="k">Natal do Senhor · 24 e 25 de dezembro</span><span class="tx">Hoje os horários mudam em muitas paróquias. Veja todas as missas da Noite de Natal, da Missa do Galo e do dia 25 na página de Natal. <a href="#natal" data-ir-natal="1">Ver missas de Natal →</a></span></div>
+    <div class="avconf" id="avConf" hidden><span aria-hidden="true">⚠️</span><span><b>Confissões no Natal:</b> nos dias 24 e 25 muitas paróquias mudam ou suspendem as confissões. <b>Confirme com a paróquia antes de ir.</b> Os mutirões e confissões extras estão na <a href="#natal" data-ir-natal="1">página de Natal →</a></span></div>
     <h1 class="ptit" id="ptit"><i></i><span></span></h1>
     <label class="search"><span class="ring"></span><input id="q" placeholder="Buscar igreja, bairro ou região" autocomplete="off" aria-label="Buscar igreja, bairro ou região"></label>
     <div style="display:flex;flex-direction:column;gap:10px">
@@ -567,6 +573,7 @@ footer b{color:var(--ink);font-weight:600}
 
 <!-- CONFISSÃO -->
 <section class="page" id="pg-conf">
+  <div class="avconf top" data-avconf hidden><span aria-hidden="true">⚠️</span><span><b>Confissões no Natal:</b> nos dias 24 e 25 muitas paróquias mudam ou suspendem as confissões. <b>Confirme com a paróquia antes de ir.</b> Os mutirões e confissões extras estão na <a href="#natal" data-ir-natal="1">página de Natal →</a></span></div>
   <div class="subt subtop" data-subt="conf" role="group" aria-label="O que ver"></div>
   <div class="chead">
     <div><h2>Onde me confessar depois do trabalho</h2><p>Confissões que começam a partir das 18h. A coluna “até” mostra quando o atendimento termina, quando a paróquia informa. Toque num dia para filtrar.</p></div>
@@ -1192,7 +1199,7 @@ function renderNatal(){
  h+=cab('n24','','<span>DEZ</span><b>24</b>','VÉSPERA','Noite de Natal',n(D.d24))+(D.d24.length?natGrupos(D.d24,'d24'):vazio('Os horários da Noite de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
  h+=cab('ngalo','galo',PRES_BIG,'DA NOITE DE 24 PARA 25 DE DEZEMBRO · 0H','Missa do Galo',n(D.galo),'<small>A missa da meia-noite, que abre o dia de Natal.</small>')+(D.galo.length?natGrupos(D.galo,'galo'):vazio('As Missas do Galo vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
  h+=cab('n25','','<span>DEZ</span><b>25</b>','SOLENIDADE','Natal do Senhor',n(D.d25))+(D.d25.length?natGrupos(D.d25,'d25'):vazio('Os horários do dia de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
- h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>','PREPARAÇÃO PARA O NATAL','Confissões especiais',D.conf.length?D.conf.length+' horários':'')+(D.conf.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${D.conf.map(e=>natCard(e,true)).join('')}</div>`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
+ h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>','PREPARAÇÃO PARA O NATAL','Confissões especiais',D.conf.length?D.conf.length+' horários':'')+(D.conf.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${D.conf.map(e=>natCard(e,true)).join('')}</div>`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px"><b>Nos dias 24 e 25, confirme com a paróquia antes de ir:</b> os horários de confissão podem mudar.</p><p class="nnota" style="margin-top:4px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
  $('nlist').innerHTML=h;
  const gc=$('nlist').querySelector('[data-go-conf]');if(gc)gc.onclick=e=>{e.preventDefault();vaiPara('conf')};
  const ga2=$('nlist').querySelector('[data-go-agora]');if(ga2)ga2.onclick=e=>{e.preventDefault();vaiPara('agora');st.tipo=1;st.all=false;renderAgora()};
@@ -1229,7 +1236,7 @@ function subtHTML(t,aba){const n=(R.length?null:null);
 function subtLiga(el,t){el.style.setProperty('--tc',TCOR[t]);el.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.sub;
  if(k==='hoje'){st.tipo=t;st.all=false;vaiPara('agora');renderAgora()}else vaiPara(k);scrollTo(0,0);ga('filtro_especial',{filtro:'aba_'+TNOME[t]+'_'+k})})}
 function subtRender(){const t=st.tipo,el=$('subt');el.innerHTML=subtHTML(t,'hoje');subtLiga(el,t);
- $('enBan').style.display=t===0&&!$('enBan').hidden?'':'none';const pt=$('ptit');pt.style.setProperty('--tc',TCOR[t]);pt.querySelector('span').textContent=TNOME[t];
+ $('enBan').style.display=t===0&&!$('enBan').hidden?'':'none';try{natal24()}catch(_){};const pt=$('ptit');pt.style.setProperty('--tc',TCOR[t]);pt.querySelector('span').textContent=TNOME[t];
  document.querySelectorAll('[data-subt]').forEach(x=>{const tt=x.dataset.subt==='conf'?1:0;x.innerHTML=subtHTML(tt,x.dataset.subt);subtLiga(x,tt)})}
 function vaiPara(p){if(p!==abaAtual||!_pv0)gaPage(p);navMarca(p);document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='pg-'+p));
  try{if(p==='conf')renderConf();if(p==='num')renderNum();if(p==='esp')renderEsp();if(p==='natal')renderNatal();if(p==='anonovo')renderAno();if(p==='english')renderEnglish();if(p==='quem'){$('qsH').textContent=fmt(R.length);$('qsI').textContent=fmt(new Set(R.map(r=>r.pid)).size)}}catch(e){console.error(e)}
@@ -1254,7 +1261,16 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>x.innerHTML='Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas da Solenidade →</a>');document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
-let h0='';try{h0=location.hash.slice(1)}catch(e){}if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else gaPage('agora');
+
+// ---------- 24 e 25/12: abre na página de Natal, faixa no Missa agora e aviso nas confissões ----------
+function diaNatal(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md===1224||md===1225}
+function natal24(){const on=diaNatal();
+ document.querySelectorAll('[data-natal24]').forEach(x=>x.hidden=!on);
+ if(on)document.querySelectorAll('.natal.anoban').forEach(x=>x.hidden=true);
+ document.querySelectorAll('[data-avconf]').forEach(x=>x.hidden=!on);
+ const a=$('avConf');if(a)a.hidden=!(on&&st.tipo===1)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-ir-natal]');if(!a)return;e.preventDefault();vaiPara('natal');scrollTo(0,0);ga('abrir_natal',{origem:'faixa_24_25'})});
+let h0='';try{h0=location.hash.slice(1)}catch(e){}natal24();if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else if(diaNatal())vaiPara('natal');else gaPage('agora');
 setInterval(()=>{if($('pg-agora').classList.contains('on'))renderAgora()},60000);
 </script>
 </body>

@@ -901,7 +901,8 @@ const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
 function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
  // em qualquer dia, linhas chamadas "Confissões" ou "Sem confissões" trocam as confissões da semana daquela igreja (mutirão não troca, só soma)
  if(!DIAS_FESTA.includes(iso.slice(5))){const troca=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit)).map(e=>e.pid));
-  return R.filter(r=>!(r.tipo===1&&troca.has(r.pid))).concat(E)}
+  const mesma=new Set(E.filter(e=>e.ini).map(e=>e.pid+'|'+e.tipo+'|'+e.ini));
+  return R.filter(r=>!(r.tipo===1&&troca.has(r.pid))&&!(r.wd===dia&&mesma.has(r.pid+'|'+r.tipo+'|'+r.ini))).concat(E)}
  const subs=new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid));
  // o mesmo vale para confissões: a especial do dia substitui a da semana; linha sem horário ("Sem confissões") só esconde a da semana
  const subC=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1).map(e=>e.pid));
@@ -1232,8 +1233,8 @@ function enDados(){const {d,min}=agoraSP(),hj=ymd(d);
 function enBanner(){const x=enDados().prox,b=$('enBan');b.hidden=!x;if(!x){b.style.display='none';return}
  $('enBanS').textContent=`Próxima: ${DIA_CURTO[x.D.getDay()]}, ${x.D.getDate()}/${x.D.getMonth()+1}, às ${x.ini.replace(':00','h').replace(':','h')} · ${x.nome}, ${x.bairro}`}
 function renderEnglish(){const {sem,esp,prox:x,hj}=enDados();
- $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
- $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
+ $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':/Sagrada Fam/i.test(x.tit||'')?' · Feast of the Holy Family':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
+ $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':/Sagrada Fam/i.test(e.tit)?'Feast of the Holy Family':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
  const r=sem[0]||x;if(r)$('enRota').href=r.rota}
 
 // ---------- menu por categoria (Missa · Confissão · Adoração) e abas de cada uma ----------

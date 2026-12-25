@@ -356,6 +356,7 @@ nav button.anobtn{color:#8FD3EE}
 .ncoroa .dom b{display:block;font-size:13px;color:#FBEFD9}.ncoroa .dom .on b{color:#F2D58A}
 .nbody{padding:0 36px;display:flex;flex-direction:column;gap:28px}
 .natalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.natalhos a[hidden]{display:none!important}
 .natalhos a{display:flex;flex-direction:column;gap:4px;padding:15px 17px;border-radius:14px;text-decoration:none;min-height:88px;box-sizing:border-box;border:1.5px solid}
 .natalhos a .d{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.14em}
 .natalhos a b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.1}
@@ -661,7 +662,7 @@ footer b{color:var(--ink);font-weight:600}
  <div class="nat">
   <div class="nhero">
    <div class="tx">
-    <span class="k">TEMPO DO ADVENTO DO SENHOR</span>
+    <span class="k" id="nTempo">TEMPO DO ADVENTO DO SENHOR</span>
     <h1>Missas de Natal no DF</h1>
     <p>Noite de Natal e Natal do Senhor: onde celebrar o nascimento de Jesus, perto de você.</p>
     <span class="nnum" id="nNum"></span>
@@ -676,7 +677,7 @@ footer b{color:var(--ink);font-weight:600}
     <a href="#n24" class="na24" data-ir="n24"><span class="d">24/12 · <span id="nw24"></span></span><b>Noite de Natal</b><small>missas da véspera</small></a>
     <a href="#ngalo" class="nagalo" data-ir="ngalo"><span class="d">24 → 25/12 · 0H</span><b>Missa do Galo</b><small>à meia-noite</small></a>
     <a href="#n25" class="na25" data-ir="n25"><span class="d">25/12 · <span id="nw25"></span></span><b>Natal do Senhor</b><small>missas do dia</small></a>
-    <a href="#nconf" class="naconf" data-ir="nconf"><span class="d">ADVENTO</span><b>Confissão</b><small>horários especiais</small></a>
+    <a href="#nconf" class="naconf" data-ir="nconf"><span class="d" id="nConfD">ADVENTO</span><b>Confissão</b><small>horários especiais</small></a>
    </div>
    <div class="nfil">
     <label>Buscar igreja<input type="search" id="nq" placeholder="Nome da igreja ou bairro" autocomplete="off"></label>
@@ -1197,8 +1198,11 @@ function renderNatal(){
  const cab=(id,cls,cal,k,h2,qt,extra)=>`<section class="nsec ${cls}" id="${id}"><div class="cab"><div class="cal">${cal}</div><div class="tt"><span>${k}</span><h2>${h2}</h2>${extra||''}</div><span class="qt">${qt}</span></div>`;
  const n=a=>a.length?a.length+(a.length>1?' missas':' missa'):'';
  let h='';
- h+=cab('n24','','<span>DEZ</span><b>24</b>','VÉSPERA','Noite de Natal',n(D.d24))+(D.d24.length?natGrupos(D.d24,'d24'):vazio('Os horários da Noite de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
- h+=cab('ngalo','galo',PRES_BIG,'DA NOITE DE 24 PARA 25 DE DEZEMBRO · 0H','Missa do Galo',n(D.galo),'<small>A missa da meia-noite, que abre o dia de Natal.</small>')+(D.galo.length?natGrupos(D.galo,'galo'):vazio('As Missas do Galo vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
+ const {d:_dn}=agoraSP(),passou24=ymd(_dn)>=Y+'-12-25';
+ document.querySelectorAll('.natalhos .na24,.natalhos .nagalo').forEach(x=>x.hidden=passou24);
+ if(passou24){$('nTempo').textContent='TEMPO DO NATAL';$('nConfD').textContent='HOJE';}
+ if(!passou24){h+=cab('n24','','<span>DEZ</span><b>24</b>','VÉSPERA','Noite de Natal',n(D.d24))+(D.d24.length?natGrupos(D.d24,'d24'):vazio('Os horários da Noite de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
+ h+=cab('ngalo','galo',PRES_BIG,'DA NOITE DE 24 PARA 25 DE DEZEMBRO · 0H','Missa do Galo',n(D.galo),'<small>A missa da meia-noite, que abre o dia de Natal.</small>')+(D.galo.length?natGrupos(D.galo,'galo'):vazio('As Missas do Galo vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';}
  h+=cab('n25','','<span>DEZ</span><b>25</b>','SOLENIDADE','Natal do Senhor',n(D.d25))+(D.d25.length?natGrupos(D.d25,'d25'):vazio('Os horários do dia de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
  h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>','PREPARAÇÃO PARA O NATAL','Confissões especiais',D.conf.length?D.conf.length+' horários':'')+(D.conf.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${D.conf.map(e=>natCard(e,true)).join('')}</div>`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px"><b>Nos dias 24 e 25, confirme com a paróquia antes de ir:</b> os horários de confissão podem mudar.</p><p class="nnota" style="margin-top:4px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
  $('nlist').innerHTML=h;

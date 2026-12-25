@@ -50,6 +50,7 @@ header.top{position:sticky;top:0;z-index:1000;background:var(--marinho);color:#f
 .brand small{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.16em;color:#B9D3E0;white-space:nowrap}
 nav{display:flex;gap:30px;height:100%;align-items:stretch}
 nav button{all:unset;cursor:pointer;display:flex;align-items:center;font-size:15px;color:#C9DCE6;white-space:nowrap;border-bottom:3px solid transparent;padding-top:3px}
+nav button[hidden]{display:none}
 nav button:hover{color:#fff}
 nav button.on{color:#fff;font-weight:600;border-color:var(--dourado-claro)}
 nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
@@ -579,7 +580,7 @@ footer b{color:var(--ink);font-weight:600}
       <span class="lit" id="lit"></span>
       <a class="folh" id="folh" target="_blank" rel="noopener" hidden></a>
     </div>
-    <div class="natal natal24" data-natal24 hidden><span class="k">Natal do Senhor · 24 e 25 de dezembro</span><span class="tx">Hoje os horários mudam em muitas paróquias. Veja todas as missas da Noite de Natal, da Missa do Galo e do dia 25 na página de Natal. <a href="#natal" data-ir-natal="1">Ver missas de Natal →</a></span></div>
+    <div class="natal natal24" data-natal24 hidden><span class="k">Festas e dias de preceito · fim de ano</span><span class="tx">Estamos no período de festas e preceitos de fim de ano, e os horários habituais podem mudar. <b>Antes de sair, confirme no Instagram ou na secretaria da paróquia.</b> <a id="fdaLk" href="#anonovo" hidden></a></span></div>
     <div class="avconf" id="avConf" hidden><span aria-hidden="true">⚠️</span><span><b>Confissões no Natal:</b> nos dias 24 e 25 muitas paróquias mudam ou suspendem as confissões. <b>Confirme com a paróquia antes de ir.</b> Os mutirões e confissões extras estão na <a href="#natal" data-ir-natal="1">página de Natal →</a></span></div>
     <h1 class="ptit" id="ptit"><i></i><span></span></h1>
     <label class="search"><span class="ring"></span><input id="q" placeholder="Buscar igreja, bairro ou região" autocomplete="off" aria-label="Buscar igreja, bairro ou região"></label>
@@ -1353,7 +1354,9 @@ function natalNoAr(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();ret
 function anoNoAr(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1226||md<=106}
 function diaNatal(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md===1224||md===1225}
 function natal24(){const on=diaNatal();
- document.querySelectorAll('[data-natal24]').forEach(x=>x.hidden=!on);
+ // aviso de fim de ano: de 24/12 a 06/01; o link acompanha a data (Natal, depois Ano-Novo até 01/01)
+ {const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate(),a=$('fdaLk');document.querySelectorAll('[data-natal24]').forEach(x=>x.hidden=!(md>=1224||md<=106));
+  a.hidden=!(md>=1224||md<=101);a.textContent=on?'Ver missas de Natal →':'Ver missas de Ano-Novo →';a.href=on?'#natal':'#anonovo';a.onclick=e=>{e.preventDefault();vaiPara(on?'natal':'anonovo');scrollTo(0,0);ga('abrir_festa',{origem:'aviso_fim_de_ano'})}}
  if(on)document.querySelectorAll('.natal.anoban').forEach(x=>x.hidden=true);
  document.querySelectorAll('[data-avconf]').forEach(x=>x.hidden=!on);
  const a=$('avConf');if(a)a.hidden=!(on&&st.tipo===1)}

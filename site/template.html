@@ -910,11 +910,12 @@ function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(ne
 function filtra(tipo,dia,min,hoje){const q=norm(st.q);
  return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
   (st.hora==='agora'?(!hoje||mins(r)>=min||aberto(r,min)):st.hora==='todo'?true:periodo(r.h)===+st.hora)).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome))}
+const SELO_NAO='<em class="selo nao">⚠ Não confirmada · confirme na igreja</em>',SELO_OK='<em class="selo ok">✓ Confirmada pela paróquia</em>';
 function itemHTML(r,m,hoje){let cls='none',txt='—';
  if(hoje){const dif=mins(r)-m;if(is24(r)){cls='hot';txt='aberta 24h'}else if(aberto(r,m)){cls='hot';txt='até '+r.fim}else{cls=dif<0?'past':dif<=15?'hot':'';txt=dif<0?'já começou':emTxt(dif)}}
  const sub=(r.palavra?'Celebração da Palavra':r.tit?r.tit:TIPOS[r.tipo])+(is24(r)?' 24h':r.fim?' até '+r.fim:'')+(r.aprox?' (aprox.)':'')+' · '+(r.bairro||r.reg);
  const bd=r.palavra?'<span class="bd b3">Não é missa</span>':r.esp?`<span class="bd b${r.esp===3?4:r.esp}">${r.esp===1?'Votiva':r.esp===3?'Destaque':'Solenidade/festa'}</span>`:'';
- return `<div class="item"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${r.obs&&r.obs!==r.tit?`<span class="nota ob">${esc(r.obs)}</span>`:''}${r.tipo===1&&hoje&&diaNatal()?(('tit' in r)?SELO_OK:SELO_NAO):''}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
+ return `<div class="item"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${r.obs&&r.obs!==r.tit&&!/confirmad[oa] pela par[óo]quia/i.test(r.obs)?`<span class="nota ob">${esc(r.obs)}</span>`:''}${/confirmad[oa] pela par[óo]quia/i.test(r.obs||'')?SELO_OK:r.tipo===1&&hoje&&diaNatal()?(('tit' in r)?SELO_OK:SELO_NAO):''}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
 function renderAgora(){
  const {d,wd,min}=agoraSP();
  montaSelects(wd);
@@ -1156,10 +1157,9 @@ function natDados(){
   conf:ESP.filter(e=>e.tipo===1&&e.ini&&e.data>=hoje&&e.data<=a25&&ok(e)).sort((x,y)=>(x.data+x.ini).localeCompare(y.data+y.ini))}
 }
 const natH=h=>{if(!h)return '—';const [a,b]=h.split(':');return (+a)+'h'+(b==='00'?'':b)};
-const SELO_NAO='<em class="selo nao">⚠ Não confirmada · confirme na igreja</em>',SELO_OK='<em class="selo ok">✓ Confirmada pela paróquia</em>';
 function natCard(e,conf){
  const [y,m,dd]=e.data.split('-');
- const sub=[e.bairro||e.reg,e.tit&&!/^missa (de natal|do galo)$/i.test(e.tit)?e.tit:'',e.obs].filter(Boolean).join(' · ');
+ const sub=[e.bairro||e.reg,e.tit&&!/^missa (de natal|do galo)$/i.test(e.tit)?e.tit:'',/confirmad[oa] pela par[óo]quia/i.test(e.obs||'')?'':e.obs].filter(Boolean).join(' · ');if(!e.selo&&/confirmad[oa] pela par[óo]quia/i.test(e.obs||''))e=Object.assign({},e,{selo:SELO_OK});
  return `<div class="ncard"><span class="i">${conf?`<em>${DIA_CURTO[new Date(+y,+m-1,+dd).getDay()]}, ${dd}/${m} · ${natH(e.ini)}${e.fim?' às '+natH(e.fim):''}</em>`:''}<b>${esc(e.nome)}</b><span>${esc(sub)}</span>${e.selo||''}</span><a class="rota" aria-label="Ver rota para ${esc(e.nome)}" data-n="${esc(e.nome)}" data-r="${esc(e.reg||'')}" data-t="${conf?'Confissão':'Missa'}" data-e="Natal" data-o="natal" href="${esc(e.rota)}" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#084D6E" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></a></div>`}
 function natGrupos(lista,chave){
  const g={};lista.forEach(e=>{(g[e.ini||'']=g[e.ini||'']||[]).push(e)});

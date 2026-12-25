@@ -379,6 +379,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,Nossa Senhora de Fátima,Granja do Torto
 2026-12-27,09:00,,544,Missa da Sagrada Família,Missa,,,Sagrada Família,Park Way
 2026-12-27,09:15,,615,Missa da Sagrada Família,Missa,na Capela Nossa Senhora da Paz,,Nossa Senhora da Imaculada Conceição,Sobradinho
+2026-12-27,12:00,,540,Missa da Sagrada Família em inglês,Missa,"em inglês · Holy Mass in English · The Holy Family of Jesus, Mary and Joseph",Solenidades e festas,Bom Jesus,Asa Sul
 2026-12-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2026-12-29,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2026-12-31,,,568,Sem confissões,Confissão,não haverá confissões,,Imaculado Coração de Maria,Park Way
@@ -412,6 +413,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,18:00,,555,Missa de Ano-Novo,Missa,,Solenidades e festas,Mãe da Divina Misericórdia,Asa Norte
 2026-12-31,18:00,,666,Te Deum com Adoração Eucarística,Adoração,"na Matriz, antes da missa das 19h",,Sagrada Família de Nazaré,Santa Maria
 2026-12-31,18:00,,597,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Ceilândia
+2026-12-31,18:00,,4544,Missa de Ano-Novo,Missa,Ação de Graças,Solenidades e festas,São Bento,Samambaia
 2026-12-31,18:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,18:30,,528,Missa de Ano-Novo,Missa,,Solenidades e festas,São Judas Tadeu,Asa Sul
 2026-12-31,18:30,,4513,Missa de Ano-Novo,Missa,,Solenidades e festas,Santo Cura d'Ars,Asa Sul
@@ -455,6 +457,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,19:00,,666,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Sagrada Família de Nazaré,Santa Maria
 2026-12-31,19:00,,542,Missa de Ano-Novo,Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-31,19:00,,565,Missa de Ano-Novo,Missa,,Solenidades e festas,São José,Guará I
+2026-12-31,19:00,,603,Missa de Ano-Novo,Missa,,Solenidades e festas,Cristo Rei,Ceilândia
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,São José,Brazlândia
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,São João Bosco,Núcleo Bandeirante
@@ -487,6 +490,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2026-12-31,20:00,,660,Missa de Ano-Novo,Missa,na Capela São Francisco de Assis,Solenidades e festas,São Miguel Arcanjo,Recanto das Emas
 2026-12-31,20:00,,1072397,Missa de Ano-Novo,Missa,,Solenidades e festas,Centro de Evangelização Renascidos em Pentecostes,Incra
 2026-12-31,20:00,,7860,Missa de Ano-Novo,Missa,"na Matriz, seguida de Adoração",Solenidades e festas,Paróquia São Sebastião,São Sebastião
+2026-12-31,20:00,,4544,Missa de Ano-Novo,Missa,Ação de Graças,Solenidades e festas,São Bento,Samambaia
 2026-12-31,21:00,,3403,Missa de Ano-Novo,Missa,"vigília da Solenidade de Santa Maria, Mãe de Deus",Solenidades e festas,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2026-12-31,21:00,,620,Missa de Ano-Novo,Missa,,Solenidades e festas,São José Esposo de Maria,Sobradinho
 2026-12-31,22:00,,535,Missa de Ano-Novo,Missa,nas Tendas,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
@@ -503,6 +507,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,08:00,,547,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Basílica São Francisco de Assis,Asa Norte
 2027-01-01,08:00,,601,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,Nossa Senhora da Glória,Ceilândia
 2027-01-01,08:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
+2027-01-01,08:00,,603,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Cristo Rei,Ceilândia
 2027-01-01,08:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,09:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,09:00,,1067,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santa Teresinha,Cruzeiro Novo
@@ -568,6 +573,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,18:00,,558,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São José Operário,Candangolândia
 2027-01-01,18:00,,4513,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santo Cura d'Ars,Asa Sul
 2027-01-01,18:00,19:00,597,Adoração da 1ª sexta-feira,Adoração,antes da missa das 19h,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
+2027-01-01,18:00,,4544,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Bento,Samambaia
 2027-01-01,18:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,18:30,,541,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São Pedro de Alcântara,Lago Sul
 2027-01-01,18:30,,549,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Santuário Nossa Senhora da Saúde,Asa Norte
@@ -611,6 +617,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,paroquia,bairro
 2027-01-01,19:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2027-01-01,19:00,,597,Missa do Sagrado Coração e da Mãe Três Vezes Admirável,Missa,1ª sexta-feira; começa às 18h com adoração,Votiva,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-01-01,19:00,,565,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,São José,Guará I
+2027-01-01,19:00,,603,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,Cristo Rei,Ceilândia
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,São Mateus,Sobradinho

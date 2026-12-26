@@ -225,6 +225,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,07:30,,529,Missa,Missa,,,529,São Camilo de Lellis,Asa Sul
 2026-12-31,07:30,,531,Missa,Missa,Oitava de Natal,,531,Nossa Senhora de Guadalupe,Asa Sul
 2026-12-31,07:30,,537,Missa,Missa,,,537,Santuário Santíssimo Sacramento,Asa Sul
+2026-12-31,07:30,,PEND-17,Missa da Oitava de Natal,Missa,,Solenidades e festas,PEND-17,Carmelo,Lago Sul
 2026-12-31,08:00,,601,Missa,Missa,na Capela · 7º dia da Oitava de Natal,,601-01,Nossa Senhora da Glória,Ceilândia
 2026-12-31,08:00,,542,Missa,Missa,Oitava de Natal,,542,Nossa Senhora do Perpétuo Socorro,Lago Sul
 2026-12-31,08:00,,50002,Missa,Missa,rito maronita,,50002,São Charbel,Noroeste
@@ -325,7 +326,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:00,,610,Missa de Ano-Novo,Missa,,Solenidades e festas,610,Nossa Senhora Aparecida,Gama
 2026-12-31,19:00,,4528,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,4528,Nossa Senhora da Paz,Gama
 2026-12-31,19:00,,4528,Missa de Ano-Novo,Missa,na Capela Sagrada Família (Ponte Alta Norte),Solenidades e festas,4528-01,Nossa Senhora da Paz,Gama
-2026-12-31,19:00,,1793,Missa de Ano-Novo,Missa,,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
+2026-12-31,19:00,,1793,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
 2026-12-31,19:00,,1817,Missa de Ano-Novo,Missa,,Solenidades e festas,1817,Nossa Senhora do Lago,Lago Norte
 2026-12-31,19:00,,551,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,551,Paróquia Nossa Senhora da Consolata,Asa Norte
 2026-12-31,19:00,,624,Missa de Ano-Novo,Missa,na Capela Santo Antônio Maria Zaccaria,Solenidades e festas,624-01,Santa Luzia,Samambaia
@@ -344,6 +345,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:00,,581,Missa de Ano-Novo,Missa,,Solenidades e festas,581,Nossa Senhora de Fátima,Taguatinga
 2026-12-31,19:00,,659,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,659,Nossa Senhora da Esperança,Vicente Pires
 2026-12-31,19:00,,647,Missa de Ano-Novo,Missa,,Solenidades e festas,647,São João Paulo II,Águas Claras
+2026-12-31,19:00,,624,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,624,Santa Luzia,Samambaia
+2026-12-31,19:00,,624,Missa de Ano-Novo,Missa,na Capela São José Operário,Solenidades e festas,624-02,Santa Luzia,Samambaia
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,588,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,636-02,São José,Brazlândia
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,566,São João Bosco,Núcleo Bandeirante
@@ -375,6 +378,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:30,,653,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,653,São Miguel Arcanjo,Riacho Fundo I
 2026-12-31,19:30,,622,Missa de Ano-Novo,Missa,,Solenidades e festas,622,Nossa Senhora Aparecida (Contagem),Sobradinho
 2026-12-31,19:30,,658,Missa de Ano-Novo,Missa,,Solenidades e festas,658,Nossa Senhora das Vitórias,Vicente Pires
+2026-12-31,19:30,,573,Missa de Ano-Novo,Missa,,Solenidades e festas,573,São Sebastião,Taguatinga
 2026-12-31,20:00,,570,Missa de Ano-Novo,Missa,,Solenidades e festas,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2026-12-31,20:00,,608,Missa de Ano-Novo,Missa,,Solenidades e festas,608,Nossa Senhora de Fátima,Gama
 2026-12-31,20:00,,611,Missa de Ano-Novo,Missa,,Solenidades e festas,611,Nossa Senhora Auxiliadora dos Cristãos,Gama
@@ -443,6 +447,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,08:30,,531,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-01,08:30,,592,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Espírito Santo,Solenidades e festas,592-01,São José Operário,Ceilândia
 2027-01-01,08:30,,4450,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Sagrado Coração de Jesus (RK),Solenidades e festas,4450-03,NOSSA SENHORA DA CONCEIÇÃO APARECIDA,Sobradinho
+2027-01-01,08:30,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela São Vicente,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
 2027-01-01,09:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,09:00,,1067,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1067,Santa Teresinha,Cruzeiro Novo
 2027-01-01,09:00,,636,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Divino Espírito Santo (Curralinho),Solenidades e festas,636-01,São José,Brazlândia
@@ -473,7 +478,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,10:00,,544,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,544,Sagrada Família,Park Way
 2027-01-01,10:00,,590,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,590,São Pedro Apóstolo,Ceilândia
 2027-01-01,10:00,,610,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,610,Nossa Senhora Aparecida,Gama
-2027-01-01,10:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
+2027-01-01,10:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
 2027-01-01,10:00,,1817,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1817,Nossa Senhora do Lago,Lago Norte
 2027-01-01,10:00,,6317,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Santa Teresinha,Solenidades e festas,6317-01,Paróquia São José de Anchieta,Paranoá
 2027-01-01,10:00,,551,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,551,Paróquia Nossa Senhora da Consolata,Asa Norte
@@ -493,6 +498,10 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,10:00,,622,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,622,Nossa Senhora Aparecida (Contagem),Sobradinho
 2027-01-01,10:00,,4450,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,4450,NOSSA SENHORA DA CONCEIÇÃO APARECIDA,Sobradinho
 2027-01-01,10:00,,579,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,579,Nossa Senhora do Carmo,Taguatinga
+2027-01-01,10:00,,624,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Santo Antônio Maria Zaccaria,Solenidades e festas,624-01,Santa Luzia,Samambaia
+2027-01-01,10:00,,624,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela São José Operário,Solenidades e festas,624-02,Santa Luzia,Samambaia
+2027-01-01,10:00,,PEND-17,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PEND-17,Carmelo,Lago Sul
+2027-01-01,10:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela São Sebastião,Solenidades e festas,1793-02,Nossa Senhora Auxiliadora,Itapoã
 2027-01-01,10:30,,587,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,587,Senhor Bom Jesus,Ceilândia
 2027-01-01,10:30,,615,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,615,Nossa Senhora da Imaculada Conceição,Sobradinho
 2027-01-01,10:30,,1118879,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -608,7 +617,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:00,,590,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,590,São Pedro Apóstolo,Ceilândia
 2027-01-01,19:00,,534,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,534,Nossa Senhora das Dores,Cruzeiro
 2027-01-01,19:00,,610,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,610,Nossa Senhora Aparecida,Gama
-2027-01-01,19:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
+2027-01-01,19:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,1793,Nossa Senhora Auxiliadora,Itapoã
 2027-01-01,19:00,,637,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,637,São Luis Orione,Itapoã
 2027-01-01,19:00,,1817,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1817,Nossa Senhora do Lago,Lago Norte
 2027-01-01,19:00,,540,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,540,Bom Jesus,Asa Sul
@@ -631,6 +640,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:00,,581,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,581,Nossa Senhora de Fátima,Taguatinga
 2027-01-01,19:00,,577,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,577,São José,Taguatinga
 2027-01-01,19:00,,647,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,647,São João Paulo II,Águas Claras
+2027-01-01,19:00,,624,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,624,Santa Luzia,Samambaia
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,588-01,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho

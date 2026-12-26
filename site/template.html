@@ -51,6 +51,7 @@ header.top{position:sticky;top:0;z-index:1000;background:var(--marinho);color:#f
 nav{display:flex;gap:30px;height:100%;align-items:stretch}
 nav button{all:unset;cursor:pointer;display:flex;align-items:center;font-size:15px;color:#C9DCE6;white-space:nowrap;border-bottom:3px solid transparent;padding-top:3px}
 nav button[hidden]{display:none}
+.nfolh[hidden],.afolh[hidden],.espbox[hidden]{display:none!important}
 nav button:hover{color:#fff}
 nav button.on{color:#fff;font-weight:600;border-color:var(--dourado-claro)}
 nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
@@ -456,6 +457,7 @@ a.ig{display:flex;align-items:center;justify-content:center;align-self:center;wi
 .igtxt{display:inline-flex;align-items:center;gap:6px;font-weight:600}.igtxt svg{width:16px;height:16px}
 @media (max-width:760px){header.top .topin{flex-direction:row;flex-wrap:wrap;align-items:center}a.navpar.mob{display:flex;margin-left:auto;font-size:13px;padding:6px 12px}nav a.navpar{display:none}nav a.ig{display:none}a.ig.mob{display:flex;margin-left:4px}}
 a.navpar{display:flex;align-items:center;align-self:center;gap:6px;padding:6px 14px;border-radius:99px;border:1px solid rgba(201,162,74,.75);color:#F2D58A;font-size:14px;font-weight:500;white-space:nowrap;text-decoration:none}
+@media (min-width:761px) and (max-width:1199px){.topin{height:auto;flex-wrap:wrap;gap:0 8px;padding-top:10px}a.navpar.mob{display:flex;margin-left:auto}a.ig.mob{display:flex}nav a.navpar,nav a.ig{display:none}nav{width:100%;height:46px;overflow-x:auto;scrollbar-width:none}}
 a.navpar:hover{background:rgba(201,162,74,.15);text-decoration:none;color:#fff}
 a.navpar:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .parban{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;margin:22px 36px 4px;padding:18px 24px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px}
@@ -927,11 +929,13 @@ const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const hm=s=>s?(+s.slice(0,2))*60+(+s.slice(3,5)):null;
 function mkMap(id){const m=L.map(id,{scrollWheelZoom:false,zoomControl:true}).setView([-15.80,-47.93],11);tiles().addTo(m);return m}
 function pin(cor,soon){return L.divIcon({className:'',html:`<div class="pin${soon?' soon':''}" style="background:${cor}"></div>`,iconSize:soon?[16,16]:[12,12]})}
-function drawPins(m,layer,rows,soonSet){if(layer)layer.remove();const g=L.layerGroup();const by={};
+function drawPins(m,layer,rows,soonSet,vista){m.invalidateSize();const tam=m.getSize(),chave=(vista||rows.map(r=>r.pid+r.ini).join())+'|'+tam.x+'x'+tam.y,igual=layer&&m._chave===chave;
+ // mesma busca: mantém o zoom de quem está usando e não fecha o balão aberto
+ if(igual&&m._popup&&m._popup.isOpen())return layer;m._chave=chave;if(layer)layer.remove();const g=L.layerGroup();const by={};
  rows.forEach(r=>{if(r.lat==null)return;(by[r.pid]=by[r.pid]||[]).push(r)});
  const pts=[];Object.values(by).forEach(list=>{const r=list[0];const s=soonSet&&list.some(x=>soonSet.has(x));pts.push([r.lat,r.lng]);
   L.marker([r.lat,r.lng],{icon:pin(COR[r.tipo],s),zIndexOffset:s?1000:0}).bindPopup(`<b>${esc(r.nome)}</b><br>${esc(r.bairro)}<br>${list.map(x=>x.ini+(x.fim?'–'+x.fim:'')).join(' · ')}<br><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg||'')}" data-t="mapa" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a>`).addTo(g)});
- g.addTo(m);m.invalidateSize();if(pts.length)m.fitBounds(pts,{padding:[36,36],maxZoom:14});return g}
+ g.addTo(m);if(pts.length&&!igual)m.fitBounds(pts,{padding:[36,36],maxZoom:14});return g}
 
 // ---------- página Agora
 const fimMin=r=>r.fim?(+r.fim.slice(0,2))*60+(+r.fim.slice(3,5)):null;
@@ -1002,7 +1006,7 @@ function renderAgora(){
   extra=doDia;mapRows=doDia.filter(r=>mins(r)>=min-30);if(!mapRows.length)mapRows=doDia;
  }else{
   $('listTitle').textContent=hoje?'Hoje':DIAS[dia];
-  $('listSub').textContent=(st.hora==='todo'?'o dia todo':PER[+st.hora])+' · '+fmt(lista.length)+' horários';
+  $('listSub').textContent=(st.hora==='todo'?'o dia todo':PER[+st.hora])+' · '+fmt(lista.length)+(lista.length===1?' horário':' horários');
   html=lista.length?lista.slice(0,8).map(r=>itemHTML(r,min,hoje)).join(''):`<div class="empty">Nenhum horário de ${tn} ${naDia(dia)}${st.hora==='todo'?'':' '+PER[+st.hora]}${ondeTxt}.</div>`;
   extra=lista.length>8?lista:[];mapRows=lista;
  }
@@ -1038,12 +1042,13 @@ function renderAgora(){
  const am=(wd+1)%7;
  $('ded').innerHTML=`<span class="k">Amanhã, ${DIA_LOW[am]}</span><span class="tx">${DED[am]}.</span>`;
  // mapa
- if(window.L){if(!map1)map1=mkMap('map1');layer1=drawPins(map1,layer1,mapRows,soonSet)}
+ if(window.L){if(!map1)map1=mkMap('map1');layer1=drawPins(map1,layer1,mapRows,soonSet,[st.tipo,dia,st.hora,st.reg,st.q,st.pid].join('|'))}
 }
 
 // ---------- Confissão à noite
 function renderConf(){
- const noite=R.filter(r=>r.tipo===1&&r.h>=18);const {wd}=agoraSP();
+ const {wd}=agoraSP();const noite=[0,1,2,3,4,5,6].flatMap(i=>comEsp(i).filter(r=>r.tipo===1&&r.wd===i&&r.h>=18)); // já com os avisos do dia ("Sem confissões" e horários especiais)
+
  const ord=[1,2,3,4,5,6,0];const cnt=ord.map(i=>new Set(noite.filter(r=>r.wd===i).map(r=>r.pid)).size);const mx=Math.max(...cnt);
  const ativo=st.confDia;
  $('cbars').innerHTML=ord.map((i,k)=>{const on=ativo===null?i===wd:ativo===i;return `<button data-d="${i}" title="${DIAS[i]}" aria-pressed="${on}"><span class="v" style="color:${on?'var(--conf)':'var(--ink2)'}">${cnt[k]}</span><span class="b" style="height:${Math.round(cnt[k]/mx*96)}px;background:${on?'#5E3A87':'#D9CFE6'}"></span></button>`}).join('');
@@ -1052,7 +1057,7 @@ function renderConf(){
  const dia=ativo===null?wd:ativo;
  const rows=noite.filter(r=>r.wd===dia).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome));
  $('ctbl').innerHTML=`<div class="tr th"><span>Início</span><span>Até</span><span>Paróquia · ${DIAS[dia]}</span><span class="xs">Bairro</span><span class="xs">Atualizado</span><span class="xs"></span></div>`+
-  (rows.length?rows.map(r=>{const [bg,fg]=tom(r.atual);const fim=r.aprox?'aprox.':r.fim||'—';return `<div class="tr"><b style="font-size:15px;font-variant-numeric:tabular-nums">${r.ini}</b><span style="font-variant-numeric:tabular-nums;color:${fim==='—'?'#9DBBCB':fim==='aprox.'?'#5E3A87':'#0B2F42'}">${fim}</span><span style="display:flex;flex-direction:column;min-width:0"><b class="ell" style="font-weight:600">${esc(r.nome)}</b>${dia===wd&&diaNatal()?SELO_NAO:''}</span><span class="xs ell" style="color:var(--ink2)">${esc(r.bairro)}</span><span class="xs tag" style="background:${bg};color:${fg}">${mesAno(r.atual)}</span><a class="xs rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="Confissão" href="${esc(r.rota)}" target="_blank" rel="noopener">Rota →</a></div>`}).join(''):'<div class="empty">Nenhuma confissão à noite neste dia na base.</div>');
+  (rows.length?rows.map(r=>{const [bg,fg]=tom(r.atual);const fim=r.aprox?'aprox.':r.fim||'—';return `<div class="tr"><b style="font-size:15px;font-variant-numeric:tabular-nums">${r.ini}</b><span style="font-variant-numeric:tabular-nums;color:${fim==='—'?'#9DBBCB':fim==='aprox.'?'#5E3A87':'#0B2F42'}">${fim}</span><span style="display:flex;flex-direction:column;min-width:0"><b class="ell" style="font-weight:600">${esc(r.nome)}</b>${(dia===wd&&diaNatal())||anoDiaFesta(dia)?(/^Confissões$/.test(r.tit||'')?SELO_OK:SELO_NAO):''}</span><span class="xs ell" style="color:var(--ink2)">${esc(r.bairro)}</span><span class="xs tag" style="background:${bg};color:${fg}">${mesAno(r.atual)}</span><a class="xs rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="Confissão" href="${esc(r.rota)}" target="_blank" rel="noopener">Rota →</a></div>`}).join(''):'<div class="empty">Nenhuma confissão à noite neste dia na base.</div>');
  if(window.L){if(!map2)map2=mkMap('map2');layer2=drawPins(map2,layer2,rows)}
 }
 
@@ -1285,13 +1290,13 @@ function renderNatal(){
  h+=cab('ngalo','galo',PRES_BIG,'DA NOITE DE 24 PARA 25 DE DEZEMBRO · 0H','Missa do Galo',n(D.galo),'<small>A missa da meia-noite, que abre o dia de Natal.</small>')+(D.galo.length?natGrupos(D.galo,'galo'):vazio('As Missas do Galo vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';}
  h+=cab('n25','','<span>DEZ</span><b>25</b>','SOLENIDADE','Natal do Senhor',n(D.d25))+(D.d25.length?natGrupos(D.d25,'d25'):vazio('Os horários do dia de Natal vão aparecendo aqui conforme as paróquias divulgam.'))+'</section>';
   let CF=D.conf.map(e=>diaNatal()?Object.assign({},e,{selo:SELO_OK}):e);
-h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>',diaNatal()?'NATAL DO SENHOR · CONFIRMADAS PELA PARÓQUIA':'PREPARAÇÃO PARA O NATAL',diaNatal()?'Confissões de hoje':'Confissões especiais',CF.length?CF.length+' horários':'')+(CF.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${CF.slice(0,NAT.confAll?CF.length:9).map(e=>natCard(e,true)).join('')}</div>${CF.length>9&&!NAT.confAll?`<button type="button" class="nmais" data-confall="1">Ver todas as ${CF.length} confissões de hoje</button>`:''}`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px"><b>Nos dias 24 e 25, confirme com a paróquia antes de ir:</b> os horários de confissão podem mudar.</p><p class="nnota" style="margin-top:4px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
+h+=cab('nconf','conf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2D58A" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>',diaNatal()?'NATAL DO SENHOR · CONFIRMADAS PELA PARÓQUIA':'PREPARAÇÃO PARA O NATAL',diaNatal()?'Confissões de hoje':'Confissões especiais',CF.length?CF.length+(CF.length===1?' horário':' horários'):'')+(CF.length?`<div class="cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;padding-top:10px">${CF.slice(0,NAT.confAll?CF.length:9).map(e=>natCard(e,true)).join('')}</div>${CF.length>9&&!NAT.confAll?`<button type="button" class="nmais" data-confall="1">Ver todas as ${CF.length} confissões de hoje</button>`:''}`:vazio('Nenhuma confissão extra de Natal informada até agora.'))+'<p class="nnota" style="margin-top:8px"><b>Nos dias 24 e 25, confirme com a paróquia antes de ir:</b> os horários de confissão podem mudar.</p><p class="nnota" style="margin-top:4px">Os horários de sempre estão em <a href="#conf" data-go-conf="1">Confissão à noite</a> e em <a href="#agora" data-go-agora="1">Missa agora</a>, no filtro de confissões.</p></section>';
  $('nlist').innerHTML=h;
  const gc=$('nlist').querySelector('[data-go-conf]');if(gc)gc.onclick=e=>{e.preventDefault();vaiPara('conf')};
  const ga2=$('nlist').querySelector('[data-go-agora]');if(ga2)ga2.onclick=e=>{e.preventDefault();vaiPara('agora');st.tipo=1;st.all=false;renderAgora()};
 }
 const PRES_BIG=`<svg width="44" height="44" viewBox="0 0 48 48" role="img" aria-label="Presépio"><path d="M24 3l1.6 4.4L30 9l-4.4 1.6L24 15l-1.6-4.4L18 9l4.4-1.6z" fill="#FFF3C9"/><path d="M6 22 L24 14 L42 22" fill="none" stroke="#F2D58A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v21M39 21v21M5 42h38" stroke="#F2D58A" stroke-width="2.2" stroke-linecap="round"/><path d="M15 28c0-3 5-3 5 0l1.5 6c1 3 1 6 0 8h-9c1-2 .5-5 1.5-8z" fill="#F2D58A"/><path d="M29 25c0-3 5-3 5 0l1 7c.8 4 .8 7 .4 10h-8c-.4-3 0-6 .6-10z" fill="#F2D58A"/><path d="M20.5 37h8l-1.5 5M22 42l-1.5-5" fill="none" stroke="#F2D58A" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="24.5" cy="36" rx="3.6" ry="1.8" fill="#FFF3C9"/></svg>`;
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1225){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}if(md>=1221||md<=106){const b=document.querySelector('nav button[data-p="anonovo"]');if(b)b.hidden=false}})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1115&&md<=1225){const b=document.querySelector('nav button[data-p="natal"]');if(b)b.hidden=false}if(md>=1221||md<=101){const b=document.querySelector('nav button[data-p="anonovo"]');if(b)b.hidden=false}})();
 
 // ---------- subpágina Missa em inglês: lê as linhas com "em inglês" na observação da planilha
 const EN_W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],EN_M=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -1351,7 +1356,7 @@ $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclic
 // ---------- 24 e 25/12: abre na página de Natal, faixa no Missa agora e aviso nas confissões ----------
 function anoDiaFesta(wdia){const {d,wd}=agoraSP();return ['12-31','01-01'].includes(ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((wdia-wd+7)%7))).slice(5))}
 function natalNoAr(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1115&&md<=1225}
-function anoNoAr(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1226||md<=106}
+function anoNoAr(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1226||md<=101}
 function diaNatal(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md===1224||md===1225}
 function natal24(){const on=diaNatal();
  // aviso de fim de ano: de 24/12 a 06/01; o link acompanha a data (Natal, depois Ano-Novo até 01/01)
@@ -1361,7 +1366,7 @@ function natal24(){const on=diaNatal();
  document.querySelectorAll('[data-avconf]').forEach(x=>x.hidden=!on);
  const a=$('avConf');if(a)a.hidden=!(on&&st.tipo===1)}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-ir-natal]');if(!a)return;e.preventDefault();vaiPara('natal');scrollTo(0,0);ga('abrir_natal',{origem:'faixa_24_25'})});
-let h0='';try{h0=location.hash.slice(1)}catch(e){}natal24();if(h0==='natal'&&!natalNoAr())h0=anoNoAr()?'anonovo':'';if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else if(diaNatal())vaiPara('natal');else gaPage('agora');
+let h0='';try{h0=location.hash.slice(1)}catch(e){}natal24();if(h0==='natal'&&!natalNoAr())h0=anoNoAr()?'anonovo':'';if(h0==='anonovo'&&!anoNoAr()&&!anoColeta())h0='';if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else if(diaNatal())vaiPara('natal');else gaPage('agora');
 setInterval(()=>{if($('pg-agora').classList.contains('on'))renderAgora()},60000);
 </script>
 </body>

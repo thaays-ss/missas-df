@@ -8,7 +8,7 @@ Abas lidas:
   Igrejas novas  igrejas que não estão na base, ou correções (endereço, nome, link do Maps)
 """
 import re, urllib.request, zlib
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 import pandas as pd
 from unidecode import unidecode
 
@@ -285,8 +285,11 @@ def aplica(caminho, h, p, avisos):
         h = h[~fora]
     h = pd.concat([h, pd.DataFrame(novas)], ignore_index=True) if novas else h
 
+    # a mesma missa lançada duas vezes na planilha conta uma vez só (fica a última)
+    h = h[~h.assign(_f=h.fim.fillna("")).duplicated(["paroquia_id", "tipo", "dia", "inicio", "_f", "local"], keep="last")]
+
     # --- especiais: ocorrências de ontem até ~13 meses
-    hoje = date.today()
+    hoje = datetime.now(timezone(timedelta(hours=-3))).date()  # Brasília; o robô roda em UTC
     ini, fim = hoje - timedelta(days=1), hoje + timedelta(days=400)
     occ = []
     for n, r in esp.iterrows():

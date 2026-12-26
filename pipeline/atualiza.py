@@ -27,6 +27,7 @@ RAIZ = AQUI.parent
 sys.path.insert(0, str(AQUI))
 from build_base import main as monta_base, faixa, DIA_NOME  # noqa: E402
 import curadoria
+import ids
 import liturgia  # noqa: E402
 
 PLANILHA_ID = os.environ.get("PLANILHA_ID", "154ru-gzOx4rKf2jpgQmIRokFDx5b9_h7ZMFqRAs7RME")
@@ -117,14 +118,14 @@ def para_site(h, p, esp, gerado):
         if lat is not None and "google.com/maps/dir" not in rota and "goo.gl" not in rota and "maps.app" not in rota:
             rota = f"https://www.google.com/maps/dir/?api=1&destination={lat},{lng}"
         s = lambda v: v if isinstance(v, str) else ""
-        par[str(r.paroquia_id)] = [r.paroquia, s(r.bairro), s(r.regiao) or "Não informado", lat, lng, rota, s(r.contato), s(r.pagina_arquidiocese)]
+        par[r.paroquia_id] = [r.paroquia, s(r.bairro), s(r.regiao) or "Não informado", lat, lng, rota, s(r.contato), s(r.pagina_arquidiocese)]
     rows = []
     for r in h.itertuples():
-        rows.append([int(r.paroquia_id), TIPOS.index(r.tipo), WD[r.dia], r.inicio, r.fim if isinstance(r.fim, str) else "",
+        rows.append([r.paroquia_id, TIPOS.index(r.tipo), WD[r.dia], r.inicio, r.fim if isinstance(r.fim, str) else "",
                      round(float(r.hora_num), 4), int(bool(r.aproximado)), str(r.atualizado_em), FONTES.index(r.fonte), r.local,
                      r.obs if isinstance(r.obs, str) and r.fonte == curadoria.FONTE else ""])
     CAT = {"": 0, "Votiva": 1, "Solenidades e festas": 2, "Destaque": 3}
-    E = [[r.data, r.inicio, r.fim, int(r.paroquia_id), r.celebracao, curadoria.TIPOS_ESP.index(r.tipo), r.obs, CAT.get(r.categoria, 0)]
+    E = [[r.data, r.inicio, r.fim, r.paroquia_id, r.celebracao, curadoria.TIPOS_ESP.index(r.tipo), r.obs, CAT.get(r.categoria, 0)]
          for r in esp.itertuples()]
     return dict(tipos=TIPOS, fontes=FONTES, par=par, rows=rows, esp=E, nParoquias=len(p), gerado=gerado)
 
@@ -143,29 +144,29 @@ def gera_html(data):
 FORM_ENDPOINT = os.environ.get("FORM_ENDPOINT", "https://script.google.com/macros/s/AKfycbzVCT1viUhSqOoIBEmR3kEgfbv_6X33tljlYjTf0ullJAKHFDwZiHQpRTwQYGJWCAIU/exec")
 
 
-def gera_formulario(h, p, esp=None):
+def gera_formulario(h, p, esp=None, troca=None):
     """public/formulario/index.html: formulário das paróquias, já com os horários de hoje marcados."""
     DI = dict(Seg=0, Ter=1, Qua=2, Qui=3, Sex=4, Sab=5, Dom=6)
     s = lambda v: v if isinstance(v, str) else ""
     # rótulo = como a igreja se chama na planilha de curadoria ("Nome — Bairro")
-    lista = sorted(([int(r.paroquia_id), r.paroquia, s(r.bairro) or s(r.regiao),
+    lista = sorted(([r.paroquia_id, r.paroquia, s(r.bairro) or s(r.regiao),
                      f"{r.paroquia} — {s(r.bairro)}" if s(r.bairro) else r.paroquia] for r in p.itertuples()),
                    key=lambda x: x[1].lower())
     hs = {}
     for r in h[h.inicio.notna()].itertuples():
-        hs.setdefault(str(int(r.paroquia_id)), []).append(
+        hs.setdefault(r.paroquia_id, []).append(
             [TIPOS.index(r.tipo), DI[r.dia], r.inicio, r.fim if isinstance(r.fim, str) else ""])
     ve = {}  # missas especiais que já temos (votivas), pra paróquia conferir
     if esp is not None and len(esp):
         for r in esp[esp.categoria.eq("Votiva")].itertuples():
             x = f"{r.celebracao} · {int(r.inicio[:2])}h{r.inicio[3:] if r.inicio[3:] != '00' else ''}" if isinstance(r.inicio, str) else r.celebracao
-            L = ve.setdefault(str(int(r.paroquia_id)), [])
+            L = ve.setdefault(r.paroquia_id, [])
             if x not in L:
                 L.append(x)
     t = (SITE / "formulario.html").read_text()
     t = t.replace("/*ICON*/", base64.b64encode((SITE / "icone.png").read_bytes()).decode())
     t = t.replace("/*ENDPOINT*/", FORM_ENDPOINT)
-    t = t.replace("/*DATA*/", json.dumps(dict(par=lista, h=hs, esp=ve), ensure_ascii=False, separators=(",", ":")))
+    t = t.replace("/*DATA*/", json.dumps(dict(par=lista, h=hs, esp=ve, antigos=troca or {}), ensure_ascii=False, separators=(",", ":")))
     (PUBLIC / "formulario").mkdir(parents=True, exist_ok=True)
     (PUBLIC / "formulario" / "index.html").write_text(t)
 
@@ -204,6 +205,15 @@ def main():
     h["horario"] = h.apply(lambda r: (r.inicio or "") + (f"–{r.fim}" if isinstance(r.fim, str) and r.fim else "") + (" (aprox.)" if r.aproximado else "") if isinstance(r.inicio, str) else (r.obs or "a confirmar"), axis=1)
     h = h.sort_values(["dia", "hora_num", "paroquia"], key=lambda s: s.map({d: i for i, d in enumerate(["Seg", "Ter", "Qua", "Qui", "Sex", "Sab", "Dom"])}) if s.name == "dia" else s)
 
+    # IDs da Base de igrejas (592 = paróquia, 592-01 = capela dela)
+    tab = ids.carrega()
+    m = ids.mapa(p, tab, avisos)
+    for d in (h, p, esp, qual):
+        d["paroquia_id"] = d.paroquia_id.map(lambda i: m.get(i, str(i)))
+    loc = ids.Locais(tab)
+    h["id_local"] = [loc.acha(i, x) or i for i, x in zip(h.paroquia_id, h.local)]
+    esp["id_local"] = [loc.na_obs(i, x) or i for i, x in zip(esp.paroquia_id, esp.obs)]
+
     # 4. trava de segurança
     ant_f = DADOS / "horarios.csv"
     if ant_f.exists():
@@ -213,7 +223,7 @@ def main():
                              "Provável problema na planilha (coluna apagada?). Site NÃO foi atualizado.")
 
     cols_h = ["paroquia_id", "paroquia", "tipo", "dia_semana", "horario", "inicio", "fim", "hora_num", "faixa_horario",
-              "local", "aproximado", "regiao", "bairro", "endereco", "latlng", "como_chegar", "fonte", "atualizado_em", "obs"]
+              "local", "aproximado", "regiao", "bairro", "endereco", "latlng", "como_chegar", "fonte", "atualizado_em", "obs", "id_local"]
     novo_csv = h.reindex(columns=cols_h).to_csv(index=False)
     esp_f = DADOS / "especiais.csv"
     esp_out = esp.merge(p[["paroquia_id", "paroquia", "bairro"]], on="paroquia_id", how="left")
@@ -241,12 +251,11 @@ def main():
                           pd.DataFrame(dict(paroquia=p[p.lat.isna()].paroquia, regiao=p[p.lat.isna()].regiao,
                                             motivo="sem localização no mapa")),
                           pd.DataFrame(dict(motivo=[f"planilha de curadoria: {x}" for x in avisos]))])
-    conferir["paroquia_id"] = conferir.paroquia_id.astype("Int64")
     conferir.to_csv(DADOS / "conferir.csv", index=False)
 
     gerado = datetime.now(BRT).strftime("%Y-%m-%d %H:%M")
     gera_html({**para_site(h, p, esp, gerado), **lit})
-    gera_formulario(h, p, esp)
+    gera_formulario(h, p, esp, ids.antigos(tab))
     print(f"3. site gerado: {len(h)} horários · {len(conferir)} itens para conferir · {gerado}")
 
 

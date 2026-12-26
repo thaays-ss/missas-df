@@ -291,7 +291,7 @@ function lista(){
   L.hidden = false;
 }
 $("q").oninput = lista;
-$("lista").onclick = e => { const b = e.target.closest("button"); if (b) escolhe(+b.dataset.id) };
+$("lista").onclick = e => { const b = e.target.closest("button"); if (b) escolhe(b.dataset.id) };
 function escolhe(id){
   par = D.par.find(r => r[0] === id); if (!par) return;
   nova = false;
@@ -461,8 +461,9 @@ $("enviar").onclick = async () => {
 $("outra").onclick = () => { location.href = location.pathname };
 
 // link pré-preenchido: missanodf.com.br/formulario/?p=ID
-const pid = +new URLSearchParams(location.search).get("p");
-if (pid) escolhe(pid);
+// aceita os números antigos e, se a capela não tem página própria (592-01), abre a paróquia dela (592)
+const pid = (new URLSearchParams(location.search).get("p") || "").trim().toUpperCase();
+if (pid) { const i = D.antigos[pid] || pid; escolhe(D.par.some(r => r[0] === i) ? i : i.split("-")[0]) }
 </script>
 </body>
 </html>

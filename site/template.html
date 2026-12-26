@@ -1114,7 +1114,7 @@ function renderNum(){
   const prox=EC.filter(e=>e.data>=hj).slice(0,6);
   $('lesp').innerHTML=prox.length?prox.map(e=>`<div><b>${e.data.slice(8,10)}/${e.data.slice(5,7)}</b><span class="ell">${esc(e.tit)} · ${esc(e.nome)}</span><span class="bd b${e.cat===3?4:e.cat}">${e.cat===1?'Votiva':e.cat===3?'Destaque':'Solenidade/festa'}</span></div>`).join(''):'<span class="small">Nada cadastrado ainda.</span>'}
  // curadoria
- {const C=R.filter(r=>r.fonte===3);const fora=[...new Set(R.filter(r=>r.pid>=90000).map(r=>r.pid))].map(p=>DATA.par[p][0]).sort((a,b)=>a.localeCompare(b,'pt'));
+ {const C=R.filter(r=>r.fonte===3);const fora=[...new Set(R.filter(r=>!DATA.par[r.pid][7]).map(r=>r.pid))].map(p=>DATA.par[p][0]).sort((a,b)=>a.localeCompare(b,'pt'));
   $('kcur').innerHTML=`<div><b style="color:#5E9784">${fmt(C.length)}</b><span>horários semanais da curadoria</span></div><div><b>${fora.length}</b><span>lugares fora do cadastro da Arquidiocese</span></div>`;
   $('lcur').textContent=fora.join(' · ')}
  const nAd=new Set(R.filter(r=>r.tipo===2).map(r=>r.pid)).size,semH=DATA.nParoquias-P;
@@ -1176,7 +1176,7 @@ function renderAno(){
   $('aq').addEventListener('input',e=>{ANO.mais={};renderAno();gaBusca(e.target.value)});$('areg').addEventListener('change',e=>{ANO.mais={};renderAno();ga('filtrar',{filtro:'regiao_anonovo',valor:e.target.value})});
   document.querySelectorAll('#pg-anonovo .abas button').forEach(b=>b.addEventListener('click',()=>{ANO.aba=b.dataset.aba;renderAno();ga('filtro_especial',{filtro:'anonovo_'+ANO.aba})}));
   $('alist').addEventListener('click',e=>{const h=e.target.closest('.hchip'),m=e.target.closest('.amais'),c=e.target.closest('.aconf');
-   if(m&&m.dataset.semana)anoVaiConf(0,ymd(agoraSP().d)>=anoIso('01')?'01':'31');else if(h){ANO.hora[ANO.aba]=h.dataset.h;ANO.mais={};renderAno()}else if(m){ANO.mais[ANO.aba]=1;renderAno()}else if(c)anoVaiConf(+c.dataset.conf,c.dataset.dia)});
+   if(m&&m.dataset.semana)anoVaiConf(0,ymd(agoraSP().d)>=anoIso('01')?'01':'31');else if(h){ANO.hora[ANO.aba]=h.dataset.h;ANO.mais={};renderAno()}else if(m){ANO.mais[ANO.aba]=1;renderAno()}else if(c)anoVaiConf(c.dataset.conf,c.dataset.dia)});
   $('aFolh').addEventListener('click',()=>ga('abrir_folheto',{origem:'anonovo'}));
   anoAudio();anoTopo()}
  const D=anoDados(),A=ANO.aba,filtro=$('aq').value.trim()||$('areg').value;

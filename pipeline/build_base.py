@@ -116,7 +116,9 @@ def main(planilha):
     # ---------- 2b. igrejas que só existem na planilha (mosteiros, comunidades, capelas) ----------
     extras = []
     for i, r in enumerate(sem_cad.itertuples()):
-        pid = 90001 + i
+        if re.match(r"\d{1,2}:\d{2}", str(r.nome).strip()):  # nome apagado na planilha: ficou um horário no lugar
+            continue
+        pid = 90001 + i  # número interno; o ID do site vem de dados/ids.csv
         extras.append(dict(id=pid, nome=r.nome, bairro=re.sub(r"\s+", " ", r.bairro).strip() if r.bairro != "nan" else "",
                            vic="", setor="", end="", lat=pd.NA, lng=pd.NA, tel="", wpp="", insta="", site="",
                            missa="", conf="", mod=r.atualizado if pd.notna(r.atualizado) else pd.Timestamp("2021-01-01"), link=""))

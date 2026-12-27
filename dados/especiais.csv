@@ -152,6 +152,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:00,,624,Missa de Ano-Novo,Missa,na Capela São José Operário,Solenidades e festas,624-02,Santa Luzia,Samambaia
 2026-12-31,19:00,,4438,Missa de Ano-Novo,Missa,"no Taquari, com Te Deum",Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2026-12-31,19:00,,4438,Missa de Ano-Novo,Missa,"no Varjão, com Te Deum",Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2026-12-31,19:00,,670,Missa de Ano-Novo,Missa,,Solenidades e festas,670,Santa Rita de Cássia,Planaltina
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,588,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,636-02,São José,Brazlândia
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,566,São João Bosco,Núcleo Bandeirante
@@ -312,6 +313,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,10:00,,624,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela São José Operário,Solenidades e festas,624-02,Santa Luzia,Samambaia
 2027-01-01,10:00,,PEND-17,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,PEND-17,Carmelo,Lago Sul
 2027-01-01,10:00,,1793,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela São Sebastião,Solenidades e festas,1793-02,Nossa Senhora Auxiliadora,Itapoã
+2027-01-01,10:00,,670,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,670,Santa Rita de Cássia,Planaltina
 2027-01-01,10:30,,587,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,587,Senhor Bom Jesus,Ceilândia
 2027-01-01,10:30,,615,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,615,Nossa Senhora da Imaculada Conceição,Sobradinho
 2027-01-01,10:30,,1118879,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
@@ -459,6 +461,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:00,,647,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,647,São João Paulo II,Águas Claras
 2027-01-01,19:00,,624,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,624,Santa Luzia,Samambaia
 2027-01-01,19:00,,1299876,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1299876,Arautos do Evangelho · Casa Santos Anjos,Altiplano Leste
+2027-01-01,19:00,,670,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,670,Santa Rita de Cássia,Planaltina
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,588-01,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
@@ -516,6 +519,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-01-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-01-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-01-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-01-25,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-26,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
@@ -557,6 +561,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-02-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-02-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-02-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-02-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-02-23,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-02-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-02-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
@@ -596,6 +601,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-03-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-03-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-03-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-03-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-03-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-03-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-03-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
@@ -635,6 +641,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-04-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-04-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-04-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-04-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-04-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-04-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-04-26,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -674,6 +681,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-05-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-05-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-05-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-05-24,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-05-25,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
@@ -713,6 +721,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-06-14,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-06-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-06-21,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-06-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-06-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-06-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-06-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -751,6 +760,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-07-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-07-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-07-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-07-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-07-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-07-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-07-26,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -788,6 +798,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-08-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-08-16,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-08-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-08-23,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-08-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
@@ -828,6 +839,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-09-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-09-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-09-20,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-09-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-09-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-09-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-09-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
@@ -867,6 +879,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-10-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-10-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-10-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-10-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-10-25,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-26,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
@@ -906,6 +919,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-11-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-11-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-11-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-11-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-11-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-11-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-11-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
@@ -945,6 +959,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-12-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-12-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-12-20,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
+2027-12-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-12-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-12-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
@@ -984,6 +999,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2028-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2028-01-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2028-01-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2028-01-24,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2028-01-25,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul

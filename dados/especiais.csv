@@ -12,6 +12,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,,,568,Sem confissões,Confissão,não haverá confissões,,568,Imaculado Coração de Maria,Park Way
 2026-12-31,,23:59,659,Adoração,Adoração,até a meia-noite,,659,Nossa Senhora da Esperança,Vicente Pires
 2026-12-31,,,586,Sem confissões,Confissão,nesta semana só terça e quarta,,586,Santo Antônio,Ceilândia
+2026-12-31,,23:59,50006,Adoração,Adoração,"após a missa das 22h, até a meia-noite",,50006,Comunidade Obra de Maria,Vila Cauhy
 2026-12-31,06:30,,554,Missa,Missa,,,554,São José Operário,Asa Norte
 2026-12-31,06:30,,553,Missa,Missa,,,553,Verbo Divino,Asa Norte
 2026-12-31,06:30,,532-01,Missa,Missa,,,532-01,Igrejinha Nossa Senhora de Fátima,Asa Sul
@@ -230,6 +231,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,21:00,,4450,Adoração,Adoração,"após a missa das 21h, na Matriz",,4450,NOSSA SENHORA DA CONCEIÇÃO APARECIDA,Sobradinho
 2026-12-31,22:00,,535,Missa de Ano-Novo,Missa,nas Tendas,Solenidades e festas,535,São Pio de Pietrelcina,Setor Sudoeste
 2026-12-31,22:00,23:59,560,Exposição e bênção do Santíssimo,Adoração,,,560,Nossa Senhora do Encontro com Deus,Cidade Estrutural
+2026-12-31,22:00,,50006,Missa de Ano-Novo,Missa,"Vigília de Ano-Novo, com adoração até a meia-noite",Solenidades e festas,50006,Comunidade Obra de Maria,Vila Cauhy
 2026-12-31,22:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,22:30,,1118879,Adoração da Virada,Adoração,"com a Juventude Kyrios, para começar o ano na presença de Jesus",,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2026-12-31,22:30,,50001,Missa de Ano-Novo,Missa,Réveillon da Paz,Solenidades e festas,50001,Comunidade Católica Shalom (507 Sul),Asa Sul

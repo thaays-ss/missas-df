@@ -43,7 +43,16 @@ paroquia_id,paroquia,regiao,tipo,motivo
 ,Cemitério de Planaltina,Planaltina,,sem localização no mapa
 ,Capela do Hospital Santa Helena,Plano Piloto,,sem localização no mapa
 ,Arautos do Evangelho · Casa Lago Sul,Lago Sul,,sem localização no mapa
-,,,,planilha de curadoria: Horários linha 416: tipo 'nan' inválido
+,,,,planilha de curadoria: Horários linha 413: tipo 'nan' inválido
+,,,,planilha de curadoria: Horários linha 534: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 535: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 536: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 537: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 538: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 539: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Horários linha 540: igreja 'Capelania Militar do Espírito Santo' não encontrada (cadastre em Igrejas novas)
+,,,,planilha de curadoria: Especiais linha 1023: igreja 'Capelania Militar do Espírito Santo' não encontrada
+,,,,planilha de curadoria: Especiais linha 1024: igreja 'Capelania Militar do Espírito Santo' não encontrada
 ,,,,planilha de curadoria: curadoria: 5 igreja(s) fora do site (cadastro antigo/duplicado)
 ,,,,planilha de curadoria: IDs: 'Arautos do Evangelho · Casa Lago Sul' (Lago Sul) não está em dados/ids.csv; ficou com o número 1408187
 ,,,,planilha de curadoria: IDs: 'Arautos do Evangelho · Casa Santos Anjos' (Altiplano Leste) não está em dados/ids.csv; ficou com o número 1299876

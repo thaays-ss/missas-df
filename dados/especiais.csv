@@ -522,7 +522,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-02,09:00,,534,Missa da Saúde,Missa,"No 1º sábado, no lugar da missa das 8h",Votiva,534,Nossa Senhora das Dores,Cruzeiro
 2027-01-02,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,1180455,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2027-01-02,10:00,,628,Missa dos Enfermos,Missa,,Votiva,628,Nossa Senhora das Graças,Samambaia
+2027-01-02,12:15,,531,Sem missa,Missa,fora da agenda da semana,,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-02,19:00,,592,Missa do 1º sábado,Missa,na Capela Abadia,Votiva,592-02,São José Operário,Ceilândia
+2027-01-03,12:30,,531,Sem missa,Missa,fora da agenda da semana,,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-03,17:00,,582,Missa em latim,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-01-04,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-04,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga

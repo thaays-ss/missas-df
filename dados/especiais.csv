@@ -97,7 +97,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:00,,1067,Missa de Ano-Novo,Missa,,Solenidades e festas,1067,Santa Teresinha,Cruzeiro Novo
 2026-12-31,19:00,,593,Missa de Ano-Novo,Missa,,Solenidades e festas,593,São Francisco de Assis II,Ceilândia
 2026-12-31,19:00,,636,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,636,São José,Brazlândia
-2026-12-31,19:00,,529,Missa de Ano-Novo,Missa,,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
+2026-12-31,19:00,,529,Missa de Ano-Novo,Missa,"Solenidade de Santa Maria, Mãe de Deus · confirmado pela paróquia",Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2026-12-31,19:00,,630,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,630,Maria de Nazaré,Samambaia
 2026-12-31,19:00,,630,Missa de Ano-Novo,Missa,na Capela Nossa Senhora do Monte Calvário,Solenidades e festas,630-01,Maria de Nazaré,Samambaia
 2026-12-31,19:00,,541,Missa de Ano-Novo,Missa,,Solenidades e festas,541,São Pedro de Alcântara,Lago Sul
@@ -161,7 +161,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,19:00,,670,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,670,Santa Rita de Cássia,Planaltina
 2026-12-31,19:00,,635,Missa de Ano-Novo,Missa,na Capela Santa Terezinha,Solenidades e festas,635-01,São Paulo Apóstolo,Brazlândia
 2026-12-31,19:00,,564,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,564,Divino Espírito Santo,Guará II
-2026-12-31,19:00,,529,Missa de Ano-Novo,Missa,"Solenidade de Santa Maria, Mãe de Deus · confirmado pela paróquia",Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2026-12-31,19:30,,588,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,588,Santíssima Trindade,Ceilândia
 2026-12-31,19:30,,636,Missa de Ano-Novo,Missa,na Capela Mãe da Divina Misericórdia,Solenidades e festas,636-02,São José,Brazlândia
 2026-12-31,19:30,,566,Missa de Ano-Novo,Missa,na Matriz,Solenidades e festas,566,São João Bosco,Núcleo Bandeirante
@@ -341,7 +340,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,10:30,,564,"Missa de Santa Maria, Mãe de Deus",Missa,na Comunidade Santo Aníbal Maria Di Francia,Solenidades e festas,564-02,Divino Espírito Santo,Guará II
 2027-01-01,11:00,,570,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,11:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,3403,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
-2027-01-01,11:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
+2027-01-01,11:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,11:00,,7662,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,7662,Paróquia São João Paulo II,Guará I
 2027-01-01,11:00,,601,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,601,Nossa Senhora da Glória,Ceilândia
 2027-01-01,11:00,,555,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,555,Mãe da Divina Misericórdia,Asa Norte
@@ -351,7 +350,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,11:00,,4438,"Missa de Santa Maria, Mãe de Deus",Missa,"no Trecho 4, com Veni Creator",Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-01,11:00,,1408187,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1408187,Arautos do Evangelho · Casa Lago Sul,Lago Sul
 2027-01-01,11:00,,564,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,564,Divino Espírito Santo,Guará II
-2027-01-01,11:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,12:00,,585,"Missa de Santa Maria, Mãe de Deus",Missa,também Missa das Rosas de Santa Teresinha,Solenidades e festas,585,Imaculada Conceição de Maria,Taguatinga
 2027-01-01,12:00,,563,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,563,Maria Imaculada,Guará II
 2027-01-01,12:00,,542,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,542,Nossa Senhora do Perpétuo Socorro,Lago Sul
@@ -369,7 +367,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,15:00,,547,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,547,Santuário Basílica São Francisco de Assis,Asa Norte
 2027-01-01,15:45,18:00,538,Adoração da 1ª sexta,Adoração,após a Missa das 15h (aprox.),,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-01-01,17:00,19:00,610,Adoração da 1ª sexta-feira,Adoração,,,610,Nossa Senhora Aparecida,Gama
-2027-01-01,17:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
+2027-01-01,17:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,17:00,,609,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,609,Nossa Senhora da Conceição,Gama
 2027-01-01,17:00,,547,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,547,Santuário Basílica São Francisco de Assis,Asa Norte
 2027-01-01,17:00,,601,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela,Solenidades e festas,601-01,Nossa Senhora da Glória,Ceilândia
@@ -385,7 +383,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,17:00,,4450,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Nossa Senhora de Fátima (Rota do Cavalo),Solenidades e festas,4450-01,NOSSA SENHORA DA CONCEIÇÃO APARECIDA,Sobradinho
 2027-01-01,17:00,,568,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,568,Imaculado Coração de Maria,Park Way
 2027-01-01,17:00,,1299876,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1299876,Arautos do Evangelho · Casa Santos Anjos,Altiplano Leste
-2027-01-01,17:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,17:45,,530,"Missa de Santa Maria, Mãe de Deus",Missa,"começa com Exposição do Santíssimo e Te Deum, depois a missa",Solenidades e festas,530,Nossa Senhora do Carmo,Asa Sul
 2027-01-01,18:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,3403,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,18:00,,1623,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1623,Paróquia São João Paulo II,Jardins Mangueiral
@@ -423,7 +420,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:00,,611,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,611,Nossa Senhora Auxiliadora dos Cristãos,Gama
 2027-01-01,19:00,,593,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,593,São Francisco de Assis II,Ceilândia
 2027-01-01,19:00,,636,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,636,São José,Brazlândia
-2027-01-01,19:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
+2027-01-01,19:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,19:00,,630,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,630,Maria de Nazaré,Samambaia
 2027-01-01,19:00,,630,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Nossa Senhora do Monte Calvário,Solenidades e festas,630-01,Maria de Nazaré,Samambaia
 2027-01-01,19:00,,566,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,566,São João Bosco,Núcleo Bandeirante
@@ -492,7 +489,6 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:00,,1823,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1823,Paróquia Divino Espírito Santo,Asa Norte
 2027-01-01,19:00,,564,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,564,Divino Espírito Santo,Guará II
 2027-01-01,19:00,,569,"Missa de Santa Maria, Mãe de Deus",Missa,com a Consagração do Ano-Novo de 2027 à Virgem Maria,Solenidades e festas,569,Santa Teresinha,Taguatinga
-2027-01-01,19:00,,529,"Missa de Santa Maria, Mãe de Deus",Missa,confirmado pela paróquia,Solenidades e festas,529,São Camilo de Lellis,Asa Sul
 2027-01-01,19:15,,535,"Missa de Santa Maria, Mãe de Deus",Missa,no Templo,Solenidades e festas,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-01-01,19:30,,588,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela de Todos os Santos,Solenidades e festas,588-01,Santíssima Trindade,Ceilândia
 2027-01-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho

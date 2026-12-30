@@ -80,6 +80,10 @@ nav button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .subt button:hover{background:color-mix(in srgb,var(--tc,var(--blue)) 8%,#fff)}
 .subt button.on{background:var(--tc,var(--blue));color:#fff}
 .subt button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.soconf{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 0;font-size:13.5px;color:var(--ink2)}.soconf[hidden]{display:none}
+.soconf button{all:unset;cursor:pointer;box-sizing:border-box;padding:7px 14px;border-radius:99px;border:1.5px solid #5E3A87;color:#5E3A87;background:#fff;font-weight:600;font-size:13.5px}
+.soconf button[data-sc="1"]{border-color:#2F7A4F;color:#2F7A4F}.soconf button.on{background:#5E3A87;color:#fff}.soconf button[data-sc="1"].on{background:#2F7A4F;border-color:#2F7A4F;color:#fff}
+.soconf button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .subtop{padding:24px 36px 0}
 .ptit{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:40px;line-height:1;color:var(--tc,var(--blue));margin:0}
 .ptit i{width:14px;height:14px;border-radius:50%;background:var(--tc,var(--blue))}
@@ -586,6 +590,7 @@ footer b{color:var(--ink);font-weight:600}
     <label class="search"><span class="ring"></span><input id="q" placeholder="Buscar igreja, bairro ou região" autocomplete="off" aria-label="Buscar igreja, bairro ou região"></label>
     <div style="display:flex;flex-direction:column;gap:10px">
       <div class="subt" id="subt" role="group" aria-label="O que ver"></div>
+      <div class="soconf" id="soConfA" role="group" aria-label="Filtrar confissões" hidden></div>
       <div class="sels">
         <label class="sel"><select id="dia" aria-label="Dia"></select></label>
         <label class="sel"><select id="hora" aria-label="Horário"></select></label>
@@ -623,6 +628,7 @@ footer b{color:var(--ink);font-weight:600}
 <section class="page" id="pg-conf">
   <div class="avconf top" data-avconf hidden><span aria-hidden="true">⚠️</span><span><b>Confissões no Natal:</b> nos dias 24 e 25 muitas paróquias mudam ou suspendem as confissões. <b>Confirme com a paróquia antes de ir.</b> Os mutirões e confissões extras estão na <a href="#natal" data-ir-natal="1">página de Natal →</a></span></div>
   <div class="subt subtop" data-subt="conf" role="group" aria-label="O que ver"></div>
+  <div class="soconf subtop" id="soConfC" role="group" aria-label="Filtrar confissões"></div>
   <div class="chead">
     <div><h2>Onde me confessar depois do trabalho</h2><p>Confissões que começam a partir das 18h. A coluna “até” mostra quando o atendimento termina, quando a paróquia informa. Toque num dia para filtrar.</p></div>
     <div>
@@ -902,7 +908,10 @@ function tempoLit(now){
 }
 
 // ---------- estado
-const st={tipo:0,q:'',reg:'',dia:'',hora:'agora',all:false,confDia:null,pid:0};
+const st={tipo:0,q:'',reg:'',dia:'',hora:'agora',all:false,confDia:null,pid:0,soConf:false};
+const ehConf=r=>/confirmad[oa] pela par[óo]quia/i.test(r.obs||'');
+function soConfHTML(){return `<span>Mostrar:</span><button type="button" data-sc="0" class="${st.soConf?'':'on'}" aria-pressed="${!st.soConf}">Todas</button><button type="button" data-sc="1" class="${st.soConf?'on':''}" aria-pressed="${st.soConf}">✓ Só confirmadas pela paróquia</button>`}
+function soConfLiga(el,fn){el.innerHTML=soConfHTML();el.querySelectorAll('button').forEach(b=>b.onclick=()=>{st.soConf=b.dataset.sc==='1';fn();ga('filtrar',{filtro:'confirmadas',valor:st.soConf?'sim':'todas'})})}
 const regs=[...new Set(R.map(r=>r.reg).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));
 const selReg=$('reg');regs.forEach(r=>selReg.insertAdjacentHTML('beforeend',`<option>${esc(r)}</option>`));
 let lastWd=-1;
@@ -958,7 +967,7 @@ function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(ne
  const subC=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1).map(e=>e.pid));
  return R.filter(r=>!(r.tipo===0&&subs.has(r.pid))&&!(r.tipo===1&&subC.has(r.pid))).concat(E)}
 function filtra(tipo,dia,min,hoje){const q=norm(st.q);
- return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!st.pid||r.pid===st.pid)&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
+ return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!(tipo===1&&st.soConf)||ehConf(r))&&(!st.pid||r.pid===st.pid)&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
   (st.hora==='agora'?(!hoje||mins(r)>=min||aberto(r,min)):st.hora==='todo'?true:periodo(r.h)===+st.hora)).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome))}
 const SELO_NAO='<em class="selo nao">⚠ Não confirmada · confirme na igreja</em>',SELO_OK='<em class="selo ok">✓ Confirmada pela paróquia</em>';
 // 31/12: a missa do fim da tarde e da noite (a partir das 16h) já é da solenidade e vale para o preceito de 1º/01; as anteriores são a missa do dia
@@ -994,6 +1003,7 @@ function renderAgora(){
  document.querySelectorAll('#cards .card').forEach(c=>{const t=+c.dataset.t;c.classList.toggle('on',t===st.tipo);c.setAttribute('aria-pressed',t===st.tipo);
   c.querySelector('.sb').textContent=t===2?'Diante do Santíssimo':`${fmt(filtra(t,dia,min,hoje).length)} ${quando}`});
  try{subtRender();const hb=$('subt').querySelector('[data-sub="hoje"]');if(hb){const nn=filtra(st.tipo,dia,min,hoje).length;hb.innerHTML=(hoje?'Hoje':'Horários')+`<small>${fmt(nn)} ${quando.replace(/^hoje,? ?/,'')||'hoje'}</small>`}navMarca(abaAtual)}catch(e){console.error(e)}
+ {const sc=$('soConfA');sc.hidden=st.tipo!==1;if(st.tipo===1)soConfLiga(sc,renderAgora)}
  const tn=TIPOS[st.tipo].toLowerCase();
  {const pb=$('pidBar'),p=st.pid&&DATA.par[st.pid];pb.hidden=!p;if(p){const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7));
   pb.innerHTML=`<span>${PLURAL[st.tipo]} em <b>${esc(p[0])}</b>, ${esc(p[1]||p[2])} · ${DIA_LOW[dia]}, ${String(D.getDate()).padStart(2,'0')}/${String(D.getMonth()+1).padStart(2,'0')}</span><div><button type="button" id="pbV">← Voltar ao Ano-Novo</button><button type="button" id="pbT">Ver todas as igrejas</button></div>`;
@@ -1006,12 +1016,12 @@ function renderAgora(){
   $('listTitle').textContent='Começando em breve';$('listSub').textContent='próxima hora';
   const soon=lista.filter(r=>mins(r)-min<=60);soonSet=new Set(soon);
   html=soon.map(r=>itemHTML(r,min,true)).join('');
-  if(!soon.length)html=lista.length?`<div class="empty">Nada de ${tn} começando na próxima hora. Os próximos de hoje:</div>`+lista.slice(0,5).map(r=>itemHTML(r,min,true)).join(''):`<div class="empty">Não encontramos mais ${tn} hoje${ondeTxt}. Escolha amanhã no filtro de dia ou mude a busca.</div>`;
+  if(!soon.length)html=lista.length?`<div class="empty">Nada de ${tn} começando na próxima hora. Os próximos de hoje:</div>`+lista.slice(0,5).map(r=>itemHTML(r,min,true)).join(''):`<div class="empty">Não encontramos mais ${tn} hoje${ondeTxt}. Escolha amanhã no filtro de dia ou mude a busca.${st.tipo===1&&st.soConf?' Você está vendo só as confirmadas pela paróquia: toque em “Todas” para ver as demais.':''}</div>`;
   extra=doDia;mapRows=doDia.filter(r=>mins(r)>=min-30);if(!mapRows.length)mapRows=doDia;
  }else{
   $('listTitle').textContent=hoje?'Hoje':DIAS[dia];
   $('listSub').textContent=(st.hora==='todo'?'o dia todo':PER[+st.hora])+' · '+fmt(lista.length)+(lista.length===1?' horário':' horários');
-  html=lista.length?lista.slice(0,8).map(r=>itemHTML(r,min,hoje)).join(''):`<div class="empty">Nenhum horário de ${tn} ${naDia(dia)}${st.hora==='todo'?'':' '+PER[+st.hora]}${ondeTxt}.</div>`;
+  html=lista.length?lista.slice(0,8).map(r=>itemHTML(r,min,hoje)).join(''):`<div class="empty">Nenhum horário de ${tn} ${naDia(dia)}${st.hora==='todo'?'':' '+PER[+st.hora]}${ondeTxt}.${st.tipo===1&&st.soConf?' Você está vendo só as confirmadas pela paróquia: toque em “Todas” para ver as demais.':''}</div>`;
   extra=lista.length>8?lista:[];mapRows=lista;
  }
  $('soon').innerHTML=html;
@@ -1051,7 +1061,8 @@ function renderAgora(){
 
 // ---------- Confissão à noite
 function renderConf(){
- const {wd}=agoraSP();const noite=[0,1,2,3,4,5,6].flatMap(i=>comEsp(i).filter(r=>r.tipo===1&&r.wd===i&&r.h>=18)); // já com os avisos do dia ("Sem confissões" e horários especiais)
+ const {wd}=agoraSP();const noite=[0,1,2,3,4,5,6].flatMap(i=>comEsp(i).filter(r=>r.tipo===1&&r.wd===i&&r.h>=18&&(!st.soConf||ehConf(r))));
+ soConfLiga($('soConfC'),renderConf); // já com os avisos do dia ("Sem confissões" e horários especiais)
 
  const ord=[1,2,3,4,5,6,0];const cnt=ord.map(i=>new Set(noite.filter(r=>r.wd===i).map(r=>r.pid)).size);const mx=Math.max(...cnt);
  const ativo=st.confDia;
@@ -1061,7 +1072,7 @@ function renderConf(){
  const dia=ativo===null?wd:ativo;
  const rows=noite.filter(r=>r.wd===dia).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome));
  $('ctbl').innerHTML=`<div class="tr th"><span>Início</span><span>Até</span><span>Paróquia · ${DIAS[dia]}</span><span class="xs">Bairro</span><span class="xs">Atualizado</span><span class="xs"></span></div>`+
-  (rows.length?rows.map(r=>{const [bg,fg]=tom(r.atual);const fim=r.aprox?'aprox.':r.fim||'—';return `<div class="tr"><b style="font-size:15px;font-variant-numeric:tabular-nums">${r.ini}</b><span style="font-variant-numeric:tabular-nums;color:${fim==='—'?'#9DBBCB':fim==='aprox.'?'#5E3A87':'#0B2F42'}">${fim}</span><span style="display:flex;flex-direction:column;min-width:0"><b class="ell" style="font-weight:600">${esc(r.nome)}</b>${(dia===wd&&diaNatal())||anoDiaFesta(dia)?(/^Confissões$/.test(r.tit||'')?SELO_OK:SELO_NAO):''}</span><span class="xs ell" style="color:var(--ink2)">${esc(r.bairro)}</span><span class="xs tag" style="background:${bg};color:${fg}">${mesAno(r.atual)}</span><a class="xs rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="Confissão" href="${esc(r.rota)}" target="_blank" rel="noopener">Rota →</a></div>`}).join(''):'<div class="empty">Nenhuma confissão à noite neste dia na base.</div>');
+  (rows.length?rows.map(r=>{const [bg,fg]=tom(r.atual);const fim=r.aprox?'aprox.':r.fim||'—';return `<div class="tr"><b style="font-size:15px;font-variant-numeric:tabular-nums">${r.ini}</b><span style="font-variant-numeric:tabular-nums;color:${fim==='—'?'#9DBBCB':fim==='aprox.'?'#5E3A87':'#0B2F42'}">${fim}</span><span style="display:flex;flex-direction:column;min-width:0"><b class="ell" style="font-weight:600">${esc(r.nome)}</b>${ehConf(r)?SELO_OK:(dia===wd&&diaNatal())||anoDiaFesta(dia)?(/^Confissões$/.test(r.tit||'')?SELO_OK:SELO_NAO):''}</span><span class="xs ell" style="color:var(--ink2)">${esc(r.bairro)}</span><span class="xs tag" style="background:${bg};color:${fg}">${mesAno(r.atual)}</span><a class="xs rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="Confissão" href="${esc(r.rota)}" target="_blank" rel="noopener">Rota →</a></div>`}).join(''):(st.soConf?'<div class="empty">Nenhuma confissão à noite confirmada pela paróquia neste dia. Toque em “Todas” para ver as demais.</div>':'<div class="empty">Nenhuma confissão à noite neste dia na base.</div>'));
  if(window.L){if(!map2)map2=mkMap('map2');layer2=drawPins(map2,layer2,rows)}
 }
 

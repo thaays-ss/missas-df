@@ -319,7 +319,7 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .arz .arow{margin-top:14px;padding-top:14px;border-top:1px solid #E3D3A8}.arow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.arow .play{margin:0;padding:5px 16px 5px 5px;min-height:54px;border-color:var(--ceu3);background:#fff;box-shadow:0 2px 10px rgba(47,127,163,.14)}.arow .play:hover{background:#F4FAFD}.arow .play .ic{width:40px;height:40px}.ahero .cred{font-size:12px;color:#36586A}
 .abas{display:grid;grid-template-columns:1.2fr 1fr 1.4fr 1fr;gap:10px}
 .abas button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;min-height:92px;border:1.5px solid var(--tc);background:#fff;color:var(--ink)}
-.abas button:focus-visible,.hchip:focus-visible,.aconf:focus-visible{outline:3px solid #F2D58A;outline-offset:2px}
+.abas button:focus-visible,.hchip:focus-visible{outline:3px solid #F2D58A;outline-offset:2px}
 .abas .b31{--tc:#084D6E}.abas .bcf{--tc:#5E3A87}.abas .bad{--tc:#A67C1A;--tt:#7A5A10}.abas .b01{--tc:#2F7FA3;--tt:#25698A}.abas .brz{--tc:#C9A24A;--tt:#8A6A1E}
 .abas .d{font-family:'Cinzel',serif;font-size:11.5px;letter-spacing:.1em;color:var(--tt,var(--tc))}
 .abas b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.08}
@@ -339,8 +339,6 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .hcard a.rota{flex:0 0 44px;height:44px;border-radius:99px;border:1.5px solid var(--blue);display:flex;align-items:center;justify-content:center}
 .tk{display:inline-block;padding:3px 10px;border-radius:6px;font:700 12px/1.4 'Libre Franklin',sans-serif;font-style:normal;color:#fff;background:var(--k)}
 .hcard .cel{color:#24633D}
-.aconf{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;min-height:36px;margin-top:5px;padding:6px 13px;border-radius:99px;border:1.5px solid #5E3A87;color:#5E3A87;background:#F8F4FC;font-weight:600;font-size:13.5px}
-.aconf:hover{background:#5E3A87;color:#fff}
 .hora{flex:0 0 74px;font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:700;line-height:1;color:#7A5A10}.hora small{display:block;font:500 12.5px 'Libre Franklin',sans-serif;color:#6B5E4A;margin-bottom:3px}
 .asec.ad .cab{border-bottom-color:#A67C1A}.asec.ad .cal{background:#A67C1A}.asec.ad .tt span{color:#7A5A10}.asec.ad .hcard{border-color:#E8D9B4;justify-content:flex-start}.asec.ad .hcard .i{flex:1}
 .asec.cf .cab{border-bottom-color:#5E3A87}.asec.cf .cal{background:#5E3A87}.asec.cf .tt span,.asec.cf .hora{color:#5E3A87}.asec.cf .hcard{border-color:#DCCFEA;justify-content:flex-start}.asec.cf .hcard .i{flex:1}.asec.cf .hsub b{color:#5E3A87;font-size:26px}.asec.cf .amais{border-color:#5E3A87;color:#5E3A87}
@@ -1148,20 +1146,17 @@ function anoDados(){const q=norm($('aq').value.trim()),rg=$('areg').value,ok=e=>
  // confirmadas = linhas "Confissões" / "Sem confissões" lançadas para a data (as da semana e as da 1ª sexta não entram)
  const tcf=ESP.filter(e=>(e.data===a31||e.data===a01)&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit));
  return {tcf,cf:tcf.filter(ok),t31,t01,tad,'31':t31.filter(ok),'01':t01.filter(ok),ad:tad.filter(ok),all:t31.concat(t01).filter(e=>e.tipo===0)}}
-// confissões da igreja naquele dia (especiais do dia ou da semana); só funciona dentro dos próximos 7 dias, que é o alcance do filtro de dia
-function anoConf(c){const {d}=agoraSP(),iso=anoIso(c),D=new Date(iso+'T12:00'),n=Math.round((new Date(D.getFullYear(),D.getMonth(),D.getDate())-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);
- return n<0||n>6?new Set():new Set(comEsp(D.getDay()).filter(r=>r.tipo===1&&r.wd===D.getDay()).map(r=>r.pid))}
 const anoRota=(e,t)=>e.rota?`<a class="rota" aria-label="Ver rota para ${esc(e.nome)}" data-n="${esc(e.nome)}" data-r="${esc(e.reg||'')}" data-t="${t}" data-e="Ano-Novo" data-o="anonovo" href="${esc(e.rota)}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#084D6E" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></a>`:'';
-function anoCard(e,c,conf){const cel=e.tipo===3,tit=e.tit&&!/^missa (de ano-novo|de santa maria, m[ãa]e de deus)$/i.test(e.tit)?e.tit:'',fora=/^na (capela|comunidade)/i.test(e.obs||'');
- return `<div class="hcard"><span class="i">${cel?'<em class="tk" style="--k:#2F7A4F">Celebração</em>':''}<b>${esc(e.nome)}</b><span>${esc([e.bairro||e.reg,e.obs].filter(Boolean).join(' · '))}</span>${tit?`<span${cel?' class="cel"':''}>${esc(tit)}${cel?(/palavra/i.test(tit)?': não é missa':''):''}</span>`:''}${conf.has(e.pid)&&!fora?`<button type="button" class="aconf" data-conf="${e.pid}" data-dia="${c}">Tem confissão →</button>`:''}</span>${anoRota(e,cel?'Celebração':'Missa')}</div>`}
-function anoLista(L,c){const conf=anoConf(c),g={},ord=(x,y)=>x.nome.localeCompare(y.nome,'pt');L.forEach(e=>(g[e.ini||'']=g[e.ini||'']||[]).push(e));
+function anoCard(e){const cel=e.tipo===3,tit=e.tit&&!/^missa (de ano-novo|de santa maria, m[ãa]e de deus)$/i.test(e.tit)?e.tit:'';
+ return `<div class="hcard"><span class="i">${cel?'<em class="tk" style="--k:#2F7A4F">Celebração</em>':''}<b>${esc(e.nome)}</b><span>${esc([e.bairro||e.reg,e.obs].filter(Boolean).join(' · '))}</span>${tit?`<span${cel?' class="cel"':''}>${esc(tit)}${cel?(/palavra/i.test(tit)?': não é missa':''):''}</span>`:''}</span>${anoRota(e,cel?'Celebração':'Missa')}</div>`}
+function anoLista(L,c){const g={},ord=(x,y)=>x.nome.localeCompare(y.nome,'pt');L.forEach(e=>(g[e.ini||'']=g[e.ini||'']||[]).push(e));
  const H=Object.keys(g).sort(),filtro=$('aq').value.trim()||$('areg').value,sub=h=>`<div class="hsub"><b>${natH(h)}</b><span>${g[h].length} ${g[h].length>1?'lugares':'lugar'}</span></div>`;
  if(!H.length)return '';
  // com busca ou região: mostra todos os horários encontrados, sem precisar escolher a hora
- if(filtro&&L.length<=24)return H.map(h=>sub(h)+`<div class="hlist">${g[h].sort(ord).map(e=>anoCard(e,c,conf)).join('')}</div>`).join('');
+ if(filtro&&L.length<=24)return H.map(h=>sub(h)+`<div class="hlist">${g[h].sort(ord).map(e=>anoCard(e)).join('')}</div>`).join('');
  let h=ANO.hora[c];if(!g[h])h=H.reduce((x,y)=>g[y].length>g[x].length?y:x);
  const it=g[h].sort(ord),n=ANO.mais[c]?it.length:9;
- return `<p class="hq">Escolha o horário:</p><div class="hchips">${H.map(x=>`<button type="button" class="hchip" data-h="${x}" aria-pressed="${x===h}">${natH(x)}<small>${g[x].length}</small></button>`).join('')}</div>${sub(h)}<div class="hlist">${it.slice(0,n).map(e=>anoCard(e,c,conf)).join('')}</div>${it.length>n?`<button type="button" class="amais">Ver mais ${it.length-n} lugares às ${natH(h)}</button>`:''}`}
+ return `<p class="hq">Escolha o horário:</p><div class="hchips">${H.map(x=>`<button type="button" class="hchip" data-h="${x}" aria-pressed="${x===h}">${natH(x)}<small>${g[x].length}</small></button>`).join('')}</div>${sub(h)}<div class="hlist">${it.slice(0,n).map(e=>anoCard(e)).join('')}</div>${it.length>n?`<button type="button" class="amais">Ver mais ${it.length-n} lugares às ${natH(h)}</button>`:''}`}
 function anoConfLista(L){return [['31','31 de dezembro'],['01','1º de janeiro']].map(([c,n])=>{const D=L.filter(e=>e.data===anoIso(c)),S=D.filter(e=>!e.ini),g={};D.filter(e=>e.ini).forEach(e=>(g[e.pid]=g[e.pid]||[]).push(e));
  const G=Object.values(g).map(a=>a.sort((x,y)=>x.ini.localeCompare(y.ini))).sort((a,b)=>a[0].ini.localeCompare(b[0].ini));if(!D.length)return '';
  return `<div class="hsub"><b>${n}</b></div>`+(G.length?`<div class="hlist">${G.map(a=>{const e=a[0],fora=e.obs&&!/confirmad/i.test(e.obs)?e.obs:'';return `<div class="hcard"><span class="i">${SELO_OK}<b>${esc(e.nome)}</b><span>${esc([e.bairro||e.reg,fora].filter(Boolean).join(' · '))}</span><span class="cfh">${a.map(x=>`<b>${natH(x.ini)}${x.fim?' às '+natH(x.fim):''}</b>`).join('')}</span></span>${anoRota(e,'Confissão')}</div>`}).join('')}</div>`:'')+(S.length?`<p class="semcf"><b>Não haverá confissão:</b> ${S.map(e=>esc(e.nome)+' ('+esc(e.bairro||e.reg)+')').join(' · ')}</p>`:'')}).join('')+'<button type="button" class="amais" data-semana="1">Ver confissões da semana, a confirmar →</button>'}
@@ -1182,8 +1177,8 @@ function renderAno(){
   {const {d}=agoraSP();ANO.aba=ymd(d)>=anoIso('01')?'01':'31'}
   $('aq').addEventListener('input',e=>{ANO.mais={};renderAno();gaBusca(e.target.value)});$('areg').addEventListener('change',e=>{ANO.mais={};renderAno();ga('filtrar',{filtro:'regiao_anonovo',valor:e.target.value})});
   document.querySelectorAll('#pg-anonovo .abas button').forEach(b=>b.addEventListener('click',()=>{ANO.aba=b.dataset.aba;renderAno();ga('filtro_especial',{filtro:'anonovo_'+ANO.aba})}));
-  $('alist').addEventListener('click',e=>{const h=e.target.closest('.hchip'),m=e.target.closest('.amais'),c=e.target.closest('.aconf');
-   if(m&&m.dataset.semana)anoVaiConf(0,ymd(agoraSP().d)>=anoIso('01')?'01':'31');else if(h){ANO.hora[ANO.aba]=h.dataset.h;ANO.mais={};renderAno()}else if(m){ANO.mais[ANO.aba]=1;renderAno()}else if(c)anoVaiConf(c.dataset.conf,c.dataset.dia)});
+  $('alist').addEventListener('click',e=>{const h=e.target.closest('.hchip'),m=e.target.closest('.amais');
+   if(m&&m.dataset.semana)anoVaiConf(0,ymd(agoraSP().d)>=anoIso('01')?'01':'31');else if(h){ANO.hora[ANO.aba]=h.dataset.h;ANO.mais={};renderAno()}else if(m){ANO.mais[ANO.aba]=1;renderAno()}});
   $('aFolh').addEventListener('click',()=>ga('abrir_folheto',{origem:'anonovo'}));
   anoAudio();anoTopo()}
  const D=anoDados(),A=ANO.aba,filtro=$('aq').value.trim()||$('areg').value;

@@ -548,6 +548,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,19:30,,573,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,573,São Sebastião,Taguatinga
 2027-01-01,19:30,,568,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,568,Imaculado Coração de Maria,Park Way
 2027-01-01,19:30,,597,"Missa de Santa Maria, Mãe de Deus",Missa,na Capela Nossa Senhora Aparecida,Solenidades e festas,597-01,Nossa Senhora do Perpétuo Socorro,Ceilândia
+2027-01-01,19:30,,604,Sem missa,Missa,,,604,Santíssima Trindade,Gama
 2027-01-01,20:00,,3403,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,3403,PARÓQUIA NOSSA SENHORA DA ASSUNÇÃO,Águas Claras
 2027-01-01,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
 2027-01-01,20:00,,642,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,642,Santa Maria dos Pobres,Paranoá
@@ -555,6 +556,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,20:00,,1812,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,1812,Paróquia São Rafael Arcanjo,Recanto das Emas
 2027-01-01,20:00,,660,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,660,São Miguel Arcanjo,Recanto das Emas
 2027-01-01,20:00,,664,"Missa de Santa Maria, Mãe de Deus",Missa,na Matriz,Solenidades e festas,664,Nossa Senhora da Medalha Milagrosa,Riacho Fundo II
+2027-01-01,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-01-02,,,586,Sem confissões,Confissão,nesta semana só terça e quarta,,586,Santo Antônio,Ceilândia
 2027-01-02,,,573,Sem confissões,Confissão,não haverá confissões,,573,São Sebastião,Taguatinga
 2027-01-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
@@ -612,11 +614,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-08,18:00,19:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-08,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-08,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-01-09,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-09,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-09,17:40,18:10,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-10,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
 2027-01-10,09:50,11:30,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-01-10,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-01-10,16:30,19:20,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-10,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-11,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -647,6 +651,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-15,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-15,18:00,19:30,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-15,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-15,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-01-16,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-16,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-16,17:40,18:10,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
@@ -681,7 +686,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-22,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-01-22,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-22,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-01-23,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-24,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-01-24,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-25,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-25,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -706,6 +713,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-29,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
 2027-01-29,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-29,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-29,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-01-30,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-31,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-02-01,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
@@ -726,6 +734,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-02-05,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-02-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-02-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-02-05,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-02-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-02-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-02-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -742,16 +751,21 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-02-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-02-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-02-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
+2027-02-12,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-02-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-02-14,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-02-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-02-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-02-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-02-19,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-02-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-02-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-02-23,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-02-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-02-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-02-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-02-26,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2027-02-28,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-03-01,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-03-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2027-03-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -766,6 +780,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-03-05,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-03-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-03-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-03-05,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-03-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-03-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-03-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -782,15 +797,20 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-03-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-03-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-03-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
+2027-03-12,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-03-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-03-14,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-03-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-03-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-03-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-03-19,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-03-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-03-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-03-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-03-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-03-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-03-26,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2027-03-28,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-03-29,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-03-30,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-04-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -805,6 +825,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-04-02,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-04-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-04-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-04-02,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-04-03,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-04-03,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-04-03,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -819,20 +840,26 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-04-05,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-04-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-04-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-04-09,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-04-11,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-04-11,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-04-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-04-12,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-04-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-04-12,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-04-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-04-16,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-04-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-04-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-04-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-04-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
+2027-04-23,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-04-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
+2027-04-25,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-04-26,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-04-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-04-27,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2027-04-30,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-05-01,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-05-01,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-05-01,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -857,21 +884,27 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-05-07,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-05-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-05-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-05-07,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-05-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-05-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-05-09,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-05-09,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-05-10,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-10,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-05-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-05-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-05-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-05-14,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-05-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-05-21,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-05-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
+2027-05-23,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-05-24,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-05-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-05-25,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-05-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-05-28,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-05-31,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2027-06-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -885,6 +918,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-06-04,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-06-04,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-06-04,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-06-04,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-06-05,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-06-05,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-06-05,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -900,16 +934,21 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-06-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-06-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-06-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
+2027-06-11,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-06-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-06-13,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-06-13,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-06-14,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-06-14,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-06-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-06-18,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-06-21,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-06-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
+2027-06-25,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-06-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-06-27,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-06-28,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-06-29,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-07-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -924,6 +963,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-07-02,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-07-02,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-07-02,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-07-02,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-07-03,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-07-03,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-07-03,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -938,20 +978,26 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-07-05,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-07-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-07-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-07-09,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-07-11,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-07-11,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-07-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-07-12,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-07-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-07-12,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-07-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-07-16,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-07-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-07-19,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-07-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-07-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
+2027-07-23,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-07-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
+2027-07-25,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-07-26,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-07-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-07-27,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2027-07-30,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-08-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2027-08-01,17:00,,582,Missa em latim,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-08-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -967,6 +1013,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-08-06,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-08-06,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-08-06,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-08-06,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-08-07,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-08-07,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-08-07,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -977,18 +1024,23 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-08-07,19:00,,592,Missa do 1º sábado,Missa,na Capela Abadia,Votiva,592-02,São José Operário,Ceilândia
 2027-08-07,19:00,,598,Missa com desagravo ao Imaculado Coração de Maria,Missa,na Capela São José · confirmado pela paróquia,Votiva,598-02,Nossa Senhora de Lourdes,Ceilândia
 2027-08-08,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-08-08,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-08-09,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-09,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-08-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-08-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
+2027-08-13,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-08-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-08-16,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-08-20,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2027-08-22,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-08-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-08-23,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-08-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-08-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-08-27,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-08-30,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-08-31,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-09-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -1003,6 +1055,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-09-03,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-09-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-09-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-09-03,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-09-04,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-09-04,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-09-04,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -1017,17 +1070,22 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-09-06,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-09-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-09-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-09-10,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-09-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-09-12,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-09-12,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-09-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-09-13,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-09-13,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-09-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-09-17,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-09-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-09-20,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-09-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-09-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
+2027-09-24,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-09-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
+2027-09-26,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-09-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-09-27,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-09-28,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
@@ -1043,6 +1101,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-10-01,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-10-01,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-10-01,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-10-01,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-10-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-10-02,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-10-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -1057,19 +1116,25 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-10-04,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-10-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-10-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-10-08,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-10-10,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-10-10,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-10-11,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-11,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-10-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-10-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-10-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-10-15,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-10-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-10-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
+2027-10-22,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2027-10-24,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-10-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-10-25,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-10-26,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-10-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-10-29,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-11-01,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-11-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2027-11-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -1084,6 +1149,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-11-05,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-11-05,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-11-05,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-11-05,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-11-06,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-11-06,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-11-06,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -1100,15 +1166,20 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-11-08,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-11-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-11-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
+2027-11-12,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-11-14,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-11-14,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-11-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
 2027-11-15,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-11-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2027-11-19,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-11-22,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-11-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-11-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
 2027-11-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-11-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2027-11-26,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2027-11-28,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-11-29,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-11-30,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2027-12-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -1123,6 +1194,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-12-03,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2027-12-03,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2027-12-03,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2027-12-03,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-12-04,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-12-04,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-12-04,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -1137,20 +1209,26 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-12-06,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-12-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-12-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-12-10,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-12-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-12-12,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2027-12-12,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-12-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-12-13,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-12-13,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-12-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-12-17,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-12-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-12-20,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-12-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
 2027-12-23,19:15,,535,Missa votiva de São Pio,Missa,,Votiva,535,São Pio de Pietrelcina,Setor Sudoeste
+2027-12-24,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2027-12-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
+2027-12-26,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-12-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-12-27,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-12-28,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2027-12-31,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2028-01-01,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2028-01-01,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2028-01-01,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -1175,21 +1253,27 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2028-01-07,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2028-01-07,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2028-01-07,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2028-01-07,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2028-01-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2028-01-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2028-01-09,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
+2028-01-09,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2028-01-10,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-10,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2028-01-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2028-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
 2028-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2028-01-14,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2028-01-17,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
+2028-01-21,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2028-01-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
+2028-01-23,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2028-01-24,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-01-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2028-01-25,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
 2028-01-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
+2028-01-28,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
 2028-01-31,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2028-02-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2028-02-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
@@ -1203,3 +1287,4 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2028-02-04,19:00,,639,Missa da 1ª sexta-feira,Missa,,Votiva,639,Sagrados Corações de Jesus e Maria,Jardim Botânico
 2028-02-04,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2028-02-04,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
+2028-02-04,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama

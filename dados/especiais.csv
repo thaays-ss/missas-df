@@ -18,6 +18,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
 2026-12-31,,,578,Sem confissões,Confissão,"retorno em 5 de janeiro, às 18h · confirmado pela paróquia",,578,São João Batista,Taguatinga
 2026-12-31,,,563,Sem confissões,Confissão,confirmado pela paróquia,,563,Maria Imaculada,Guará II
+2026-12-31,,,532,Sem confissões,Confissão,confirmado pela paróquia,,532,Santuário Nossa Senhora de Fátima,Asa Sul
+2026-12-31,,,532-01,Sem confissões,Confissão,confirmado pela paróquia,,532-01,Igrejinha Nossa Senhora de Fátima,Asa Sul
 2026-12-31,06:30,,554,Missa,Missa,,,554,São José Operário,Asa Norte
 2026-12-31,06:30,,553,Missa,Missa,,,553,Verbo Divino,Asa Norte
 2026-12-31,06:30,,532-01,Missa,Missa,,,532-01,Igrejinha Nossa Senhora de Fátima,Asa Sul
@@ -268,6 +270,8 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-01,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-01,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
 2027-01-01,,,578,Sem confissões,Confissão,"retorno em 5 de janeiro, às 18h · confirmado pela paróquia",,578,São João Batista,Taguatinga
+2027-01-01,,,532,Sem confissões,Confissão,confirmado pela paróquia,,532,Santuário Nossa Senhora de Fátima,Asa Sul
+2027-01-01,,,532-01,Sem confissões,Confissão,confirmado pela paróquia,,532-01,Igrejinha Nossa Senhora de Fátima,Asa Sul
 2027-01-01,07:00,,1067,"Missa de Santa Maria, Mãe de Deus",Missa,,Solenidades e festas,1067,Santa Teresinha,Cruzeiro Novo
 2027-01-01,07:00,09:30,610,Adoração da 1ª sexta-feira,Adoração,após a missa das 7h,,610,Nossa Senhora Aparecida,Gama
 2027-01-01,07:00,,592,Missa da 1ª sexta-feira,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
@@ -567,58 +571,106 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-03,17:00,,582,Missa em latim,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-01-03,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-03,18:00,,652,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-04,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-04,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-04,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-04,19:30,,582,Missa da 1ª segunda-feira,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-01-05,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-05,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-05,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-05,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-06,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-06,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-06,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-06,15:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-07,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-07,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-07,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-07,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-07,20:00,,652,Adoração ao Santíssimo,Adoração,após o Cenáculo de Maria (19h) e a Celebração da Palavra · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-08,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-08,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-08,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-08,08:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-08,15:00,,549,Missa votiva,Missa,,Votiva,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-01-08,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-09,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-10,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
 2027-01-10,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-11,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-11,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-11,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-11,19:00,,540,Missa pelas almas do purgatório,Missa,"às 18h50, ofício pelas benditas almas do purgatório",Votiva,540,Bom Jesus,Asa Sul
 2027-01-11,19:30,,50005,Missa votiva,Missa,,Votiva,50005,Mosteiro de São Bento,Lago Sul
 2027-01-12,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-12,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-12,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-12,15:00,,531,Missa das Rosas,Missa,,Votiva,531,Nossa Senhora de Guadalupe,Asa Sul
+2027-01-12,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-13,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-13,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-13,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-13,15:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-14,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-14,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-14,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-14,17:00,,529,Missa dos Enfermos,Missa,,Votiva,529,São Camilo de Lellis,Asa Sul
+2027-01-14,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-14,20:00,,652,Adoração ao Santíssimo,Adoração,após o Cenáculo de Maria (19h) e a Celebração da Palavra · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-15,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-15,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-15,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-15,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-16,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-17,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-18,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-18,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-18,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-18,16:00,,1118879,Missa e Celebração da Aliança de Amor,Missa,,Votiva,1118879,Santuário Mãe Rainha de Schoenstatt,DF-001
 2027-01-19,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-19,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-19,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-19,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-20,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-20,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-20,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-20,15:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-21,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-21,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-21,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-21,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-21,20:00,,652,Adoração ao Santíssimo,Adoração,após o Cenáculo de Maria (19h) e a Celebração da Palavra · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-22,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-22,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-22,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-22,16:00,,670,Missa das Rosas,Missa,,Votiva,670,Santa Rita de Cássia,Planaltina
+2027-01-22,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-23,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-24,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-25,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-25,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-25,11:00,,1492921,Missa votiva,Missa,,Votiva,1492921,Catedral Militar Rainha da Paz,Eixo Monumental
 2027-01-25,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-01-26,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-26,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-26,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-26,15:00,,538,Missa do Apostolado da Oração,Missa,,Votiva,538,Sagrado Coração de Jesus e Nossa Senhora das Mercês,Asa Sul
+2027-01-26,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-26,20:00,,613,Missa votiva de São Josemaria Escrivá,Missa,,Votiva,613,Nossa Senhora de Fátima,Granja do Torto
 2027-01-27,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-27,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-27,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-27,15:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-28,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-28,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-28,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-28,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-28,20:00,,652,Adoração ao Santíssimo,Adoração,após o Cenáculo de Maria (19h) e a Celebração da Palavra · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-29,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-01-29,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
+2027-01-29,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-29,19:30,,652,Celebração da Palavra,Celebração,horário de janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-30,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-31,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
 2027-02-01,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-02-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga

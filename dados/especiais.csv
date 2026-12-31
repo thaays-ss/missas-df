@@ -41,6 +41,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,08:30,,541,Missa,Missa,,,541,São Pedro de Alcântara,Lago Sul
 2026-12-31,09:00,11:30,547,Confissões,Confissão,,,547,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-31,11:00,13:00,560,Confissões,Confissão,Confirmada pela paróquia,,560,Nossa Senhora do Encontro com Deus,Cidade Estrutural
+2026-12-31,12:00,,549,Confissões,Confissão,,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,14:30,17:00,1180455,Confissões,Confissão,por ordem de chegada · confirmado pela paróquia,,1180455,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
 2026-12-31,16:00,18:30,547,Confissões,Confissão,,,547,Santuário Basílica São Francisco de Assis,Asa Norte
 2026-12-31,16:30,,1408187,Missa de Ano-Novo,Missa,com Te Deum e Bênção do Santíssimo,Solenidades e festas,1408187,Arautos do Evangelho · Casa Lago Sul,Lago Sul
@@ -90,6 +91,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2026-12-31,18:00,,564,Missa de Ano-Novo,Missa,na Comunidade Nossa Senhora de Lourdes,Solenidades e festas,564-01,Divino Espírito Santo,Guará II
 2026-12-31,18:00,,583,Adoração em ação de graças,Adoração,"com Te Deum, antes da missa das 19h",,583,Imaculada Conceição,Taguatinga
 2026-12-31,18:00,18:55,554,Adoração ao Santíssimo,Adoração,antes da missa das 19h,,554,São José Operário,Asa Norte
+2026-12-31,18:00,,549,Confissões,Confissão,,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,18:30,,549,Missa de Ano-Novo,Missa,,Solenidades e festas,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2026-12-31,18:30,,528,Missa de Ano-Novo,Missa,,Solenidades e festas,528,São Judas Tadeu,Asa Sul
 2026-12-31,18:30,,4513,Missa de Ano-Novo,Missa,,Solenidades e festas,4513,Santo Cura d'Ars,Asa Sul

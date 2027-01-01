@@ -325,7 +325,7 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .abas button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;min-height:92px;border:1.5px solid var(--tc);background:#fff;color:var(--ink)}
 .abas button:focus-visible,.hchip:focus-visible{outline:3px solid #F2D58A;outline-offset:2px}
 .abas .b31{--tc:#084D6E}.abas .bcf{--tc:#5E3A87}.abas .bad{--tc:#A67C1A;--tt:#7A5A10}.abas .b01{--tc:#2F7FA3;--tt:#25698A}.abas .brz{--tc:#C9A24A;--tt:#8A6A1E}
-.abas .d{font-family:'Cinzel',serif;font-size:11.5px;letter-spacing:.1em;color:var(--tt,var(--tc))}
+.dia1 .abas{grid-template-columns:1.4fr 1fr}.abas button[hidden]{display:none}.abas .d{font-family:'Cinzel',serif;font-size:11.5px;letter-spacing:.1em;color:var(--tt,var(--tc))}
 .abas b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;line-height:1.08}
 .abas small{font-size:13px;color:#56707D;margin-top:auto}
 .abas button[aria-selected=true]{background:var(--tt,var(--tc));border-color:var(--tt,var(--tc));color:#fff;box-shadow:0 6px 18px rgba(11,47,66,.18)}
@@ -760,7 +760,7 @@ footer b{color:var(--ink);font-weight:600}
    <h1><span class="s1">Santa</span><span class="s2">Maria</span><span class="s3">MÃE DE DEUS</span></h1>
   </div>
   <div class="rest">
-   <p>Comece o ano novo no colo da Mãe. As missas do dia 31 à noite e do dia 1º, Solenidade de Nossa Senhora, nas igrejas do DF.</p>
+   <p id="aLead">Comece o ano novo no colo da Mãe. As missas do dia 31 à noite e do dia 1º, Solenidade de Nossa Senhora, nas igrejas do DF.</p>
    <span class="anum" id="aNum"></span>
    <a class="afolh" id="aFolh" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9A24A" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><span><b>Folheto O Povo de Deus · Santa Maria, Mãe de Deus</b><small>leituras da missa do dia 1º, da Arquidiocese de Brasília</small></span></a>
    <section class="arz" aria-label="Para rezar na virada do ano">
@@ -1155,11 +1155,14 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 // ---------- aba Missa de Ano-Novo (31/12 e 01/01) ----------
 const ANO={aba:'',hora:{},mais:{},ok:false};
 const anoIso=c=>c==='01'?(natAno()+1)+'-01-01':natAno()+'-12-31';
+// no dia 1º a página mostra só o próprio dia, e o que já passou vai saindo: missa 15 min depois do início; confissão no fim do horário
+const anoDia1=()=>ymd(agoraSP().d)>=anoIso('01');
+function anoVale(e){const {d,min}=agoraSP(),h=ymd(d);if(e.data<h)return false;if(e.data>h||!e.ini)return true;return e.tipo===1?(e.fim?hm(e.fim):hm(e.ini)+60)>min:hm(e.ini)+15>min}
 function anoDados(){const q=norm($('aq').value.trim()),rg=$('areg').value,ok=e=>(!q||e.busca.includes(q))&&(!rg||e.reg===rg);
  const m=e=>(e.tipo===0||e.tipo===3)&&e.cat===2,a31=anoIso('31'),a01=anoIso('01');
- const t31=ESP.filter(e=>e.data===a31&&m(e)),t01=ESP.filter(e=>e.data===a01&&m(e)),tad=ESP.filter(e=>e.data===a31&&e.tipo===2);
+ const t31=ESP.filter(e=>e.data===a31&&m(e)&&anoVale(e)),t01=ESP.filter(e=>e.data===a01&&m(e)&&anoVale(e)),tad=ESP.filter(e=>e.data===a31&&e.tipo===2&&anoVale(e));
  // confirmadas = linhas "Confissões" / "Sem confissões" lançadas para a data (as da semana e as da 1ª sexta não entram)
- const tcf=ESP.filter(e=>(e.data===a31||e.data===a01)&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit));
+ const tcf=ESP.filter(e=>(e.data===a31||e.data===a01)&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit)&&anoVale(e));
  return {tcf,cf:tcf.filter(ok),t31,t01,tad,'31':t31.filter(ok),'01':t01.filter(ok),ad:tad.filter(ok),all:t31.concat(t01).filter(e=>e.tipo===0)}}
 const anoRota=(e,t)=>e.rota?`<a class="rota" aria-label="Ver rota para ${esc(e.nome)}" data-n="${esc(e.nome)}" data-r="${esc(e.reg||'')}" data-t="${t}" data-e="Ano-Novo" data-o="anonovo" href="${esc(e.rota)}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#084D6E" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></a>`:'';
 function anoCard(e){const cel=e.tipo===3,tit=e.tit&&!/^missa (de ano-novo|de santa maria, m[ãa]e de deus)$/i.test(e.tit)?e.tit:'';
@@ -1181,9 +1184,12 @@ function anoAdora(L){return `<div class="hlist" style="padding-top:14px">${L.sli
 function anoTopo(){const Y=natAno(),{d}=agoraSP(),hoje=new Date(d.getFullYear(),d.getMonth(),d.getDate()),alvo=new Date(Y+1,0,1),dias=Math.round((alvo-hoje)/864e5);
  $('aDias').textContent=dias>0?dias:'Hoje';$('aDiasTx').textContent=dias>1?'dias para a Solenidade':dias===1?'dia para a Solenidade':dias===0?'é a Solenidade':'Feliz Ano-Novo!';
  const W=['DOMINGO','SEGUNDA','TERÇA','QUARTA','QUINTA','SEXTA','SÁBADO'];$('aw31').textContent=W[new Date(Y,11,31).getDay()];$('aw01').textContent=W[alvo.getDay()];
- const DD=anoDados(),A=DD.all;$('an31').textContent=DD.t31.length+' horários';$('an01').textContent=DD.t01.length+' missas';$('anad').textContent=DD.tad.length+' igrejas';{const n=new Set(DD.tcf.filter(e=>e.ini).map(e=>e.pid)).size;$('ancf').textContent=n+(n===1?' igreja confirmada':' igrejas confirmadas')}
- $('aNum').innerHTML=A.length?`<b>${fmt(A.length)}</b><span>missas mapeadas</span><span>· em <b>${fmt(new Set(A.map(e=>e.pid)).size)}</b> igrejas</span>`:'';
+ const DD=anoDados(),A=DD.all;$('an31').textContent=DD.t31.length+' horários';$('an01').textContent=DD.t01.filter(e=>e.tipo===0).length+(anoDia1()?' missas ainda hoje':' missas');$('anad').textContent=DD.tad.length+' igrejas';{const n=new Set(DD.tcf.filter(e=>e.ini).map(e=>e.pid)).size;$('ancf').textContent=n+(n===1?' igreja confirmada':' igrejas confirmadas')}
+ $('aNum').innerHTML=A.length?`<b>${fmt(A.length)}</b><span>${anoDia1()?'missas ainda hoje':'missas mapeadas'}</span><span>· em <b>${fmt(new Set(A.map(e=>e.pid)).size)}</b> igrejas</span>`:'';
  const F=DATA.folh||[],fo=F.find(f=>f[0]===(Y+1)+'-01-01'),el=$('aFolh');if(fo){el.href=fo[2];el.hidden=false}else el.hidden=true}
+function anoSoHoje(){if(!anoDia1())return;const P=$('pg-anonovo');P.classList.add('dia1');P.querySelectorAll('.b31,.bad').forEach(b=>b.hidden=true);
+ P.querySelector('.bcf .d').textContent='01/01 · HOJE';$('aw01').textContent='HOJE';$('aLead').textContent='Comece o ano novo no colo da Mãe. As missas e as confissões de hoje, 1º de janeiro, Solenidade de Nossa Senhora, nas igrejas do DF.';
+ if(ANO.aba!=='cf')ANO.aba='01'}
 function anoColeta(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();return md>=1101&&md<=1225}
 function renderAno(){
  if(anoColeta()){$('anoColeta').hidden=false;document.querySelector('#pg-anonovo .ano').hidden=true;return}
@@ -1195,14 +1201,15 @@ function renderAno(){
   $('alist').addEventListener('click',e=>{const h=e.target.closest('.hchip'),m=e.target.closest('.amais');
    if(m&&m.dataset.semana)anoVaiConf(0,ymd(agoraSP().d)>=anoIso('01')?'01':'31');else if(h){ANO.hora[ANO.aba]=h.dataset.h;ANO.mais={};renderAno()}else if(m){ANO.mais[ANO.aba]=1;renderAno()}});
   $('aFolh').addEventListener('click',()=>ga('abrir_folheto',{origem:'anonovo'}));
-  anoAudio();anoTopo()}
+  anoAudio()}
+ anoTopo();anoSoHoje();
  const D=anoDados(),A=ANO.aba,filtro=$('aq').value.trim()||$('areg').value;
  document.querySelectorAll('#pg-anonovo .abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.aba===A));
- const L=D[A],vazio=`<p class="avazio">${filtro?'Nenhuma igreja encontrada com essa busca neste dia.':'Os horários vão aparecendo aqui conforme as paróquias divulgam.'}</p>`;
+ const L=D[A],vazio=`<p class="avazio">${filtro?'Nenhuma igreja encontrada com essa busca neste dia.':anoDia1()?'Não há mais horários para hoje.':'Os horários vão aparecendo aqui conforme as paróquias divulgam.'}</p>`;
  const cab=(cls,cal,k,h2,extra)=>`<section class="asec ${cls}"><div class="cab"><div class="cal">${cal}</div><div class="tt"><span>${k}</span><h2>${h2}</h2><small>${extra}</small></div></div>`;
  $('alist').innerHTML=(A==='31'?cab('','<span>DEZ</span><b>31</b>','VÉSPERA DA SOLENIDADE','Missa de Ano-Novo','As missas da tarde e da noite do dia 31 já são da Solenidade de Nossa Senhora.')
   :A==='01'?cab('sol','<span>JAN</span><b>1</b>','SOLENIDADE · DIA SANTO DE GUARDA','Santa Maria, Mãe de Deus','Dia de participar da missa, como no domingo. Dia Mundial da Paz.')
-  :A==='cf'?cab('cf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>','31 DE DEZEMBRO E 1º DE JANEIRO','Confissões','Só os horários confirmados pelas paróquias para esses dias.')
+  :A==='cf'?cab('cf','<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>',anoDia1()?'HOJE · 1º DE JANEIRO':'31 DE DEZEMBRO E 1º DE JANEIRO','Confissões',anoDia1()?'Só os horários confirmados pelas paróquias para hoje.':'Só os horários confirmados pelas paróquias para esses dias.')
   :cab('ad','<span>DEZ</span><b>31</b>','NA VIRADA DO ANO','Adoração ao Santíssimo','Para terminar e começar o ano diante de Jesus.'))+(L.length?(A==='ad'?anoAdora(L):A==='cf'?anoConfLista(L):anoLista(L,A)):vazio)+'</section>'}
 // leva para a aba Confissão já filtrada naquela igreja e naquele dia
 function anoVaiConf(pid,c){const D=new Date(anoIso(c)+'T12:00'),{wd}=agoraSP();st.tipo=1;st.q='';$('q').value='';st.reg='';selReg.value='';st.all=true;st.pid=pid;st.dia=D.getDay()===wd?'':String(D.getDay());st.hora='todo';lastWd=-1;vaiPara('agora');st.pid=pid;renderAgora();ga('filtrar',{filtro:'confissao_anonovo',valor:c})}
@@ -1283,7 +1290,7 @@ $('nNov').addEventListener('click',()=>{const n=Math.max(novHoje(),1);ga('abrir_
 $('nmDias').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ga('abrir_novena',{dia:+b.dataset.d});novAbrir(+b.dataset.d)}});
 $('nmX').addEventListener('click',novFechar);$('nModal').addEventListener('click',e=>{if(e.target.id==='nModal')novFechar()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('nModal').hidden)novFechar()});
-setInterval(novTopo,60000);
+setInterval(novTopo,60000);setInterval(()=>{if($('pg-anonovo').classList.contains('on')&&anoDia1())renderAno()},60000);
 function renderNatal(){
  if(!NAT.ok){NAT.ok=true;$('nreg').innerHTML='<option value="">Todas as regiões</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
   $('nq').addEventListener('input',e=>{NAT.pos={};renderNatal();gaBusca(e.target.value)});$('nreg').addEventListener('change',e=>{NAT.pos={};renderNatal();ga('filtrar',{filtro:'regiao_natal',valor:e.target.value})});
@@ -1361,7 +1368,7 @@ $('moreBtn').onclick=()=>{st.all=!st.all;renderAgora();if(st.all)ga('ver_todos',
 (()=>{const g=String(DATA.gerado||'');const m=g.match(/^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?/);$('gerado').textContent=m?`Base atualizada em ${m[3]}/${m[2]}/${m[1]}${m[4]?' às '+m[4]:''}.`:''})();
 (()=>{const z=['55','61','982283435'].join('');document.querySelectorAll('a.zap').forEach(a=>{a.href='https://wa.me/'+z+'?text='+encodeURIComponent('Oi! Vim pelo site Missa no DF.');a.target='_blank';a.rel='noopener';a.textContent='(61) 98228-3435';a.addEventListener('click',()=>ga('contato_whatsapp'))})})();
 (()=>{const m=['thaysoaresilva0','gmail.com'].join('@');document.querySelectorAll('a.mail').forEach(a=>{a.href='mailto:'+m+'?subject='+encodeURIComponent('Missa no DF · horário');a.textContent=m;a.addEventListener('click',()=>ga('contato_email'))})})();
-(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>x.innerHTML='Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas da Solenidade →</a>');document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
+(()=>{const {d}=agoraSP();const md=(d.getMonth()+1)*100+d.getDate();if(md>=1221||md<=101)document.querySelectorAll('[data-natal]').forEach(x=>x.hidden=false);if(!(md>=1101&&md<=1225))document.querySelectorAll('[data-ano-tx]').forEach(x=>{if(md===101){const k=x.parentNode.querySelector('.k');if(k)k.textContent='Solenidade de Santa Maria, Mãe de Deus · hoje, 1º de janeiro'}x.innerHTML=md===101?'Missas e confissões de hoje, Solenidade de Nossa Senhora, nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas de hoje →</a>':'Missas do dia 31/12 e da Solenidade de 1º de janeiro nas paróquias do DF. <a href="#anonovo" data-natal-ir="1">Veja as missas da Solenidade →</a>'});document.querySelectorAll('[data-natal-ir]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vaiPara('anonovo');scrollTo(0,0)}))})();
 renderAgora();renderNum();
 $('enBan').onclick=e=>{e.preventDefault();vaiPara('english')};$('enBack').onclick=()=>vaiPara('agora');try{enBanner()}catch(e){console.error(e)}
 
@@ -1373,7 +1380,7 @@ function diaNatal(){const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate();retu
 function natal24(){const on=diaNatal();
  // aviso de fim de ano: de 24/12 a 06/01; o link acompanha a data (Natal, depois Ano-Novo até 01/01)
  {const {d}=agoraSP(),md=(d.getMonth()+1)*100+d.getDate(),a=$('fdaLk');document.querySelectorAll('[data-natal24]').forEach(x=>x.hidden=!(md>=1224||md<=106));
-  a.hidden=!(md>=1224||md<=101);a.textContent=on?'Ver missas de Natal →':'Ver missas de Ano-Novo →';a.href=on?'#natal':'#anonovo';a.onclick=e=>{e.preventDefault();vaiPara(on?'natal':'anonovo');scrollTo(0,0);ga('abrir_festa',{origem:'aviso_fim_de_ano'})}}
+  a.hidden=!(md>=1224||md<=101);a.textContent=on?'Ver missas de Natal →':md===101?'Ver missas de hoje →':'Ver missas de Ano-Novo →';a.href=on?'#natal':'#anonovo';a.onclick=e=>{e.preventDefault();vaiPara(on?'natal':'anonovo');scrollTo(0,0);ga('abrir_festa',{origem:'aviso_fim_de_ano'})}}
  if(on)document.querySelectorAll('.natal.anoban').forEach(x=>x.hidden=true);
  document.querySelectorAll('[data-avconf]').forEach(x=>x.hidden=!on);
  const a=$('avConf');if(a)a.hidden=!(on&&st.tipo===1)}

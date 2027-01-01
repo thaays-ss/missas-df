@@ -1385,7 +1385,7 @@ function natal24(){const on=diaNatal();
  document.querySelectorAll('[data-avconf]').forEach(x=>x.hidden=!on);
  const a=$('avConf');if(a)a.hidden=!(on&&st.tipo===1)}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-ir-natal]');if(!a)return;e.preventDefault();vaiPara('natal');scrollTo(0,0);ga('abrir_natal',{origem:'faixa_24_25'})});
-let h0='';try{h0=location.hash.slice(1)}catch(e){}natal24();if(h0==='natal'&&!natalNoAr())h0=anoNoAr()?'anonovo':'';if(h0==='anonovo'&&!anoNoAr()&&!anoColeta())h0='';if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else if(diaNatal())vaiPara('natal');else gaPage('agora');
+let h0='';try{h0=location.hash.slice(1)}catch(e){}natal24();if(h0==='natal'&&!natalNoAr())h0=anoNoAr()?'anonovo':'';if(h0==='anonovo'&&!anoNoAr()&&!anoColeta())h0='';if(['conf','num','esp','quem','natal','anonovo','english'].includes(h0))vaiPara(h0);else if(diaNatal())vaiPara('natal');else if(ymd(agoraSP().d).slice(5)==='01-01')vaiPara('anonovo');else gaPage('agora');
 setInterval(()=>{if($('pg-agora').classList.contains('on'))renderAgora()},60000);
 </script>
 </body>

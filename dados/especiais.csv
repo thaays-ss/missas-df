@@ -1,14 +1,4 @@
 data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bairro
-2026-12-30,,,570,Sem confissões,Confissão,recesso de férias até 01/02 · confirmado pela paróquia,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
-2026-12-30,,,629,Sem confissões,Confissão,em recesso · confirmado pela paróquia,,629,Nossa Senhora Aparecida,Samambaia
-2026-12-30,07:00,,PEND-17,Sem missa,Missa,nesta semana às 7h30,,PEND-17,Carmelo,Lago Sul
-2026-12-30,07:30,,PEND-17,Missa da Oitava de Natal,Missa,,,PEND-17,Carmelo,Lago Sul
-2026-12-30,10:45,11:45,1180455,Confissões,Confissão,por ordem de chegada · confirmado pela paróquia,,1180455,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
-2026-12-30,14:30,18:00,1180455,Confissões,Confissão,por ordem de chegada · confirmado pela paróquia,,1180455,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
-2026-12-30,15:00,20:00,4544,Confissões,Confissão,confirmado pela paróquia,,4544,São Bento,Samambaia
-2026-12-30,17:00,18:45,586,Confissões,Confissão,confirmado pela paróquia,,586,Santo Antônio,Ceilândia
-2026-12-30,17:30,19:20,568,Confissões,Confissão,confirmado pela paróquia,,568,Imaculado Coração de Maria,Park Way
-2026-12-30,18:00,19:30,578,Confissões,Confissão,confirmado pela paróquia,,578,São João Batista,Taguatinga
 2026-12-31,,,568,Sem confissões,Confissão,não haverá confissões,,568,Imaculado Coração de Maria,Park Way
 2026-12-31,,23:59,659,Adoração,Adoração,até a meia-noite,,659,Nossa Senhora da Esperança,Vicente Pires
 2026-12-31,,,586,Sem confissões,Confissão,nesta semana só terça e quarta,,586,Santo Antônio,Ceilândia
@@ -1309,3 +1299,12 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2028-02-04,19:30,,619,Missa da 1ª sexta-feira,Missa,,Votiva,619,São Mateus,Sobradinho
 2028-02-04,20:00,,592,Missa da 1ª sexta-feira,Missa,na Capela Santa Clara,Votiva,592-04,São José Operário,Ceilândia
 2028-02-04,20:00,,604,Celebração da Palavra,Celebração,na Capela Nossa Senhora do Carmo · confirmado pela paróquia,,604-03,Santíssima Trindade,Gama
+2028-02-05,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
+2028-02-05,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
+2028-02-05,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
+2028-02-05,09:00,,540,Missa do 1º sábado,Missa,,Votiva,540,Bom Jesus,Asa Sul
+2028-02-05,09:00,,534,Missa da Saúde,Missa,"No 1º sábado, no lugar da missa das 8h",Votiva,534,Nossa Senhora das Dores,Cruzeiro
+2028-02-05,09:30,11:30,1180455,Confissões por ordem de chegada,Confissão,"Somente confissões, por ordem de chegada",,1180455,Paróquia Militar São Miguel Arcanjo e Santo Expedito,Asa Norte
+2028-02-05,10:00,,628,Missa dos Enfermos,Missa,,Votiva,628,Nossa Senhora das Graças,Samambaia
+2028-02-05,19:00,,592,Missa do 1º sábado,Missa,na Capela Abadia,Votiva,592-02,São José Operário,Ceilândia
+2028-02-05,19:00,,598,Missa com desagravo ao Imaculado Coração de Maria,Missa,na Capela São José · confirmado pela paróquia,Votiva,598-02,Nossa Senhora de Lourdes,Ceilândia

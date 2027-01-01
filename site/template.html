@@ -358,7 +358,21 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .natal.natal24{margin:0;border-radius:12px;background:#5C1220;color:#FBEFD9;border:1px solid #8A2A36}.natal.natal24 .k{color:#F2D58A}.natal.natal24 a{color:#F2D58A;font-weight:700}
 .nmais{margin-top:10px;padding:10px 18px;border-radius:99px;border:1.5px solid #5E3A87;background:#fff;color:#5E3A87;font:600 14px 'Libre Franklin',sans-serif;cursor:pointer}
 .selo{display:inline-block;align-self:flex-start;width:fit-content;margin-top:4px;padding:2px 9px;border-radius:99px;font:700 11px/1.5 'Libre Franklin',sans-serif;letter-spacing:.02em;white-space:nowrap;font-style:normal}
-.selo.prec{white-space:normal;border-radius:10px}.selo.nao{background:#FDF1E3;color:#8A4B0B;border:1px solid #E7B77A}.selo.ok{background:#E6F4EA;color:#1E6B3A;border:1px solid #9FD1AE}
+.selo.prec{white-space:normal;border-radius:10px}
+.giz{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;width:fit-content;margin-top:6px;padding:5px 13px 5px 9px;border-radius:99px;background:linear-gradient(180deg,#FFF3CF,#F6E2A6);border:1.5px solid #C9A24A;color:#5A4310;font:700 13px/1.3 'Libre Franklin',sans-serif;font-style:normal;white-space:nowrap;box-shadow:0 1px 0 #fff inset}
+.giz svg{flex:0 0 18px}
+.item.gz{background:#FFFBEF}
+.epif{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:18px 36px;background:#FFFDF8;border-top:3px solid #C9A24A;border-bottom:1px solid #E8D9A8}
+.epif .ic{flex:0 0 58px;width:58px;height:58px;border-radius:14px;background:#0B2F42;display:flex;align-items:center;justify-content:center}
+.epif .tx{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:3px}
+.epif .k{font:600 11px/1.3 'Cinzel',serif;letter-spacing:.16em;color:#8A6A1E;text-transform:uppercase}
+.epif .q{font:600 30px/1.05 'Cormorant Garamond',serif;color:#0B2F42}
+.epif .s{font-size:14px;line-height:1.5;color:#4A4A40}
+.epif .bts{display:flex;flex-wrap:wrap;gap:8px}
+.epif button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:10px 18px;border-radius:99px;font:700 14px/1.2 'Libre Franklin',sans-serif}
+.epif .b1{background:#0B2F42;color:#fff}.epif .b2{background:#fff;color:#5A4310;border:1.5px solid #C9A24A}.epif .b2.on{background:linear-gradient(180deg,#FFF3CF,#F6E2A6)}
+.epif button:focus-visible{outline:3px solid #C9A24A;outline-offset:2px}
+@media (max-width:760px){.epif{padding:16px}.epif .q{font-size:26px}}.selo.nao{background:#FDF1E3;color:#8A4B0B;border:1px solid #E7B77A}.selo.ok{background:#E6F4EA;color:#1E6B3A;border:1px solid #9FD1AE}
 .avconf{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border-radius:12px;background:#F3EDF9;border:1.5px solid #B79AD9;color:#3B2258;font-size:14.5px;line-height:1.5}
 .avconf[hidden]{display:none}.avconf b{color:#5E3A87}.avconf a{color:#5E3A87;font-weight:700}
 .avconf.top{margin:20px 36px 0}@media (max-width:760px){.avconf.top{margin:14px 16px 0}}
@@ -599,6 +613,7 @@ footer b{color:var(--ink);font-weight:600}
     </div>
   </div></div>
   <div class="pidbar" id="pidBar" hidden></div>
+  <section class="epif" id="epif" hidden></section>
   <a class="enban" href="#english" id="enBan"><span class="tx"><b>Missa em inglês <span lang="en">· Holy Mass in English</span></b><span class="s" id="enBanS"></span></span><span class="go">Ver →</span></a>
   <div class="parban"><div class="tx"><span class="k">Ajude a manter o site em dia</span><span class="q">Conhece os horários de uma paróquia?</span><span class="s">Seja da equipe da paróquia ou paroquiano, confirme as missas, confissões e adoração e conte pra gente como será o Ano-Novo.</span></div><a class="bt" href="/formulario/" data-form="banner">Atualizar horários</a></div>
   <div class="destaq" id="destaq" hidden></div>
@@ -908,7 +923,7 @@ function tempoLit(now){
 }
 
 // ---------- estado
-const st={tipo:0,q:'',reg:'',dia:'',hora:'agora',all:false,confDia:null,pid:0,soConf:false};
+const st={tipo:0,q:'',reg:'',dia:'',hora:'agora',all:false,confDia:null,pid:0,soConf:false,giz:false};
 const ehConf=r=>/confirmad[oa] pela par[óo]quia/i.test(r.obs||'');
 function soConfHTML(){return `<span>Mostrar:</span><button type="button" data-sc="0" class="${st.soConf?'':'on'}" aria-pressed="${!st.soConf}">Todas</button><button type="button" data-sc="1" class="${st.soConf?'on':''}" aria-pressed="${st.soConf}">✓ Só confirmadas pela paróquia</button>`}
 function soConfLiga(el,fn){el.innerHTML=soConfHTML();el.querySelectorAll('button').forEach(b=>b.onclick=()=>{st.soConf=b.dataset.sc==='1';fn();ga('filtrar',{filtro:'confirmadas',valor:st.soConf?'sim':'todas'})})}
@@ -921,8 +936,9 @@ function montaSelects(wd){
   for(let k=2;k<7;k++){const i=(wd+k)%7;op.push(`<option value="${i}">${DIAS[i]}</option>`)}
   $('dia').innerHTML=op.join('');
   if(st.dia!==''&&+st.dia===wd)st.dia='';
-  $('dia').value=st.dia;lastWd=wd;
+  lastWd=wd;
  }
+ $('dia').value=st.dia;
  const hoje=st.dia==='';
  if(!hoje&&st.hora==='agora')st.hora='todo';
  $('hora').innerHTML=(hoje?'<option value="agora">A partir de agora</option>':'')+'<option value="todo">O dia todo</option><option value="0">Manhã · até 12h</option><option value="1">Tarde · 12h às 18h</option><option value="2">Noite · depois das 18h</option>';
@@ -952,7 +968,7 @@ const CAT_N=['','Votiva','Solenidades e festas','Destaque'];
 const NOTA_PALAVRA='Celebração da Palavra: não é missa. Tem as leituras e, em geral, a comunhão, mas sem a consagração.';
 function espDia(dia){const {d,wd}=agoraSP();const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7));const iso=ymd(D);
  const troca=DIAS_FESTA.includes(iso.slice(5))?new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid)):null;
- return ESP.filter(e=>e.data===iso&&e.ini&&e.tit!=='Sem missa'&&!(troca&&e.tipo===0&&e.cat===1&&troca.has(e.pid))).map(e=>({pid:e.pid,tipo:e.tipo===3?0:e.tipo,wd:dia,ini:e.ini,fim:e.fim,h:hm(e.ini)/60,aprox:0,nome:e.nome,bairro:e.bairro,reg:e.reg,lat:e.lat,lng:e.lng,rota:e.rota,busca:e.busca,esp:e.cat,tit:e.tit,obs:e.obs||'',palavra:e.tipo===3&&/palavra/i.test(e.tit),celeb:e.tipo===3}))}
+ return ESP.filter(e=>e.data===iso&&e.ini&&!/^Sem (missa|adoração)$/.test(e.tit)&&!(troca&&e.tipo===0&&e.cat===1&&troca.has(e.pid))).map(e=>({pid:e.pid,tipo:e.tipo===3?0:e.tipo,wd:dia,ini:e.ini,fim:e.fim,h:hm(e.ini)/60,aprox:0,nome:e.nome,bairro:e.bairro,reg:e.reg,lat:e.lat,lng:e.lng,rota:e.rota,busca:e.busca,esp:e.cat,tit:e.tit,obs:e.obs||'',palavra:e.tipo===3&&/palavra/i.test(e.tit),celeb:e.tipo===3}))}
 // Natal e Ano-Novo: se a igreja divulgou as missas do dia (24, 25, 31/12 e 01/01), elas substituem as missas da semana
 const DIAS_FESTA=['12-24','12-25','12-31','01-01'];
 function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7)));
@@ -960,25 +976,34 @@ function comEsp(dia){const E=espDia(dia);const {d,wd}=agoraSP();const iso=ymd(ne
  if(!DIAS_FESTA.includes(iso.slice(5))){const troca=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1&&/^(Sem confissões|Confissões)$/.test(e.tit)).map(e=>e.pid));
   const mesma=new Set(E.filter(e=>e.ini).map(e=>e.pid+'|'+e.tipo+'|'+e.ini));
   // "Sem missa" com horário: esconde só aquela missa da semana naquele dia (ex.: férias)
-  const semM=new Set(ESP.filter(e=>e.data===iso&&e.tit==='Sem missa'&&e.ini).map(e=>e.pid+'|'+e.ini));
-  return R.filter(r=>!(r.tipo===0&&r.wd===dia&&semM.has(r.pid+'|'+r.ini))).filter(r=>!(r.tipo===1&&troca.has(r.pid))&&!(r.wd===dia&&mesma.has(r.pid+'|'+r.tipo+'|'+r.ini))).concat(E)}
+  const semM=new Set(ESP.filter(e=>e.data===iso&&/^Sem (missa|adoração)$/.test(e.tit)&&e.ini).map(e=>(e.tit==='Sem missa'?0:2)+'|'+e.pid+'|'+e.ini));
+  return R.filter(r=>!((r.tipo===0||r.tipo===2)&&r.wd===dia&&semM.has(r.tipo+'|'+r.pid+'|'+r.ini))).filter(r=>!(r.tipo===1&&troca.has(r.pid))&&!(r.wd===dia&&mesma.has(r.pid+'|'+r.tipo+'|'+r.ini))).concat(E)}
  const subs=new Set(ESP.filter(e=>e.data===iso&&e.tipo===0&&e.cat===2).map(e=>e.pid));
  // o mesmo vale para confissões: a especial do dia substitui a da semana; linha sem horário ("Sem confissões") só esconde a da semana
  const subC=new Set(ESP.filter(e=>e.data===iso&&e.tipo===1).map(e=>e.pid));
  return R.filter(r=>!(r.tipo===0&&subs.has(r.pid))&&!(r.tipo===1&&subC.has(r.pid))).concat(E)}
 function filtra(tipo,dia,min,hoje){const q=norm(st.q);
- return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!(tipo===1&&st.soConf)||ehConf(r))&&(!st.pid||r.pid===st.pid)&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
+ return comEsp(dia).filter(r=>r.tipo===tipo&&r.wd===dia&&(!(tipo===1&&st.soConf)||ehConf(r))&&(!(tipo===0&&st.giz&&vendoEpi(dia))||ehGiz(r))&&(!st.pid||r.pid===st.pid)&&(!st.reg||r.reg===st.reg)&&(!q||r.busca.includes(q))&&
   (st.hora==='agora'?(!hoje||mins(r)>=min||aberto(r,min)):st.hora==='todo'?true:periodo(r.h)===+st.hora)).sort((a,b)=>a.h-b.h||a.nome.localeCompare(b.nome))}
 const SELO_NAO='<em class="selo nao">⚠ Não confirmada · confirme na igreja</em>',SELO_OK='<em class="selo ok">✓ Confirmada pela paróquia</em>';
 // 31/12: a missa do fim da tarde e da noite (a partir das 16h) já é da solenidade e vale para o preceito de 1º/01; as anteriores são a missa do dia
 function seloPrec(iso,tipo,ini){if((iso||'').slice(5)!=='12-31'||tipo!==0||!ini)return '';
  return hm(ini)>=960?'<em class="selo ok prec">✓ Atende o preceito · Solenidade de Santa Maria, Mãe de Deus</em>':'<em class="selo nao prec">Não atende o preceito de 1º/01 · Missa do dia, com o Evangelho do dia</em>'}
 const isoDia=wdia=>{const {d,wd}=agoraSP();return ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+((wdia-wd+7)%7)))};
+// Epifania do Senhor: no Brasil, o domingo entre 2 e 8 de janeiro
+const GIZ_RE=/(com )?b[êe]n[çc][ãa]o do giz/i, CONF_RE=/confirmad[oa] pela par[óo]quia/i;
+const ehGiz=r=>GIZ_RE.test(r.obs||'');
+const GIZ_HTML='<em class="giz"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17.5 14.5 7l3 3L7 20.5H4z"/><path d="M13 8.5l3 3"/><path d="M19 3l.7 1.6L21.3 5l-1.6.7L19 7.3l-.7-1.6L16.7 5l1.6-.4z" fill="#C9A24A" stroke="none"/></svg>Bênção do giz</em>';
+function obsLimpa(o){return String(o||'').replace(GIZ_RE,'').replace(CONF_RE,'').split('·').map(x=>x.trim()).filter(Boolean).join(' · ')}
+function epiIso(){const {d}=agoraSP();let y=d.getFullYear();if(d.getMonth()===11)y++;for(let k=2;k<=8;k++){const D=new Date(y,0,k);if(D.getDay()===0)return ymd(D)}}
+function epiNoAr(){const {d}=agoraSP(),h=ymd(d),e=epiIso();return h<=e&&(new Date(e+'T12:00')-new Date(h+'T12:00'))/864e5<=9}
+function vendoEpi(dia){return isoDia(dia)===epiIso()}
 function itemHTML(r,m,hoje){let cls='none',txt='—';
  if(hoje){const dif=mins(r)-m;if(is24(r)){cls='hot';txt='aberta 24h'}else if(aberto(r,m)){cls='hot';txt='até '+r.fim}else{cls=dif<0?'past':dif<=15?'hot':'';txt=dif<0?'já começou':emTxt(dif)}}
- const sub=(r.palavra?'Celebração da Palavra':r.tit?r.tit:TIPOS[r.tipo])+(is24(r)?' 24h':r.fim?' até '+r.fim:'')+(r.aprox?' (aprox.)':'')+' · '+(r.bairro||r.reg);
+ const epi=r.tipo===0&&!r.palavra&&!r.celeb&&vendoEpi(r.wd)&&(!r.tit||/Epifania/i.test(r.tit));
+ const sub=(r.palavra?'Celebração da Palavra':epi?'Epifania do Senhor':r.tit?r.tit:TIPOS[r.tipo])+(is24(r)?' 24h':r.fim?' até '+r.fim:'')+(r.aprox?' (aprox.)':'')+' · '+(r.bairro||r.reg);
  const bd=r.palavra?'<span class="bd b3">Não é missa</span>':r.esp?`<span class="bd b${r.esp===3?4:r.esp}">${r.esp===1?'Votiva':r.esp===3?'Destaque':'Solenidade/festa'}</span>`:'';
- return `<div class="item"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${r.obs&&r.obs!==r.tit&&!/confirmad[oa] pela par[óo]quia/i.test(r.obs)?`<span class="nota ob">${esc(r.obs)}</span>`:''}${/confirmad[oa] pela par[óo]quia/i.test(r.obs||'')?SELO_OK:r.tipo===1&&((hoje&&diaNatal())||anoDiaFesta(r.wd))?((hoje&&diaNatal()?('tit' in r):/^Confissões$/.test(r.tit||''))?SELO_OK:SELO_NAO):''}${r.palavra||r.celeb?'':seloPrec(isoDia(r.wd),r.tipo,r.ini)}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
+ return `<div class="item${ehGiz(r)?' gz':''}"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${ehGiz(r)?GIZ_HTML:''}${r.obs&&r.obs!==r.tit&&obsLimpa(r.obs)?`<span class="nota ob">${esc(obsLimpa(r.obs))}</span>`:''}${/confirmad[oa] pela par[óo]quia/i.test(r.obs||'')?SELO_OK:r.tipo===1&&((hoje&&diaNatal())||anoDiaFesta(r.wd))?((hoje&&diaNatal()?('tit' in r):/^Confissões$/.test(r.tit||''))?SELO_OK:SELO_NAO):''}${r.palavra||r.celeb?'':seloPrec(isoDia(r.wd),r.tipo,r.ini)}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
 function renderAgora(){
  const {d,wd,min}=agoraSP();
  montaSelects(wd);
@@ -1002,7 +1027,8 @@ function renderAgora(){
  const quando=hoje?(st.hora==='agora'?'hoje, a partir de agora':st.hora==='todo'?'hoje':'hoje '+PER[+st.hora]):naDia(dia)+(st.hora==='todo'?'':' '+PER[+st.hora]);
  document.querySelectorAll('#cards .card').forEach(c=>{const t=+c.dataset.t;c.classList.toggle('on',t===st.tipo);c.setAttribute('aria-pressed',t===st.tipo);
   c.querySelector('.sb').textContent=t===2?'Diante do Santíssimo':`${fmt(filtra(t,dia,min,hoje).length)} ${quando}`});
- try{subtRender();const hb=$('subt').querySelector('[data-sub="hoje"]');if(hb){const nn=filtra(st.tipo,dia,min,hoje).length;hb.innerHTML=(hoje?'Hoje':'Horários')+`<small>${fmt(nn)} ${quando.replace(/^hoje,? ?/,'')||'hoje'}</small>`}navMarca(abaAtual)}catch(e){console.error(e)}
+ try{subtRender();const hb=$('subt').querySelector('[data-sub="hoje"]');if(hb){const nn=filtra(st.tipo,dia,min,hoje).length;hb.innerHTML=(hoje?'Hoje':'Horários')+`<small>${fmt(nn)} ${quando.replace(/^hoje,? ?/,'')||'hoje'}</small>`}const eb=$('subt').querySelector('[data-sub="epif"]');if(eb&&st.tipo===0&&vendoEpi(dia)&&!(hoje&&st.hora==='agora')){eb.classList.add('on');eb.setAttribute('aria-pressed','true');if(hb){hb.classList.remove('on');hb.setAttribute('aria-pressed','false')}}navMarca(abaAtual)}catch(e){console.error(e)}
+ try{epiRender(dia,hoje)}catch(e){console.error(e)}
  {const sc=$('soConfA');sc.hidden=st.tipo!==1;if(st.tipo===1)soConfLiga(sc,renderAgora)}
  const tn=TIPOS[st.tipo].toLowerCase();
  {const pb=$('pidBar'),p=st.pid&&DATA.par[st.pid];pb.hidden=!p;if(p){const D=new Date(d.getFullYear(),d.getMonth(),d.getDate()+((dia-wd+7)%7));
@@ -1095,7 +1121,7 @@ function renderEsp(){
  const t0=new Date(d.getFullYear(),d.getMonth(),d.getDate());
  const html=Object.entries(grupos).map(([dt,arr])=>{const [y,m,dd]=dt.split('-').map(Number);const D=new Date(y,m-1,dd);const n=Math.round((D-t0)/864e5);
   const rel=n===0?'hoje':n===1?'amanhã':'em '+n+' dias';
-  return `<div class="edate"><span>${DIA_LOW[D.getDay()]}, ${dd} de ${MESES[m-1]}</span><small>${rel}</small></div>`+arr.map(e=>`<div class="eit"><span class="hr">${e.ini||'—'}${e.fim?`<div style="font-size:12px;font-weight:400;color:var(--mute)">até ${e.fim}</div>`:''}</span><div style="min-width:0"><div class="tt">${esc(e.tit)}</div><div class="sb">${esc(e.nome)}${e.bairro?' · '+esc(e.bairro):''}</div>${e.obs&&e.obs!==e.tit?`<div class="ob">${esc(e.obs)}</div>`:''}${seloPrec(e.data,e.tipo,e.ini)}</div><div class="rt"><span class="bd b${e.cat===3?4:e.cat}">${e.cat===1?'Votiva':e.cat===3?'Destaque':'Solenidade/festa'}</span><a class="rota" data-n="${esc(e.nome)}" data-r="${esc(e.reg)}" data-t="${TIPOS_E[e.tipo]}" data-e="${CAT_N[e.cat]||''}" href="${esc(e.rota)}" target="_blank" rel="noopener">Ver rota →</a></div></div>`).join('')}).join('');
+  return `<div class="edate"><span>${DIA_LOW[D.getDay()]}, ${dd} de ${MESES[m-1]}</span><small>${rel}</small></div>`+arr.map(e=>`<div class="eit"><span class="hr">${e.ini||'—'}${e.fim?`<div style="font-size:12px;font-weight:400;color:var(--mute)">até ${e.fim}</div>`:''}</span><div style="min-width:0"><div class="tt">${esc(e.tit)}</div><div class="sb">${esc(e.nome)}${e.bairro?' · '+esc(e.bairro):''}</div>${GIZ_RE.test(e.obs||'')?GIZ_HTML:''}${e.obs&&e.obs!==e.tit&&obsLimpa(e.obs)?`<div class="ob">${esc(obsLimpa(e.obs))}</div>`:''}${CONF_RE.test(e.obs||'')?SELO_OK:''}${seloPrec(e.data,e.tipo,e.ini)}</div><div class="rt"><span class="bd b${e.cat===3?4:e.cat}">${e.cat===1?'Votiva':e.cat===3?'Destaque':'Solenidade/festa'}</span><a class="rota" data-n="${esc(e.nome)}" data-r="${esc(e.reg)}" data-t="${TIPOS_E[e.tipo]}" data-e="${CAT_N[e.cat]||''}" href="${esc(e.rota)}" target="_blank" rel="noopener">Ver rota →</a></div></div>`).join('')}).join('');
  const per_t=per===30?'nos próximos 30 dias':per===90?'nos próximos 3 meses':'nos próximos 12 meses';
  $('elist').innerHTML=html||`<div class="empty" style="border-top:0">Nenhuma ${stE.cat===1?'missa votiva':stE.cat===2?'solenidade ou festa':'celebração especial'} cadastrada ${per_t}${rg?' em '+esc(rg):''}${q?' para “'+esc($('eq').value)+'”':''}. Tente um período maior.</div>`;
  if(window.L){if(!map3)map3=mkMap('map3');layer3=drawPins(map3,layer3,L.map(e=>({pid:e.pid,lat:e.lat,lng:e.lng,tipo:e.tipo,nome:e.nome,bairro:e.bairro,rota:e.rota,ini:e.data.slice(8,10)+'/'+e.data.slice(5,7)+' '+(e.ini||''),fim:''})))}
@@ -1332,19 +1358,30 @@ function enDados(){const {d,min}=agoraSP(),hj=ymd(d);
 function enBanner(){const x=enDados().prox,b=$('enBan');b.hidden=!x;if(!x){b.style.display='none';return}
  $('enBanS').textContent=`Próxima: ${DIA_CURTO[x.D.getDay()]}, ${x.D.getDate()}/${x.D.getMonth()+1}, às ${x.ini.replace(':00','h').replace(':','h')} · ${x.nome}, ${x.bairro}`}
 function renderEnglish(){const {sem,esp,prox:x,hj}=enDados();
- $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':/Sagrada Fam/i.test(x.tit||'')?' · Feast of the Holy Family':/Santa Maria, M/i.test(x.tit||'')?' · Solemnity of Mary, Mother of God':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
- $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':/Sagrada Fam/i.test(e.tit)?'Feast of the Holy Family':/Santa Maria, M/i.test(e.tit)?'Solemnity of Mary, Mother of God':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
+ $('enNext').innerHTML=x?`<span class="l">${x.data===hj?'Today':'Next English Mass'}</span><span class="h">${enH(x.ini)}</span><span class="d">${EN_W[x.D.getDay()]}, ${EN_M[x.D.getMonth()]} ${x.D.getDate()}${/Natal/.test(x.tit||'')?' · Christmas Day':/Sagrada Fam/i.test(x.tit||'')?' · Feast of the Holy Family':/Santa Maria, M/i.test(x.tit||'')?' · Solemnity of Mary, Mother of God':/Epifania/i.test(x.tit||'')?' · The Epiphany of the Lord':''}</span><span class="w">${esc(x.nome)} Parish, ${esc(x.bairro)}</span>`:'<span class="d">See the community’s Instagram for the next Mass</span>';
+ $('enList').innerHTML=sem.map(r=>`<div class="enrow"><span class="h">${enH(r.ini)}</span><div><b>Every ${EN_W[r.wd]}</b><span>${esc(r.nome)} Parish, ${esc(r.bairro)}</span></div></div>`).join('')+esp.map(e=>{const D=new Date(e.data+'T12:00');return `<div class="enrow x"><span class="h">${enH(e.ini)}</span><div><b>${/Natal/.test(e.tit)?'Christmas Day Mass':/Sagrada Fam/i.test(e.tit)?'Feast of the Holy Family':/Santa Maria, M/i.test(e.tit)?'Solemnity of Mary, Mother of God':/Epifania/i.test(e.tit)?'The Epiphany of the Lord':'Special Mass'}</b><span>${EN_W[D.getDay()]}, ${EN_M[D.getMonth()]} ${D.getDate()} · ${esc(e.nome)} Parish, ${esc(e.bairro)}</span></div></div>`}).join('');
  const r=sem[0]||x;if(r)$('enRota').href=r.rota}
 
 // ---------- menu por categoria (Missa · Confissão · Adoração) e abas de cada uma ----------
+function irEpi(){st.tipo=0;st.dia=ymd(agoraSP().d)===epiIso()?'':'0';st.hora='todo';st.all=true;st.pid=0;vaiPara('agora');renderAgora();ga('filtro_especial',{filtro:'epifania'})}
+function epiRender(dia,hoje){const el=$('epif');if(!(st.tipo===0&&epiNoAr())){el.hidden=true;return}
+ const e=epiIso(),[y,m,dd]=e.split('-').map(Number),vendo=vendoEpi(dia),ehHoje=ymd(agoraSP().d)===e;
+ const todas=comEsp(0).filter(r=>r.tipo===0&&r.wd===0&&!r.palavra&&!r.celeb),nG=todas.filter(ehGiz).length;
+ el.hidden=false;
+ el.innerHTML=`<span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l1.9 6.3 6.3 1.9-6.3 1.9L12 18.2l-1.9-6.3L3.8 10l6.3-1.9z" fill="#F2D58A"/><path d="M12 18.5v3.7M9.6 21.2h4.8" stroke="#F2D58A" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+ <div class="tx"><span class="k">Solenidade · ${ehHoje?'hoje, ':''}domingo, ${dd} de ${MESES[m-1]}</span><span class="q">Epifania do Senhor</span>
+ <span class="s">${vendo?`Todas as missas deste domingo são da Epifania. ${nG?`<b>${nG} ${nG>1?'missas têm':'missa tem'} bênção do giz</b>, marcadas com ✦: o giz abençoado marca a porta de casa (20+C+M+B+${String(y).slice(2)}).`:'As paróquias que tiverem bênção do giz aparecem com ✦.'}`:`No domingo, todas as missas são da Epifania, a visita dos Reis Magos. ${nG?`${nG} ${nG>1?'têm':'tem'} bênção do giz.`:''}`}</span></div>
+ <div class="bts">${vendo?'':`<button type="button" class="b1" id="epVer">Ver as missas da Epifania →</button>`}${nG?`<button type="button" class="b2${vendo&&st.giz?' on':''}" id="epGiz" aria-pressed="${vendo&&!!st.giz}">✦ ${vendo&&st.giz?'Mostrando só':'Só'} as com bênção do giz</button>`:''}</div>`;
+ const v=$('epVer');if(v)v.onclick=irEpi;
+ const g=$('epGiz');if(g)g.onclick=()=>{if(!vendo){st.giz=true;irEpi();return}st.giz=!st.giz;st.all=true;renderAgora();ga('filtrar',{filtro:'bencao_giz',valor:st.giz?'sim':'todas'})}}
 const TCOR=['#084D6E','#5E3A87','#A67C1A'],TNOME=['Missa','Confissão','Adoração'];
 function navMarca(p){const t=p==='agora'?st.tipo:(p==='esp'||p==='english')?0:p==='conf'?1:null;
  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.t!==undefined?(t!==null&&+x.dataset.t===t):x.dataset.p===p))}
 function subtHTML(t,aba){const n=(R.length?null:null);
- const T=[[['hoje','Hoje'],['esp','Especiais','votivas, solenidades e festas'],['english','Em inglês']],[['hoje','Hoje'],['conf','À noite','depois das 18h']],[['hoje','Hoje']]][t];
+ const T=[[['hoje','Hoje'],...(epiNoAr()?[['epif','✦ Epifania','domingo, '+epiIso().slice(8)+'/'+epiIso().slice(5,7)]]:[]),['esp','Especiais','votivas, solenidades e festas'],['english','Em inglês']],[['hoje','Hoje'],['conf','À noite','depois das 18h']],[['hoje','Hoje']]][t];
  return T.map(([k,l,s])=>`<button data-sub="${k}" class="${k===aba?'on':''}" aria-pressed="${k===aba}">${l}${s?`<small>${s}</small>`:''}</button>`).join('')}
 function subtLiga(el,t){el.style.setProperty('--tc',TCOR[t]);el.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.sub;
- if(k==='hoje'){st.tipo=t;st.all=false;vaiPara('agora');renderAgora()}else vaiPara(k);scrollTo(0,0);ga('filtro_especial',{filtro:'aba_'+TNOME[t]+'_'+k})})}
+ if(k==='hoje'){st.tipo=t;st.all=false;st.dia='';st.hora='agora';st.giz=false;vaiPara('agora');renderAgora()}else if(k==='epif'){irEpi()}else vaiPara(k);scrollTo(0,0);ga('filtro_especial',{filtro:'aba_'+TNOME[t]+'_'+k})})}
 function subtRender(){const t=st.tipo,el=$('subt');el.innerHTML=subtHTML(t,'hoje');subtLiga(el,t);
  $('enBan').style.display=t===0&&!$('enBan').hidden?'':'none';try{natal24()}catch(_){};const pt=$('ptit');pt.style.setProperty('--tc',TCOR[t]);pt.querySelector('span').textContent=TNOME[t];
  document.querySelectorAll('[data-subt]').forEach(x=>{const tt=x.dataset.subt==='conf'?1:0;x.innerHTML=subtHTML(tt,x.dataset.subt);subtLiga(x,tt)})}

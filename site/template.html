@@ -361,6 +361,7 @@ nav button[data-t="1"].on{border-color:#B79AD9}nav button[data-t="2"].on{border-
 .selo.prec{white-space:normal;border-radius:10px}
 .giz{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;width:fit-content;margin-top:6px;padding:5px 13px 5px 9px;border-radius:99px;background:linear-gradient(180deg,#FFF3CF,#F6E2A6);border:1.5px solid #C9A24A;color:#5A4310;font:700 13px/1.3 'Libre Franklin',sans-serif;font-style:normal;white-space:nowrap;box-shadow:0 1px 0 #fff inset}
 .giz svg{flex:0 0 18px}
+.ipapa b{font-weight:600;color:#6B4E12}
 .item.gz{background:#FFFBEF}
 .epif{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:18px 36px;background:#FFFDF8;border-top:3px solid #C9A24A;border-bottom:1px solid #E8D9A8}
 .epif .ic{flex:0 0 58px;width:58px;height:58px;border-radius:14px;background:#0B2F42;display:flex;align-items:center;justify-content:center}
@@ -1004,6 +1005,8 @@ function itemHTML(r,m,hoje){let cls='none',txt='—';
  const sub=(r.palavra?'Celebração da Palavra':epi?'Epifania do Senhor':r.tit?r.tit:TIPOS[r.tipo])+(is24(r)?' 24h':r.fim?' até '+r.fim:'')+(r.aprox?' (aprox.)':'')+' · '+(r.bairro||r.reg);
  const bd=r.palavra?'<span class="bd b3">Não é missa</span>':r.esp?`<span class="bd b${r.esp===3?4:r.esp}">${r.esp===1?'Votiva':r.esp===3?'Destaque':'Solenidade/festa'}</span>`:'';
  return `<div class="item${ehGiz(r)?' gz':''}"><span class="t"><b>${is24(r)?'24h':r.ini}</b><i style="background:${r.palavra?'#2F7A4F':COR[r.tipo]}"></i></span><span class="n"><span class="nm1"><b class="ell">${esc(r.nome)}</b>${bd}</span><span class="ell">${esc(sub)}</span>${r.palavra?`<span class="nota">${NOTA_PALAVRA}</span>`:''}${ehGiz(r)?GIZ_HTML:''}${r.obs&&r.obs!==r.tit&&obsLimpa(r.obs)?`<span class="nota ob">${esc(obsLimpa(r.obs))}</span>`:''}${/confirmad[oa] pela par[óo]quia/i.test(r.obs||'')?SELO_OK:r.tipo===1&&((hoje&&diaNatal())||anoDiaFesta(r.wd))?((hoje&&diaNatal()?('tit' in r):/^Confissões$/.test(r.tit||''))?SELO_OK:SELO_NAO):''}${r.palavra||r.celeb?'':seloPrec(isoDia(r.wd),r.tipo,r.ini)}</span><span class="em ${cls}">${txt}</span><a class="rota" data-n="${esc(r.nome)}" data-r="${esc(r.reg)}" data-t="${r.palavra?'Celebração da Palavra':TIPOS[r.tipo]}" data-e="${r.esp?CAT_N[r.esp]:''}" href="${esc(r.rota)}" target="_blank" rel="noopener">Ver rota →</a></div>`}
+// Intenções de oração do Papa (Rede Mundial de Oração do Papa), uma por mês
+const INT_PAPA={2027:['Pela descoberta da força da oração','Pelo cuidado dos que cuidam da saúde integral dos outros','Pelo respeito pela dignidade da vida humana','Pela arte como dom que humaniza','Por oportunidades de trabalho para todos','Pelo bom uso da inteligência artificial','Pelos avós e idosos','Pela vocação dos jovens','Por uma conversão ecológica integral','Pelas comunidades cristãs','Pela integração dos migrantes','Pela vocação cristã da família']};
 function renderAgora(){
  const {d,wd,min}=agoraSP();
  montaSelects(wd);
@@ -1017,7 +1020,7 @@ function renderAgora(){
   if(/rox|violet/.test(c))k='roxo';else if(/branc/.test(c))k='branco';else if(/verm/.test(c))k='verm';else if(/verde/.test(c))k='verde';else if(/rosa|rose/.test(c))k='rosa';
   else if(/Festa|Solenidade/.test(nm))k=/m[áa]rtir|Paix[ãa]o|Pentecostes|Ap[óo]stolo/i.test(nm)?'verm':'branco';
   if(k)tl={...tl,cor:C[k][0],hex:C[k][1]};}
- $('lit').innerHTML=`<i style="background:${tl.hex};box-shadow:0 0 0 1px ${tl.hex==='#FFFFFF'?'#9DBBCB':tl.hex}"></i><span>${esc(lt&&lt[0]?lt[0]:tl.nome)} · cor litúrgica ${tl.cor}${lt&&lt[1]?` · <a href="https://www.cnbb.org.br/liturgia-diaria/" target="_blank" rel="noopener" data-ev="1">Evangelho: ${esc(lt[1])}</a>`:''}</span>`;
+ $('lit').innerHTML=`<i style="background:${tl.hex};box-shadow:0 0 0 1px ${tl.hex==='#FFFFFF'?'#9DBBCB':tl.hex}"></i><span>${esc(lt&&lt[0]?lt[0]:tl.nome)} · cor litúrgica ${tl.cor}${lt&&lt[1]?` · <a href="https://www.cnbb.org.br/liturgia-diaria/" target="_blank" rel="noopener" data-ev="1">Evangelho: ${esc(lt[1])}</a>`:''}${(()=>{const ip=(INT_PAPA[d.getFullYear()]||[])[d.getMonth()];return ip?` · <span class="ipapa">Intenção do Papa em ${MESES[d.getMonth()]}: <b>${esc(ip)}</b></span>`:''})()}</span>`;
  // folheto O Povo de Deus (Arquidiocese de Brasília): o de hoje, senão o do próximo domingo, senão o último
  {const F=DATA.folh||[], h=ymd(d), fo=F.find(f=>f[0]===h)||F.find(f=>f[0]>h)||F.slice().reverse().find(f=>f[0]<h), el=$('folh');
   el.hidden=!fo||st.tipo!==0;

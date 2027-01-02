@@ -326,10 +326,12 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-03,08:00,,569,Solenidade da Epifania do Senhor,Missa,confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
 2027-01-03,08:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
 2027-01-03,08:00,,4438,Solenidade da Epifania do Senhor,Missa,no Varjão · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2027-01-03,08:00,,574,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,574,São Pedro e São Paulo,Taguatinga
 2027-01-03,08:12,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,09:30,,659,Solenidade da Epifania do Senhor,Missa,com a chegada dos Reis Magos · na Capela · confirmado pela paróquia,Solenidades e festas,659-01,Nossa Senhora da Esperança,Vicente Pires
 2027-01-03,10:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-03,10:00,,4438,Solenidade da Epifania do Senhor,Missa,em Taquari · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2027-01-03,10:00,,574,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,574,São Pedro e São Paulo,Taguatinga
 2027-01-03,10:30,,569,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
 2027-01-03,11:00,,4544,Solenidade da Epifania do Senhor,Missa,chegada dos Reis Magos · para toda a família · confirmado pela paróquia,Solenidades e festas,4544,São Bento,Samambaia
 2027-01-03,12:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -349,6 +351,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-03,19:00,,569,Solenidade da Epifania do Senhor,Missa,confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
 2027-01-03,19:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
 2027-01-03,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2027-01-03,19:00,,574,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,574,São Pedro e São Paulo,Taguatinga
 2027-01-03,19:30,,4438,Solenidade da Epifania do Senhor,Missa,em Taquari · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-03,20:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-04,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires

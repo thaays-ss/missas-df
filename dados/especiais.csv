@@ -553,6 +553,7 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-02,07:00,,592,Missa do 1º sábado,Missa,na Matriz,Votiva,592,São José Operário,Ceilândia
 2027-01-02,07:00,,597,Missa Franciscana,Missa,1º sábado do mês,Votiva,597,Nossa Senhora do Perpétuo Socorro,Ceilândia
 2027-01-02,07:00,,652,Missa em honra e reparação ao Imaculado Coração de Maria,Missa,"às 6h30, Ofício de Nossa Senhora · após a missa, Oração das Mil Misericórdias · confirmado pela paróquia",Votiva,652,Nossa Senhora Auxiliadora,Vicente Pires
+2027-01-02,07:00,,4438,Missa,Missa,em Taquari · seguida do Ofício da Imaculada Conceição · confirmado pela paróquia,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-02,08:00,,615,Missa votiva de Nossa Senhora,Missa,com bênção dos sacramentais (água e objetos litúrgicos) · confirmado pela paróquia,Votiva,615,Nossa Senhora da Imaculada Conceição,Sobradinho
 2027-01-02,08:00,,602,Sem missa,Missa,,,602,Nossa Senhora da Assunção,Ceilândia
 2027-01-02,09:00,,582,Missa do 1º sábado,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
@@ -564,30 +565,42 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-02,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-02,12:15,,531,Sem missa,Missa,fora da agenda da semana,,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-02,16:40,18:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-01-02,17:00,,4438,Solenidade da Epifania do Senhor,Missa,véspera da Solenidade da Epifania · no Trecho 4 · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-02,18:00,,652,Solenidade da Epifania do Senhor,Missa,véspera da Solenidade da Epifania · com bênção do giz · confirmado pela paróquia,Solenidades e festas,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-02,19:00,,592,Missa do 1º sábado,Missa,na Capela Abadia,Votiva,592-02,São José Operário,Ceilândia
 2027-01-02,19:00,,598,Missa com desagravo ao Imaculado Coração de Maria,Missa,na Capela São José · confirmado pela paróquia,Votiva,598-02,Nossa Senhora de Lourdes,Ceilândia
+2027-01-02,19:00,,673,Solenidade da Epifania do Senhor,Missa,véspera da Solenidade da Epifania · com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
+2027-01-02,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2027-01-03,06:30,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
 2027-01-03,08:00,,652,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,08:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-03,08:00,,569,Solenidade da Epifania do Senhor,Missa,confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
+2027-01-03,08:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
+2027-01-03,08:00,,4438,Solenidade da Epifania do Senhor,Missa,no Varjão · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-03,08:12,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,09:30,,659,Solenidade da Epifania do Senhor,Missa,com a chegada dos Reis Magos · na Capela · confirmado pela paróquia,Solenidades e festas,659-01,Nossa Senhora da Esperança,Vicente Pires
 2027-01-03,10:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
+2027-01-03,10:00,,4438,Solenidade da Epifania do Senhor,Missa,em Taquari · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-03,10:30,,569,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
 2027-01-03,11:00,,4544,Solenidade da Epifania do Senhor,Missa,chegada dos Reis Magos · para toda a família · confirmado pela paróquia,Solenidades e festas,4544,São Bento,Samambaia
 2027-01-03,12:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,12:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-03,12:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,12:00,,540,Solenidade da Epifania do Senhor,Missa,em inglês · Holy Mass in English · The Epiphany of the Lord · confirmado pela paróquia,Solenidades e festas,540,Bom Jesus,Asa Sul
+2027-01-03,12:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
 2027-01-03,12:30,,531,Sem missa,Missa,fora da agenda da semana,,531,Nossa Senhora de Guadalupe,Asa Sul
 2027-01-03,15:00,,652,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia · também Missa com intenção pelos doentes,Solenidades e festas,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,16:30,18:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-03,17:00,,582,Missa em latim,Missa,,Votiva,582,Imaculado Coração de Maria,Taguatinga
 2027-01-03,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-03,17:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
 2027-01-03,18:00,,652,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-03,18:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-03,18:50,19:40,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-03,19:00,,569,Solenidade da Epifania do Senhor,Missa,confirmado pela paróquia,Solenidades e festas,569,Santa Teresinha,Taguatinga
+2027-01-03,19:00,,673,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,673,São Sebastião,Planaltina
+2027-01-03,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
+2027-01-03,19:30,,4438,Solenidade da Epifania do Senhor,Missa,em Taquari · confirmado pela paróquia,Solenidades e festas,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-03,20:00,,488,Solenidade da Epifania do Senhor,Missa,com bênção do giz · confirmado pela paróquia,Solenidades e festas,488,Santuário Santo Antônio,Asa Sul
 2027-01-04,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-04,06:30,,568,Sem missa,Missa,,,568,Imaculado Coração de Maria,Park Way
@@ -642,11 +655,13 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-09,08:00,,602,Sem missa,Missa,,,602,Nossa Senhora da Assunção,Ceilândia
 2027-01-09,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-09,17:40,18:10,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-01-09,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-10,09:00,,630,Missa em honra às Santas Chagas,Missa,,Votiva,630,Maria de Nazaré,Samambaia
 2027-01-10,09:50,11:30,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-10,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-01-10,16:30,19:20,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-10,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-10,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-11,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-11,06:30,,568,Sem missa,Missa,,,568,Imaculado Coração de Maria,Park Way
 2027-01-11,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -692,9 +707,11 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-16,08:00,,602,Sem missa,Missa,,,602,Nossa Senhora da Assunção,Ceilândia
 2027-01-16,12:00,13:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-16,17:40,18:10,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
+2027-01-16,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-17,09:30,12:00,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-17,16:30,19:20,549,Confissões,Confissão,com pe. Jorge Ramos · confirmado pela paróquia,,549,Santuário Nossa Senhora da Saúde,Asa Norte
 2027-01-17,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-17,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-18,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-18,06:30,,568,Sem missa,Missa,,,568,Imaculado Coração de Maria,Park Way
 2027-01-18,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -738,8 +755,10 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-23,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-23,08:00,,615,Missa votiva de Nossa Senhora,Missa,com bênção dos sacramentais (água e objetos litúrgicos) · confirmado pela paróquia,Votiva,615,Nossa Senhora da Imaculada Conceição,Sobradinho
 2027-01-23,08:00,,602,Sem missa,Missa,,,602,Nossa Senhora da Assunção,Ceilândia
+2027-01-23,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-24,11:00,,604,Missa,Missa,na Capela Nossa Senhora das Graças · confirmado pela paróquia,,604-02,Santíssima Trindade,Gama
 2027-01-24,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-24,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-25,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-25,06:30,,568,Sem missa,Missa,,,568,Imaculado Coração de Maria,Park Way
 2027-01-25,07:00,,652,Sem missa,Missa,,,652,Nossa Senhora Auxiliadora,Vicente Pires
@@ -779,7 +798,9 @@ data,inicio,fim,paroquia_id,celebracao,tipo,obs,categoria,id_local,paroquia,bair
 2027-01-30,,,652,Sem confissões,Confissão,não haverá atendimento de confissões em janeiro · confirmado pela paróquia,,652,Nossa Senhora Auxiliadora,Vicente Pires
 2027-01-30,08:00,,615,Missa votiva de Nossa Senhora,Missa,com bênção dos sacramentais (água e objetos litúrgicos) · confirmado pela paróquia,Votiva,615,Nossa Senhora da Imaculada Conceição,Sobradinho
 2027-01-30,08:00,,602,Sem missa,Missa,,,602,Nossa Senhora da Assunção,Ceilândia
+2027-01-30,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-01-31,17:00,,570,Sem missa,Missa,,,570,Santuário Nossa Senhora do Perpétuo Socorro,Taguatinga
+2027-01-31,19:00,,4438,Sem missa,Missa,,,4438,Paróquia Santo Antônio de Sant´ Ana Galvão (São Frei Galvão),Lago Norte
 2027-02-01,12:00,,1586807,Celebração da Palavra,Celebração,Celebração da Palavra (não é missa),,1586807,Paróquia Militar Divino Espírito Santo (CBMDF),SAIS
 2027-02-01,12:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
 2027-02-01,19:00,,585,Missa das Rosas de Santa Teresinha,Missa,,Votiva,585,Imaculada Conceição de Maria,Taguatinga
